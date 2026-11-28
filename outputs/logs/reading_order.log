@@ -1,0 +1,58 @@
+synthetic train 20000 val 1000 test 1000; CORD real test pages 100
+ep 01 loss 0.1841 val exact 0.000 tau 0.9625
+ep 02 loss 0.0808 val exact 0.000 tau 0.9696
+ep 03 loss 0.0561 val exact 0.001 tau 0.9775
+ep 04 loss 0.0399 val exact 0.016 tau 0.9867
+ep 05 loss 0.0304 val exact 0.053 tau 0.9904
+ep 06 loss 0.0253 val exact 0.082 tau 0.9918
+ep 07 loss 0.0219 val exact 0.126 tau 0.9934
+ep 08 loss 0.0194 val exact 0.189 tau 0.9945
+ep 09 loss 0.0168 val exact 0.211 tau 0.9947
+ep 10 loss 0.0151 val exact 0.250 tau 0.9947
+ep 11 loss 0.0131 val exact 0.376 tau 0.9960
+ep 12 loss 0.0115 val exact 0.404 tau 0.9972
+ep 13 loss 0.0105 val exact 0.458 tau 0.9976
+ep 14 loss 0.0098 val exact 0.570 tau 0.9982
+ep 15 loss 0.0084 val exact 0.594 tau 0.9984
+ep 16 loss 0.0074 val exact 0.601 tau 0.9986
+ep 17 loss 0.0067 val exact 0.671 tau 0.9989
+ep 18 loss 0.0061 val exact 0.679 tau 0.9988
+ep 19 loss 0.0058 val exact 0.687 tau 0.9990
+ep 20 loss 0.0056 val exact 0.694 tau 0.9990
+{
+ "synthetic_test": {
+  "transformer": {
+   "exact": 0.711,
+   "position_acc": 0.9822055085697736,
+   "kendall_tau": 0.9990339854181755
+  },
+  "baseline": {
+   "exact": 0.038,
+   "position_acc": 0.6399554135446415,
+   "kendall_tau": 0.9582804739509797
+  }
+ },
+ "cord_real_test": {
+  "transformer": {
+   "exact": 0.98,
+   "position_acc": 0.9935714285714287,
+   "kendall_tau": 0.9985680985680986
+  },
+  "baseline": {
+   "exact": 0.96,
+   "position_acc": 0.9910317460317459,
+   "kendall_tau": 0.997280536457007
+  }
+ },
+ "train_minutes": 12.27,
+ "hyperparams": {
+  "d_model": 128,
+  "nhead": 4,
+  "layers": 4,
+  "dropout": 0.1,
+  "epochs": 20,
+  "batch": 64,
+  "optimizer": "AdamW + OneCycle(max 1e-3)",
+  "n_train": 20000
+ }
+}

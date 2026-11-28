@@ -1,0 +1,36 @@
+DocuVisionAI\venv\Lib\site-packages\torchmetrics\utilities\prints.py:43: UserWarning: Encountered more than 100 detections in a single image. This means that certain detections with the lowest scores will be ignored, that may have an undesirable impact on performance. Please consider adjusting the `max_detection_threshold` to suit your use case. To disable this warning, set attribute class `warn_on_many_detections=False`, after initializing the metric.
+  warnings.warn(*args, **kwargs)
+train 129 val 20 test 50
+{
+ "map": 0.09211291372776031,
+ "map_50": 0.1965666264295578,
+ "map_75": 0.07007859647274017,
+ "mar_100": 0.32281258702278137,
+ "per_class_ap": {
+  "header": 0.04267711937427521,
+  "question": 0.205114483833313,
+  "answer": 0.09036488085985184,
+  "other": 0.03029518574476242
+ },
+ "latency_s_per_img": 0.10252826800046023,
+ "mean_iou_matched": 0.8078318320109811,
+ "arch": "retinanet",
+ "best_epoch": 7,
+ "best_val_map": 0.1253,
+ "train_minutes": "Not Measured",
+ "train_gpu_peak_mb": null,
+ "note": "training stopped after epoch 7/12 by a system out-of-memory error (Windows commit limit); best saved checkpoint evaluated",
+ "params_m": 36.41,
+ "hyperparams": {
+  "epochs": 12,
+  "min_size": 704,
+  "max_size": 960,
+  "batch_size": 2,
+  "lr": 0.005,
+  "optimizer": "SGD m=0.9 wd=1e-4",
+  "schedule": "linear warmup + cosine",
+  "amp": true,
+  "seed": 42,
+  "deterministic_cudnn": false
+ }
+}

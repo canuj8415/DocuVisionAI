@@ -1,0 +1,79 @@
+split counts {'train': {'Application Form': 174, 'Invoice': 78, 'Receipt': 189}, 'validation': {'Application Form': 45, 'Invoice': 32, 'Receipt': 97}, 'test': {'Application Form': 75, 'Invoice': 51, 'Receipt': 100}}
+[resnet18_seed2] ep 01 loss 0.5503 acc 0.7574 val_loss 0.2623 val_acc 0.8736
+[resnet18_seed2] ep 02 loss 0.1970 acc 0.9297 val_loss 0.2858 val_acc 0.8966
+[resnet18_seed2] ep 03 loss 0.1528 acc 0.9456 val_loss 0.2275 val_acc 0.9023
+[resnet18_seed2] ep 04 loss 0.1499 acc 0.9524 val_loss 0.2154 val_acc 0.9195
+[resnet18_seed2] ep 05 loss 0.0972 acc 0.9637 val_loss 0.2244 val_acc 0.9310
+[resnet18_seed2] ep 06 loss 0.0949 acc 0.9660 val_loss 0.2297 val_acc 0.9138
+[resnet18_seed2] ep 07 loss 0.0682 acc 0.9841 val_loss 0.2039 val_acc 0.9195
+[resnet18_seed2] ep 08 loss 0.0714 acc 0.9796 val_loss 0.2148 val_acc 0.9368
+[resnet18_seed2] ep 09 loss 0.0483 acc 0.9864 val_loss 0.2320 val_acc 0.9253
+[resnet18_seed2] ep 10 loss 0.0580 acc 0.9864 val_loss 0.2359 val_acc 0.9253
+{
+ "accuracy": 0.9424778761061947,
+ "macro_precision": 0.9300825593395253,
+ "macro_recall": 0.9307843137254901,
+ "macro_f1": 0.9304117001055139,
+ "arch": "resnet18",
+ "tag": "resnet18_seed2",
+ "best_epoch": 8,
+ "best_val_acc": 0.9367816091954023,
+ "train_minutes": 0.59,
+ "gpu_peak_mb": 883.7,
+ "ms_per_image": 2.18,
+ "trainable_params_m": 11.178,
+ "hyperparams": {
+  "epochs": 10,
+  "lr": 0.0001,
+  "optimizer": "AdamW wd=1e-4 cosine",
+  "batch": 32,
+  "loss": "class-weighted cross-entropy",
+  "seed": 42
+ },
+ "confusion": [
+  [
+   69,
+   6,
+   0
+  ],
+  [
+   6,
+   45,
+   0
+  ],
+  [
+   1,
+   0,
+   99
+  ]
+ ],
+ "synthetic_ood_test": {
+  "n": 10,
+  "accuracy": 0.3,
+  "confusion": [
+   [
+    3,
+    0,
+    0
+   ],
+   [
+    3,
+    0,
+    0
+   ],
+   [
+    4,
+    0,
+    0
+   ]
+  ]
+ },
+ "robustness_test_accuracy": {
+  "clean": 0.9425,
+  "gaussian_blur": 0.9336,
+  "gaussian_noise": 0.9469,
+  "rotation_5deg": 0.9425,
+  "jpeg_q15": 0.9425,
+  "low_contrast": 0.9336
+ }
+}

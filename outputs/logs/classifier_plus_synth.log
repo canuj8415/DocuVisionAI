@@ -1,0 +1,80 @@
+split counts {'train': {'Application Form': 174, 'Invoice': 78, 'Receipt': 189}, 'validation': {'Application Form': 45, 'Invoice': 32, 'Receipt': 97}, 'test': {'Application Form': 75, 'Invoice': 51, 'Receipt': 100}}
+added 20 synthetic training docs x5
+[resnet18_plus_synth] ep 01 loss 0.4971 acc 0.7837 val_loss 0.3635 val_acc 0.8448
+[resnet18_plus_synth] ep 02 loss 0.2172 acc 0.9224 val_loss 0.2310 val_acc 0.9138
+[resnet18_plus_synth] ep 03 loss 0.1148 acc 0.9667 val_loss 0.2557 val_acc 0.8966
+[resnet18_plus_synth] ep 04 loss 0.0983 acc 0.9760 val_loss 0.2158 val_acc 0.9195
+[resnet18_plus_synth] ep 05 loss 0.0886 acc 0.9686 val_loss 0.2796 val_acc 0.9023
+[resnet18_plus_synth] ep 06 loss 0.0716 acc 0.9778 val_loss 0.2387 val_acc 0.9080
+[resnet18_plus_synth] ep 07 loss 0.0481 acc 0.9852 val_loss 0.2447 val_acc 0.9080
+[resnet18_plus_synth] ep 08 loss 0.0476 acc 0.9945 val_loss 0.2554 val_acc 0.9138
+[resnet18_plus_synth] ep 09 loss 0.0261 acc 0.9963 val_loss 0.2669 val_acc 0.9080
+[resnet18_plus_synth] ep 10 loss 0.0519 acc 0.9871 val_loss 0.2693 val_acc 0.9023
+{
+ "accuracy": 0.9380530973451328,
+ "macro_precision": 0.924551638837353,
+ "macro_recall": 0.9210457516339869,
+ "macro_f1": 0.9226315789473684,
+ "arch": "resnet18",
+ "tag": "resnet18_plus_synth",
+ "best_epoch": 4,
+ "best_val_acc": 0.9195402298850575,
+ "train_minutes": 1.07,
+ "gpu_peak_mb": 885.0,
+ "ms_per_image": 6.63,
+ "trainable_params_m": 11.178,
+ "hyperparams": {
+  "epochs": 10,
+  "lr": 0.0001,
+  "optimizer": "AdamW wd=1e-4 cosine",
+  "batch": 32,
+  "loss": "class-weighted cross-entropy",
+  "seed": 42
+ },
+ "confusion": [
+  [
+   69,
+   6,
+   0
+  ],
+  [
+   8,
+   43,
+   0
+  ],
+  [
+   0,
+   0,
+   100
+  ]
+ ],
+ "synthetic_ood_test": {
+  "n": 10,
+  "accuracy": 1.0,
+  "confusion": [
+   [
+    3,
+    0,
+    0
+   ],
+   [
+    0,
+    3,
+    0
+   ],
+   [
+    0,
+    0,
+    4
+   ]
+  ]
+ },
+ "robustness_test_accuracy": {
+  "clean": 0.9381,
+  "gaussian_blur": 0.9513,
+  "gaussian_noise": 0.9425,
+  "rotation_5deg": 0.9381,
+  "jpeg_q15": 0.9513,
+  "low_contrast": 0.9469
+ }
+}

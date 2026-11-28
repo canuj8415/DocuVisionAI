@@ -1,0 +1,79 @@
+split counts {'train': {'Application Form': 174, 'Invoice': 78, 'Receipt': 189}, 'validation': {'Application Form': 45, 'Invoice': 32, 'Receipt': 97}, 'test': {'Application Form': 75, 'Invoice': 51, 'Receipt': 100}}
+[resnet18_seed1] ep 01 loss 0.4995 acc 0.8481 val_loss 0.2689 val_acc 0.8678
+[resnet18_seed1] ep 02 loss 0.2551 acc 0.9093 val_loss 0.2281 val_acc 0.8966
+[resnet18_seed1] ep 03 loss 0.1741 acc 0.9433 val_loss 0.2699 val_acc 0.8851
+[resnet18_seed1] ep 04 loss 0.1337 acc 0.9569 val_loss 0.2582 val_acc 0.9023
+[resnet18_seed1] ep 05 loss 0.1057 acc 0.9637 val_loss 0.2180 val_acc 0.9023
+[resnet18_seed1] ep 06 loss 0.0763 acc 0.9773 val_loss 0.2381 val_acc 0.9138
+[resnet18_seed1] ep 07 loss 0.0791 acc 0.9796 val_loss 0.2451 val_acc 0.9195
+[resnet18_seed1] ep 08 loss 0.0571 acc 0.9819 val_loss 0.2567 val_acc 0.9080
+[resnet18_seed1] ep 09 loss 0.0501 acc 0.9864 val_loss 0.2711 val_acc 0.9023
+[resnet18_seed1] ep 10 loss 0.0506 acc 0.9932 val_loss 0.2665 val_acc 0.8966
+{
+ "accuracy": 0.9292035398230089,
+ "macro_precision": 0.9161392405063292,
+ "macro_recall": 0.9111764705882353,
+ "macro_f1": 0.913187872986868,
+ "arch": "resnet18",
+ "tag": "resnet18_seed1",
+ "best_epoch": 7,
+ "best_val_acc": 0.9195402298850575,
+ "train_minutes": 0.66,
+ "gpu_peak_mb": 883.7,
+ "ms_per_image": 1.36,
+ "trainable_params_m": 11.178,
+ "hyperparams": {
+  "epochs": 10,
+  "lr": 0.0001,
+  "optimizer": "AdamW wd=1e-4 cosine",
+  "batch": 32,
+  "loss": "class-weighted cross-entropy",
+  "seed": 42
+ },
+ "confusion": [
+  [
+   69,
+   6,
+   0
+  ],
+  [
+   9,
+   42,
+   0
+  ],
+  [
+   1,
+   0,
+   99
+  ]
+ ],
+ "synthetic_ood_test": {
+  "n": 10,
+  "accuracy": 0.4,
+  "confusion": [
+   [
+    3,
+    0,
+    0
+   ],
+   [
+    2,
+    1,
+    0
+   ],
+   [
+    4,
+    0,
+    0
+   ]
+  ]
+ },
+ "robustness_test_accuracy": {
+  "clean": 0.9292,
+  "gaussian_blur": 0.9292,
+  "gaussian_noise": 0.9292,
+  "rotation_5deg": 0.9292,
+  "jpeg_q15": 0.9292,
+  "low_contrast": 0.9248
+ }
+}

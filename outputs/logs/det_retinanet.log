@@ -1,0 +1,20 @@
+train 129 val 20 test 50
+Traceback (most recent call last):
+  File "DocuVisionAI\experiments\train_detector.py", line 199, in <module>
+    main()
+  File "DocuVisionAI\experiments\train_detector.py", line 143, in main
+    for xs, ts in tl:
+                  ^^
+  File "DocuVisionAI\venv\Lib\site-packages\torch\utils\data\dataloader.py", line 741, in __next__
+    data = self._next_data()
+           ^^^^^^^^^^^^^^^^^
+  File "DocuVisionAI\venv\Lib\site-packages\torch\utils\data\dataloader.py", line 801, in _next_data
+    data = self._dataset_fetcher.fetch(index)  # may raise StopIteration
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "DocuVisionAI\venv\Lib\site-packages\torch\utils\data\_utils\fetch.py", line 54, in fetch
+    data = [self.dataset[idx] for idx in possibly_batched_index]
+            ~~~~~~~~~~~~^^^^^
+  File "DocuVisionAI\experiments\train_detector.py", line 42, in __getitem__
+    img = np.clip(img.astype(np.float32) * alpha + beta, 0, 255).astype(np.uint8)
+                  ~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 8.96 MiB for an array with shape (1000, 783, 3) and data type float32

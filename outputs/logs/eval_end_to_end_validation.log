@@ -1,0 +1,230 @@
+DocuVisionAI\venv\Lib\site-packages\fitz\__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  warnings.warn(
+DocuVisionAI\modules\ocr\ocr_engine.py:40: UserWarning: `lang` and `ocr_version` will be ignored when model names or model directories are not `None`.
+  self.ocr = PaddleOCR(lang=lang, use_doc_orientation_classify=False, use_doc_unwarping=False,
+[32mCreating model: ('PP-OCRv5_mobile_det', None, None)[0m
+[32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `C:\Users\canuj\.paddlex\official_models\PP-OCRv5_mobile_det`.[0m
+INFO: Could not find files for the given pattern(s).
+DocuVisionAI\venv\Lib\site-packages\paddle\utils\cpp_extension\extension_utils.py:717: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+  warnings.warn(warning_message)
+WARNING: OMP_NUM_THREADS set to 4, not 1. The computation speed will not be optimized if you use data parallel. It will fail if this PaddlePaddle binary is compiled with OpenBlas since OpenBlas does not support multi-threads.
+PLEASE USE OMP_NUM_THREADS WISELY.
+[32mCreating model: ('en_PP-OCRv5_mobile_rec', None, None)[0m
+[32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `C:\Users\canuj\.paddlex\official_models\en_PP-OCRv5_mobile_rec`.[0m
+W1122 23:17:48.155000 27920 venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  15%|#4        | 29/199 [00:00<00:00, 246.60it/s]Loading weights:  33%|###3      | 66/199 [00:00<00:00, 291.64it/s]Loading weights:  57%|#####7    | 114/199 [00:00<00:00, 368.25it/s]Loading weights:  76%|#######6  | 152/199 [00:00<00:00, 256.23it/s]Loading weights: 100%|##########| 199/199 [00:00<00:00, 356.62it/s]
+[transformers] [1mBertForTokenClassification LOAD REPORT[0m from: dslim/bert-base-NER
+Key                      | Status     |  | 
+-------------------------+------------+--+-
+bert.pooler.dense.weight | UNEXPECTED |  | 
+bert.pooler.dense.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[invoices] data/processed/classification/validation/Invoice/inv_validation_6.png: cat_ok=True 28.8s
+[invoices] data/processed/classification/validation/Invoice/inv_validation_12.png: cat_ok=True 10.1s
+[invoices] data/processed/classification/validation/Invoice/inv_validation_13.png: cat_ok=True 7.8s
+[invoices] data/processed/classification/validation/Invoice/inv_validation_20.png: cat_ok=True 7.5s
+[invoices] data/processed/classification/validation/Invoice/inv_validation_28.png: cat_ok=True 7.8s
+[invoices] data/processed/classification/validation/Invoice/inv_validation_46.png: cat_ok=True 7.2s
+[invoices] data/processed/classification/validation/Invoice/inv_validation_49.png: cat_ok=True 9.5s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_0.png: cat_ok=True 2.9s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_1.png: cat_ok=True 2.6s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_2.png: cat_ok=True 2.3s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_3.png: cat_ok=True 2.7s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_4.png: cat_ok=True 2.5s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_5.png: cat_ok=True 3.8s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_6.png: cat_ok=True 2.6s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_7.png: cat_ok=True 2.6s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_8.png: cat_ok=True 2.5s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_9.png: cat_ok=True 2.1s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_10.png: cat_ok=True 2.2s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_11.png: cat_ok=True 3.5s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_12.png: cat_ok=True 2.4s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_13.png: cat_ok=True 2.9s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_14.png: cat_ok=True 2.3s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_15.png: cat_ok=True 2.5s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_16.png: cat_ok=True 2.2s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_17.png: cat_ok=True 1.8s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_18.png: cat_ok=True 2.2s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_19.png: cat_ok=True 2.9s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_20.png: cat_ok=True 3.4s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_21.png: cat_ok=True 2.8s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_22.png: cat_ok=True 2.2s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_23.png: cat_ok=True 2.5s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_24.png: cat_ok=True 5.3s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_25.png: cat_ok=True 3.2s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_26.png: cat_ok=True 4.3s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_27.png: cat_ok=True 2.3s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_28.png: cat_ok=True 2.4s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_29.png: cat_ok=True 2.0s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_30.png: cat_ok=True 2.0s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_31.png: cat_ok=True 2.2s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_32.png: cat_ok=True 3.4s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_33.png: cat_ok=True 2.5s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_34.png: cat_ok=True 3.2s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_35.png: cat_ok=True 3.4s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_36.png: cat_ok=True 3.5s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_37.png: cat_ok=True 2.9s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_39.png: cat_ok=True 3.0s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_40.png: cat_ok=True 3.0s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_41.png: cat_ok=True 5.1s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_42.png: cat_ok=True 2.7s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_43.png: cat_ok=True 2.9s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_45.png: cat_ok=True 2.5s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_46.png: cat_ok=True 1.7s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_47.png: cat_ok=True 2.3s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_48.png: cat_ok=True 2.7s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_49.png: cat_ok=True 2.4s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_50.png: cat_ok=True 2.0s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_51.png: cat_ok=True 2.3s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_52.png: cat_ok=True 2.5s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_53.png: cat_ok=True 2.3s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_54.png: cat_ok=True 2.3s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_55.png: cat_ok=True 2.3s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_56.png: cat_ok=True 2.1s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_57.png: cat_ok=True 2.7s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_58.png: cat_ok=True 2.3s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_60.png: cat_ok=True 2.0s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_61.png: cat_ok=True 2.9s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_62.png: cat_ok=True 3.2s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_63.png: cat_ok=True 2.8s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_64.png: cat_ok=True 1.8s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_65.png: cat_ok=True 2.3s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_66.png: cat_ok=True 1.8s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_67.png: cat_ok=True 2.9s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_68.png: cat_ok=True 2.6s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_69.png: cat_ok=True 3.1s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_70.png: cat_ok=True 3.0s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_71.png: cat_ok=True 2.8s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_72.png: cat_ok=True 2.7s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_73.png: cat_ok=True 2.0s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_74.png: cat_ok=True 2.0s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_75.png: cat_ok=True 2.4s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_76.png: cat_ok=True 2.7s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_77.png: cat_ok=True 2.5s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_78.png: cat_ok=True 2.7s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_79.png: cat_ok=True 3.2s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_80.png: cat_ok=True 2.4s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_81.png: cat_ok=True 2.1s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_82.png: cat_ok=True 2.9s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_83.png: cat_ok=True 2.0s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_84.png: cat_ok=True 2.3s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_85.png: cat_ok=True 2.3s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_86.png: cat_ok=True 2.2s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_87.png: cat_ok=True 2.7s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_88.png: cat_ok=True 2.9s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_89.png: cat_ok=True 2.0s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_90.png: cat_ok=True 2.6s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_91.png: cat_ok=True 2.0s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_92.png: cat_ok=True 2.3s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_93.png: cat_ok=True 2.8s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_94.png: cat_ok=True 2.7s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_95.png: cat_ok=True 2.2s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_96.png: cat_ok=True 2.3s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_97.png: cat_ok=True 2.0s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_98.png: cat_ok=True 2.4s
+[cord] data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_99.png: cat_ok=True 2.4s
+{
+ "invoices": {
+  "n_docs": 7,
+  "fields": {
+   "Invoice Number": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 7,
+    "fp": 0,
+    "fn": 0
+   },
+   "Customer Name": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 7,
+    "fp": 0,
+    "fn": 0
+   },
+   "Date": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 7,
+    "fp": 0,
+    "fn": 0
+   },
+   "Total Amount": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 7,
+    "fp": 0,
+    "fn": 0
+   },
+   "ALL (micro)": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 28,
+    "fp": 0,
+    "fn": 0
+   }
+  },
+  "line_items": {
+   "precision": 0.7077,
+   "recall": 1.0,
+   "f1": 0.8288,
+   "tp": 46,
+   "pred": 65,
+   "gt": 46
+  }
+ },
+ "cord": {
+  "n_docs": 97,
+  "fields": {
+   "Total Amount": {
+    "precision": 0.8764,
+    "recall": 0.8211,
+    "f1": 0.8478,
+    "tp": 78,
+    "fp": 11,
+    "fn": 17
+   },
+   "ALL (micro)": {
+    "precision": 0.8764,
+    "recall": 0.8211,
+    "f1": 0.8478,
+    "tp": 78,
+    "fp": 11,
+    "fn": 17
+   }
+  },
+  "line_items": {
+   "precision": 0.5154,
+   "recall": 0.719,
+   "f1": 0.6004,
+   "tp": 151,
+   "pred": 293,
+   "gt": 210
+  }
+ },
+ "pipeline_classification_accuracy": {
+  "cord": 1.0,
+  "invoices": 1.0
+ },
+ "split": "validation",
+ "runtime_seconds_mean": {
+  "load": 0.035,
+  "preprocess": 0.677,
+  "classify": 0.039,
+  "layout": 0.281,
+  "segment": 0.048,
+  "ocr": 2.05,
+  "reading_order": 0.008,
+  "extract": 0.05,
+  "total": 3.191
+ },
+ "gpu_peak_mb_max": 962.6,
+ "device": "cuda",
+ "reading_order_method": "transformer"
+}

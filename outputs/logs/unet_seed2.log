@@ -1,0 +1,63 @@
+ep 01 train 2.1460 val 2.1174 val mIoU 0.0023
+ep 02 train 1.8633 val 1.8605 val mIoU 0.0077
+ep 03 train 1.7120 val 1.5847 val mIoU 0.0661
+ep 04 train 1.5819 val 1.5063 val mIoU 0.0894
+ep 05 train 1.4614 val 1.4193 val mIoU 0.1253
+ep 06 train 1.3656 val 1.4205 val mIoU 0.0787
+ep 07 train 1.3065 val 1.2463 val mIoU 0.1376
+ep 08 train 1.2328 val 1.1794 val mIoU 0.1017
+ep 09 train 1.1739 val 1.1697 val mIoU 0.1390
+ep 10 train 1.1314 val 1.1704 val mIoU 0.1152
+ep 11 train 1.0776 val 1.2582 val mIoU 0.0974
+ep 12 train 1.0595 val 1.0918 val mIoU 0.2033
+ep 13 train 1.0196 val 1.0393 val mIoU 0.2121
+ep 14 train 0.9969 val 1.0773 val mIoU 0.2322
+ep 15 train 0.9739 val 0.9936 val mIoU 0.2504
+ep 16 train 0.9582 val 1.0198 val mIoU 0.2224
+ep 17 train 0.9410 val 0.9831 val mIoU 0.2424
+ep 18 train 0.9433 val 0.9306 val mIoU 0.2511
+ep 19 train 0.8908 val 0.9793 val mIoU 0.2469
+ep 20 train 0.8804 val 0.8858 val mIoU 0.2869
+ep 21 train 0.8627 val 0.8780 val mIoU 0.2927
+ep 22 train 0.8449 val 0.9390 val mIoU 0.2626
+ep 23 train 0.8498 val 0.8501 val mIoU 0.2937
+ep 24 train 0.8393 val 0.8811 val mIoU 0.2745
+ep 25 train 0.8120 val 0.8461 val mIoU 0.2769
+ep 26 train 0.7979 val 0.8291 val mIoU 0.3023
+ep 27 train 0.7783 val 0.8501 val mIoU 0.2939
+ep 28 train 0.7707 val 0.8477 val mIoU 0.3011
+ep 29 train 0.7727 val 0.8159 val mIoU 0.3189
+ep 30 train 0.7656 val 0.8366 val mIoU 0.2949
+ep 31 train 0.7493 val 0.8141 val mIoU 0.3362
+ep 32 train 0.7282 val 0.7871 val mIoU 0.3347
+ep 33 train 0.7257 val 0.8185 val mIoU 0.3384
+ep 34 train 0.7166 val 0.7898 val mIoU 0.3453
+ep 35 train 0.7031 val 0.7886 val mIoU 0.3527
+ep 36 train 0.7015 val 0.7896 val mIoU 0.3546
+ep 37 train 0.7047 val 0.7879 val mIoU 0.3556
+ep 38 train 0.6946 val 0.7844 val mIoU 0.3555
+ep 39 train 0.7034 val 0.7830 val mIoU 0.3555
+ep 40 train 0.6961 val 0.7838 val mIoU 0.3555
+{
+ "header": 0.29550852932184024,
+ "question": 0.39680236880292113,
+ "answer": 0.3244113357763133,
+ "other": 0.19024226031700295,
+ "foreground_binary": 0.7639395438870434,
+ "pixel_acc": 0.8951522064208984,
+ "mIoU": 0.3017411235545194,
+ "baseline_otsu_foreground_iou": 0.5158011104057314,
+ "best_epoch": 37,
+ "best_val_miou": 0.3555583817135301,
+ "train_minutes": 3.12,
+ "gpu_peak_mb": 2955.4,
+ "params_m": 1.942,
+ "hyperparams": {
+  "epochs": 40,
+  "batch_size": 8,
+  "optimizer": "Adam lr=1e-3 cosine",
+  "loss": "CE + soft Dice",
+  "input": "512x512 gray",
+  "seed": 2
+ }
+}

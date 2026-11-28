@@ -1,0 +1,722 @@
+{
+  "tensors_svd": {
+    "basics": {
+      "tensors": {
+        "scalar": {
+          "shape": [],
+          "rank": 0
+        },
+        "vector": {
+          "shape": [
+            4
+          ],
+          "rank": 1
+        },
+        "matrix": {
+          "shape": [
+            3,
+            3
+          ],
+          "rank": 2
+        },
+        "image_batch": {
+          "shape": [
+            2,
+            4,
+            5
+          ],
+          "rank": 3
+        },
+        "gaussian": {
+          "shape": [
+            2,
+            3
+          ],
+          "rank": 2
+        }
+      },
+      "broadcast_max_abs_diff_vs_loops": 0.0,
+      "matmul_max_abs_diff_vs_loops": 0.0,
+      "reshape": {
+        "in": [
+          2,
+          4,
+          5
+        ],
+        "flat": [
+          2,
+          20
+        ],
+        "roundtrip_exact": true
+      },
+      "tanh_layer_gradient_check_rel_error": 4.813072953849619e-11
+    },
+    "svd": {
+      "image_shape": [
+        64,
+        96
+      ],
+      "table": [
+        {
+          "rank": 1,
+          "relative_error": 0.3250317990486634,
+          "theory_error": 0.3250317990486633,
+          "storage_fraction": 0.026204427083333332
+        },
+        {
+          "rank": 2,
+          "relative_error": 0.2739370936792508,
+          "theory_error": 0.2739370936792507,
+          "storage_fraction": 0.052408854166666664
+        },
+        {
+          "rank": 4,
+          "relative_error": 0.20041414006286232,
+          "theory_error": 0.20041414006286223,
+          "storage_fraction": 0.10481770833333333
+        },
+        {
+          "rank": 8,
+          "relative_error": 0.022948068129035083,
+          "theory_error": 0.02294806812903508,
+          "storage_fraction": 0.20963541666666666
+        },
+        {
+          "rank": 16,
+          "relative_error": 0.017800222006256767,
+          "theory_error": 0.017800222006256767,
+          "storage_fraction": 0.4192708333333333
+        },
+        {
+          "rank": 32,
+          "relative_error": 0.010347087386955665,
+          "theory_error": 0.010347087386955662,
+          "storage_fraction": 0.8385416666666666
+        },
+        {
+          "rank": 64,
+          "relative_error": 2.4777480165865437e-15,
+          "theory_error": 0.0,
+          "storage_fraction": 1.6770833333333333
+        }
+      ],
+      "plot": "svd_document_compression.png"
+    }
+  },
+  "mp_neurons": {
+    "truth_tables": {
+      "AND": [
+        [
+          [
+            0,
+            0
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          0
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          1
+        ]
+      ],
+      "OR": [
+        [
+          [
+            0,
+            0
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          1
+        ]
+      ],
+      "NOT": [
+        [
+          [
+            0
+          ],
+          1
+        ],
+        [
+          [
+            1
+          ],
+          0
+        ]
+      ]
+    },
+    "xor_search": {
+      "configurations_tried": 325,
+      "xor_solutions_found": 0
+    }
+  },
+  "gradient_check": {
+    "network": [
+      4,
+      6,
+      5,
+      3
+    ],
+    "dtype": "float64",
+    "eps": 1e-05,
+    "rows": [
+      {
+        "loss": "ce",
+        "activation": "tanh",
+        "l2": 0.0,
+        "max_relative_error": 1.499878343189132e-10,
+        "passed_1e-5": true
+      },
+      {
+        "loss": "ce",
+        "activation": "sigmoid",
+        "l2": 0.0,
+        "max_relative_error": 2.140175580404206e-09,
+        "passed_1e-5": true
+      },
+      {
+        "loss": "ce",
+        "activation": "relu",
+        "l2": 0.0,
+        "max_relative_error": 1.16712683208568e-10,
+        "passed_1e-5": true
+      },
+      {
+        "loss": "mse",
+        "activation": "tanh",
+        "l2": 0.0,
+        "max_relative_error": 1.1659509695661148e-10,
+        "passed_1e-5": true
+      },
+      {
+        "loss": "ce",
+        "activation": "tanh",
+        "l2": 0.01,
+        "max_relative_error": 2.042314358906629e-10,
+        "passed_1e-5": true
+      }
+    ]
+  },
+  "activations": {
+    "setup": "MLP 2-8-2, Xavier, batch GD lr=0.5, 500 epochs, 2-moons (400 train/200 val)",
+    "moons": [
+      {
+        "activation": "step",
+        "final_train_loss": 0.4083151921618187,
+        "final_train_acc": 0.83,
+        "final_val_loss": 0.42435648043951846,
+        "final_val_acc": 0.825,
+        "hidden_grad_norm_at_end": 0.0
+      },
+      {
+        "activation": "sigmoid",
+        "final_train_loss": 0.30496522070310145,
+        "final_train_acc": 0.8725,
+        "final_val_loss": 0.37096669992362846,
+        "final_val_acc": 0.815,
+        "hidden_grad_norm_at_end": 0.0013256792307353806
+      },
+      {
+        "activation": "tanh",
+        "final_train_loss": 0.27305480716256186,
+        "final_train_acc": 0.8975,
+        "final_val_loss": 0.3374051412405252,
+        "final_val_acc": 0.83,
+        "hidden_grad_norm_at_end": 0.025455368015255986
+      }
+    ],
+    "xor_2-4-2_2000_epochs": {
+      "sigmoid": {
+        "final_loss": 0.0070700251270578674,
+        "accuracy": 1.0,
+        "epochs_to_loss_below_0.1": 655
+      },
+      "tanh": {
+        "final_loss": 0.0012489368424073006,
+        "accuracy": 1.0,
+        "epochs_to_loss_below_0.1": 139
+      }
+    },
+    "plots": [
+      "activations.png",
+      "activation_training.png"
+    ]
+  },
+  "optimizers": {
+    "setup": "MLP 2-16-2 tanh, Xavier seed 0, lr=0.1, 100 epochs, 2-moons",
+    "rows": [
+      {
+        "optimizer": "Batch GD",
+        "updates": 100,
+        "final_train_loss": 0.3151132297795498,
+        "final_train_acc": 0.8525,
+        "final_val_loss": 0.36301699608811583,
+        "final_val_acc": 0.825,
+        "seconds": 0.41912420000880957,
+        "epochs_to_loss_below_0.3": null
+      },
+      {
+        "optimizer": "Mini-batch SGD (32)",
+        "updates": 1300,
+        "final_train_loss": 0.2424508107651242,
+        "final_train_acc": 0.9075,
+        "final_val_loss": 0.3024060809932915,
+        "final_val_acc": 0.845,
+        "seconds": 0.9178400000091642,
+        "epochs_to_loss_below_0.3": 50
+      },
+      {
+        "optimizer": "Stochastic GD (1)",
+        "updates": 40000,
+        "final_train_loss": 0.16035309063231357,
+        "final_train_acc": 0.925,
+        "final_val_loss": 0.32102803661233564,
+        "final_val_acc": 0.9,
+        "seconds": 17.68470429998706,
+        "epochs_to_loss_below_0.3": 4
+      },
+      {
+        "optimizer": "Momentum 0.9",
+        "updates": 100,
+        "final_train_loss": 0.30339264742684646,
+        "final_train_acc": 0.8775,
+        "final_val_loss": 0.3690398057360267,
+        "final_val_acc": 0.82,
+        "seconds": 0.4125476000190247,
+        "epochs_to_loss_below_0.3": null
+      },
+      {
+        "optimizer": "Nesterov 0.9",
+        "updates": 100,
+        "final_train_loss": 0.30269722030129564,
+        "final_train_acc": 0.875,
+        "final_val_loss": 0.36769047904647395,
+        "final_val_acc": 0.82,
+        "seconds": 0.514441600011196,
+        "epochs_to_loss_below_0.3": null
+      }
+    ],
+    "plot": "optimizers.png"
+  },
+  "initialization": {
+    "setup": "MLP 2-32-32-32-32-2, batch GD lr=0.1, 300 epochs, 2-moons",
+    "rows": [
+      {
+        "activation": "tanh",
+        "init": "zeros",
+        "initial_grad_norm_W1": 0.0,
+        "final_train_loss": 0.6931471805579454,
+        "final_train_acc": 0.5,
+        "final_val_loss": 0.6931471805579454,
+        "final_val_acc": 0.5
+      },
+      {
+        "activation": "tanh",
+        "init": "small",
+        "initial_grad_norm_W1": 3.2298895673996756e-06,
+        "final_train_loss": 0.6931471725612005,
+        "final_train_acc": 0.66,
+        "final_val_loss": 0.6931471747120388,
+        "final_val_acc": 0.62
+      },
+      {
+        "activation": "tanh",
+        "init": "xavier",
+        "initial_grad_norm_W1": 0.3368400298849448,
+        "final_train_loss": 0.30321665033509676,
+        "final_train_acc": 0.875,
+        "final_val_loss": 0.3707646111068135,
+        "final_val_acc": 0.82
+      },
+      {
+        "activation": "tanh",
+        "init": "he",
+        "initial_grad_norm_W1": 0.2858498482785372,
+        "final_train_loss": 0.1182764184179618,
+        "final_train_acc": 0.9525,
+        "final_val_loss": 0.23127031332153464,
+        "final_val_acc": 0.915
+      },
+      {
+        "activation": "relu",
+        "init": "zeros",
+        "initial_grad_norm_W1": 0.0,
+        "final_train_loss": 0.6931471805579454,
+        "final_train_acc": 0.5,
+        "final_val_loss": 0.6931471805579454,
+        "final_val_acc": 0.5
+      },
+      {
+        "activation": "relu",
+        "init": "small",
+        "initial_grad_norm_W1": 6.610507319671963e-07,
+        "final_train_loss": 0.6931471359763254,
+        "final_train_acc": 0.8475,
+        "final_val_loss": 0.6931471398038593,
+        "final_val_acc": 0.81
+      },
+      {
+        "activation": "relu",
+        "init": "xavier",
+        "initial_grad_norm_W1": 0.09109992035769231,
+        "final_train_loss": 0.14065759923901694,
+        "final_train_acc": 0.945,
+        "final_val_loss": 0.23511826639028954,
+        "final_val_acc": 0.905
+      },
+      {
+        "activation": "relu",
+        "init": "he",
+        "initial_grad_norm_W1": 0.3660617784994682,
+        "final_train_loss": 0.11414470236004247,
+        "final_train_acc": 0.95,
+        "final_val_loss": 0.24630887451733333,
+        "final_val_acc": 0.91
+      }
+    ],
+    "plot": "initialization.png"
+  },
+  "normalization": {
+    "setup": "MLP 2-16-2 tanh, batch GD lr=0.1, 300 epochs; feature 2 = 100*x2+500",
+    "rows": [
+      {
+        "standardize": false,
+        "final_train_loss": 0.6931471805575492,
+        "final_train_acc": 0.6275,
+        "final_val_loss": 0.6931471805577648,
+        "final_val_acc": 0.605
+      },
+      {
+        "standardize": true,
+        "final_train_loss": 0.29773483415095203,
+        "final_train_acc": 0.88,
+        "final_val_loss": 0.3637677975173996,
+        "final_val_acc": 0.82
+      }
+    ],
+    "plot": "normalization.png"
+  },
+  "regularization": {
+    "setup": "30 noisy training points (2-moons, noise 0.3), 500 validation points; MLP 2-64-64-2 tanh; Momentum lr=0.05 mu=0.9, full batch, 1000 epochs",
+    "rows": [
+      {
+        "regularization": "none",
+        "final_train_loss": 0.006500980210498746,
+        "final_train_acc": 1.0,
+        "final_val_loss": 1.1963300750444235,
+        "final_val_acc": 0.884,
+        "best_val_acc": 0.886,
+        "best_epoch": 659,
+        "generalization_gap_acc": 0.11599999999999999
+      },
+      {
+        "regularization": "L2 1e-3",
+        "final_train_loss": 0.014707193951736277,
+        "final_train_acc": 1.0,
+        "final_val_loss": 0.8944785683666299,
+        "final_val_acc": 0.884,
+        "best_val_acc": 0.886,
+        "best_epoch": 929,
+        "generalization_gap_acc": 0.11599999999999999
+      },
+      {
+        "regularization": "L2 1e-2",
+        "final_train_loss": 0.17542480992055168,
+        "final_train_acc": 0.9333333333333333,
+        "final_val_loss": 0.439458290770315,
+        "final_val_acc": 0.824,
+        "best_val_acc": 0.838,
+        "best_epoch": 27,
+        "generalization_gap_acc": 0.1093333333333334
+      },
+      {
+        "regularization": "dropout 0.5",
+        "final_train_loss": 0.17390284536432757,
+        "final_train_acc": 0.9333333333333333,
+        "final_val_loss": 0.4956925337666648,
+        "final_val_acc": 0.824,
+        "best_val_acc": 0.832,
+        "best_epoch": 3,
+        "generalization_gap_acc": 0.1093333333333334
+      }
+    ],
+    "plot": "regularization.png"
+  },
+  "augmentation": {
+    "setup": "30 noisy training points (2-moons, noise 0.3), 500 validation points; MLP 2-64-64-2 tanh; Momentum lr=0.05 mu=0.9, full batch, 1000 epochs; augmentation regenerated every epoch",
+    "rows": [
+      {
+        "augmentation": "none",
+        "final_train_loss": 0.006500980210498746,
+        "final_train_acc": 1.0,
+        "final_val_loss": 1.1963300750444235,
+        "final_val_acc": 0.884,
+        "best_val_acc": 0.886,
+        "best_epoch": 659,
+        "generalization_gap_acc": 0.11599999999999999
+      },
+      {
+        "augmentation": "gaussian jitter x5 (sigma=0.15)",
+        "final_train_loss": 0.045129203763423484,
+        "final_train_acc": 1.0,
+        "final_val_loss": 0.45616793634724867,
+        "final_val_acc": 0.882,
+        "best_val_acc": 0.892,
+        "best_epoch": 929,
+        "generalization_gap_acc": 0.118
+      }
+    ],
+    "plot": "augmentation.png"
+  },
+  "hyperparameters": {
+    "setup": "MLP 2-H-2 tanh, batch GD, 200 epochs; selected on validation, reported on held-out test",
+    "learning_rates": [
+      0.01,
+      0.03,
+      0.1,
+      0.3,
+      1.0
+    ],
+    "hidden_sizes": [
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "val_acc_grid": [
+      [
+        0.68,
+        0.595,
+        0.8,
+        0.795,
+        0.805
+      ],
+      [
+        0.78,
+        0.77,
+        0.825,
+        0.82,
+        0.82
+      ],
+      [
+        0.82,
+        0.82,
+        0.825,
+        0.825,
+        0.825
+      ],
+      [
+        0.82,
+        0.82,
+        0.82,
+        0.82,
+        0.82
+      ],
+      [
+        0.82,
+        0.82,
+        0.825,
+        0.895,
+        0.91
+      ]
+    ],
+    "best": {
+      "lr": 1.0,
+      "hidden": 32,
+      "val_acc": 0.91,
+      "test_acc": 0.955
+    },
+    "plot": "hyperparameter_heatmap.png"
+  },
+  "doc_glyphs": {
+    "setup": "8x8 synthetic layout glyphs (text/table/figure), +-1 px shift, 12% pixel flips; 300 samples split 180/60/60; MLP 64-32-3 tanh, Momentum lr=0.05, batch 16, 60 epochs",
+    "classes": [
+      "text",
+      "table",
+      "figure"
+    ],
+    "final_train_loss": 0.0014441369089628364,
+    "final_train_acc": 1.0,
+    "final_val_loss": 0.13544803159296365,
+    "final_val_acc": 0.9166666666666666,
+    "test_acc": 0.95,
+    "test_confusion_matrix(rows=true)": [
+      [
+        19,
+        1,
+        1
+      ],
+      [
+        0,
+        23,
+        0
+      ],
+      [
+        1,
+        0,
+        15
+      ]
+    ],
+    "parameters": 2179,
+    "plot": "doc_glyph_samples.png"
+  },
+  "learning_rules": {
+    "oja": {
+      "abs_cosine_with_pc1": 0.999857561620412,
+      "final_norm": 1.0003114057071631,
+      "w": [
+        0.9181011249723915,
+        0.3971312537590938
+      ],
+      "pc1_svd": [
+        -0.9243851521111726,
+        -0.3814604705030448
+      ]
+    },
+    "hebbian": {
+      "norm_per_epoch": [
+        1.7252235258256101,
+        442.75377633326207,
+        113686.22185035243,
+        29183242.18115856,
+        7493055134.46795
+      ],
+      "abs_cosine_with_pc1": 0.9999969117101062
+    },
+    "competitive": {
+      "purity": 0.9933333333333333,
+      "prototypes": [
+        [
+          3.949823894760919,
+          3.970004253401989
+        ],
+        [
+          -0.019943218936989724,
+          5.050509243073363
+        ],
+        [
+          -0.05984435014916916,
+          0.07244610594257783
+        ]
+      ],
+      "max_dist_prototype_to_nearest_true_centre": 0.09396693307232909
+    },
+    "perceptron": {
+      "blobs_epochs_until_no_errors": 3,
+      "blobs_final_errors": 0,
+      "blobs_accuracy": 1.0,
+      "xor_errors_last_epoch_after_50": 4
+    },
+    "delta_rule": {
+      "mse_first_epoch": 0.25200581336022254,
+      "mse_last_epoch": 0.09054665551027194,
+      "accuracy": 1.0
+    },
+    "hopfield": {
+      "patterns": [
+        "T",
+        "L",
+        "X"
+      ],
+      "recall": [
+        {
+          "bits_flipped_of_25": 2,
+          "trials": 30,
+          "exact_recall": 30,
+          "energy_non_increasing": true
+        },
+        {
+          "bits_flipped_of_25": 4,
+          "trials": 30,
+          "exact_recall": 30,
+          "energy_non_increasing": true
+        },
+        {
+          "bits_flipped_of_25": 6,
+          "trials": 30,
+          "exact_recall": 29,
+          "energy_non_increasing": true
+        },
+        {
+          "bits_flipped_of_25": 8,
+          "trials": 30,
+          "exact_recall": 21,
+          "energy_non_increasing": true
+        }
+      ],
+      "example_energy_start": -5.76,
+      "example_energy_end": -11.2,
+      "stored_pattern_energies": [
+        -11.2,
+        -11.2,
+        -11.04
+      ]
+    },
+    "rbm": {
+      "setup": "25 visible / 12 hidden, CD-1, lr 0.1, 300 epochs, 120 noisy copies (5% flips) of T/L/X",
+      "clean_recon_mse_before": 0.24978846367907057,
+      "clean_recon_mse_after": 0.0008908449616900964,
+      "train_recon_mse_first_epoch": 0.21546042629239845,
+      "train_recon_mse_last_epoch": 0.04179809769691955,
+      "denoise_10pct_flips_input_mse": 0.02666666666666667,
+      "denoise_10pct_flips_output_mse": 0.0022995361289257863,
+      "denoise_binary_pixel_errors_after_threshold": 0
+    },
+    "plots": [
+      "learning_rules.png",
+      "hopfield_recall.png",
+      "rbm_reconstruction.png"
+    ]
+  },
+  "timings": {
+    "tensors_svd": 0.7405891999951564,
+    "mp_neurons": 0.0025151000008918345,
+    "gradient_check": 0.07489250000799075,
+    "activations": 7.183848000015132,
+    "optimizers": 20.687633199995616,
+    "initialization": 36.92285429997719,
+    "normalization": 3.539642699994147,
+    "regularization": 45.29954290000023,
+    "augmentation": 30.455259100010153,
+    "hyperparameters": 20.460502700007055,
+    "doc_glyphs": 1.2824138999858405,
+    "learning_rules": 4.716102199978195
+  },
+  "runtime_seconds": 171.36829610000132
+}

@@ -1,0 +1,30 @@
+DocuVisionAI\venv\Lib\site-packages\torchmetrics\utilities\prints.py:43: UserWarning: Encountered more than 100 detections in a single image. This means that certain detections with the lowest scores will be ignored, that may have an undesirable impact on performance. Please consider adjusting the `max_detection_threshold` to suit your use case. To disable this warning, set attribute class `warn_on_many_detections=False`, after initializing the metric.
+  warnings.warn(*args, **kwargs)
+train 129 val 20 test 50
+ep 01 loss 1.4290 val mAP 0.0168 mAP50 0.0444
+ep 02 loss 0.9909 val mAP 0.0378 mAP50 0.0880
+ep 03 loss 0.9176 val mAP 0.0620 mAP50 0.1331
+ep 04 loss 0.8231 val mAP 0.0867 mAP50 0.1832
+ep 05 loss 0.7901 val mAP 0.0749 mAP50 0.1735
+ep 06 loss 0.7615 val mAP 0.0979 mAP50 0.2137
+ep 07 loss 0.7334 val mAP 0.1253 mAP50 0.2500
+Traceback (most recent call last):
+  File "DocuVisionAI\experiments\train_detector.py", line 176, in <module>
+    main()
+  File "DocuVisionAI\experiments\train_detector.py", line 132, in main
+    for xs, ts in tl:
+                  ^^
+  File "DocuVisionAI\venv\Lib\site-packages\torch\utils\data\dataloader.py", line 741, in __next__
+    data = self._next_data()
+           ^^^^^^^^^^^^^^^^^
+  File "DocuVisionAI\venv\Lib\site-packages\torch\utils\data\dataloader.py", line 801, in _next_data
+    data = self._dataset_fetcher.fetch(index)  # may raise StopIteration
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "DocuVisionAI\venv\Lib\site-packages\torch\utils\data\_utils\fetch.py", line 54, in fetch
+    data = [self.dataset[idx] for idx in possibly_batched_index]
+            ~~~~~~~~~~~~^^^^^
+  File "DocuVisionAI\experiments\train_detector.py", line 37, in __getitem__
+    img = cv2.cvtColor(cv2.imread(str(ROOT / it["image"])), cv2.COLOR_BGR2RGB)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+cv2.error: OpenCV(4.10.0) D:\a\opencv-python\opencv-python\opencv\modules\core\src\alloc.cpp:73: error: (-4:Insufficient memory) Failed to allocate 2406000 bytes in function 'cv::OutOfMemoryError'
+

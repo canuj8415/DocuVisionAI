@@ -1,0 +1,80 @@
+split counts {'train': {'Application Form': 174, 'Invoice': 78, 'Receipt': 189}, 'validation': {'Application Form': 45, 'Invoice': 32, 'Receipt': 97}, 'test': {'Application Form': 75, 'Invoice': 51, 'Receipt': 100}}
+added 20 synthetic training docs x5
+[resnet18_plus_synth_seed3] ep 01 loss 0.5167 acc 0.7708 val_loss 0.3579 val_acc 0.8678
+[resnet18_plus_synth_seed3] ep 02 loss 0.2207 acc 0.9242 val_loss 0.3122 val_acc 0.8793
+[resnet18_plus_synth_seed3] ep 03 loss 0.1204 acc 0.9612 val_loss 0.2233 val_acc 0.9023
+[resnet18_plus_synth_seed3] ep 04 loss 0.1090 acc 0.9686 val_loss 0.2350 val_acc 0.9080
+[resnet18_plus_synth_seed3] ep 05 loss 0.0854 acc 0.9760 val_loss 0.2534 val_acc 0.8966
+[resnet18_plus_synth_seed3] ep 06 loss 0.0718 acc 0.9741 val_loss 0.2083 val_acc 0.9138
+[resnet18_plus_synth_seed3] ep 07 loss 0.0469 acc 0.9908 val_loss 0.2690 val_acc 0.9023
+[resnet18_plus_synth_seed3] ep 08 loss 0.0339 acc 0.9963 val_loss 0.3004 val_acc 0.8966
+[resnet18_plus_synth_seed3] ep 09 loss 0.0420 acc 0.9908 val_loss 0.2855 val_acc 0.8908
+[resnet18_plus_synth_seed3] ep 10 loss 0.0368 acc 0.9963 val_loss 0.2731 val_acc 0.8966
+{
+ "accuracy": 0.9557522123893806,
+ "macro_precision": 0.9468150896722326,
+ "macro_recall": 0.9430065359477124,
+ "macro_f1": 0.9447368421052632,
+ "arch": "resnet18",
+ "tag": "resnet18_plus_synth_seed3",
+ "best_epoch": 6,
+ "best_val_acc": 0.9137931034482759,
+ "train_minutes": 0.66,
+ "gpu_peak_mb": 885.0,
+ "ms_per_image": 1.57,
+ "trainable_params_m": 11.178,
+ "hyperparams": {
+  "epochs": 10,
+  "lr": 0.0001,
+  "optimizer": "AdamW wd=1e-4 cosine",
+  "batch": 32,
+  "loss": "class-weighted cross-entropy",
+  "seed": 3
+ },
+ "confusion": [
+  [
+   71,
+   4,
+   0
+  ],
+  [
+   6,
+   45,
+   0
+  ],
+  [
+   0,
+   0,
+   100
+  ]
+ ],
+ "synthetic_ood_test": {
+  "n": 10,
+  "accuracy": 1.0,
+  "confusion": [
+   [
+    3,
+    0,
+    0
+   ],
+   [
+    0,
+    3,
+    0
+   ],
+   [
+    0,
+    0,
+    4
+   ]
+  ]
+ },
+ "robustness_test_accuracy": {
+  "clean": 0.9558,
+  "gaussian_blur": 0.9469,
+  "gaussian_noise": 0.9558,
+  "rotation_5deg": 0.9381,
+  "jpeg_q15": 0.9558,
+  "low_contrast": 0.9425
+ }
+}

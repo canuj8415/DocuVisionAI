@@ -1,0 +1,1904 @@
+{
+  "results": {
+    "invoices": {
+      "n_docs": 7,
+      "fields": {
+        "Invoice Number": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 7,
+          "fp": 0,
+          "fn": 0
+        },
+        "Customer Name": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 7,
+          "fp": 0,
+          "fn": 0
+        },
+        "Date": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 7,
+          "fp": 0,
+          "fn": 0
+        },
+        "Total Amount": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 7,
+          "fp": 0,
+          "fn": 0
+        },
+        "ALL (micro)": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 28,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "line_items": {
+        "precision": 0.7077,
+        "recall": 1.0,
+        "f1": 0.8288,
+        "tp": 46,
+        "pred": 65,
+        "gt": 46
+      }
+    },
+    "cord": {
+      "n_docs": 97,
+      "fields": {
+        "Total Amount": {
+          "precision": 0.8764,
+          "recall": 0.8211,
+          "f1": 0.8478,
+          "tp": 78,
+          "fp": 11,
+          "fn": 17
+        },
+        "ALL (micro)": {
+          "precision": 0.8764,
+          "recall": 0.8211,
+          "f1": 0.8478,
+          "tp": 78,
+          "fp": 11,
+          "fn": 17
+        }
+      },
+      "line_items": {
+        "precision": 0.5154,
+        "recall": 0.719,
+        "f1": 0.6004,
+        "tp": 151,
+        "pred": 293,
+        "gt": 210
+      }
+    },
+    "pipeline_classification_accuracy": {
+      "cord": 1.0,
+      "invoices": 1.0
+    },
+    "edge_cases": [],
+    "split": "validation",
+    "runtime_seconds_mean": {
+      "load": 0.035,
+      "preprocess": 0.677,
+      "classify": 0.039,
+      "layout": 0.281,
+      "segment": 0.048,
+      "ocr": 2.05,
+      "reading_order": 0.008,
+      "extract": 0.05,
+      "total": 3.191
+    },
+    "gpu_peak_mb_max": 962.6,
+    "device": "cuda",
+    "reading_order_method": "transformer"
+  },
+  "per_document": [
+    {
+      "set": "invoices",
+      "file": "data/processed/classification/validation/Invoice/inv_validation_6.png",
+      "predicted_category": "Invoice",
+      "category_correct": true,
+      "pred_fields": {
+        "Invoice Number": "79128264",
+        "Customer Name": "Pearson, Gibbs and Ayala",
+        "Date": "12/31/2014",
+        "Total Amount": "$382,98"
+      },
+      "gt_fields": {
+        "Invoice Number": "79128264",
+        "Customer Name": "Pearson, Gibbs and Ayala 795 Brittany Points Suite 504 Riceland, AZ 55140",
+        "Date": "12/31/2014",
+        "Total Amount": "$ 382,98"
+      },
+      "n_items_pred": 7,
+      "n_items_gt": 5,
+      "total_s": 28.811
+    },
+    {
+      "set": "invoices",
+      "file": "data/processed/classification/validation/Invoice/inv_validation_12.png",
+      "predicted_category": "Invoice",
+      "category_correct": true,
+      "pred_fields": {
+        "Invoice Number": "75367021",
+        "Customer Name": "Lawrence, Stevens and Robinson",
+        "Date": "11/12/2018",
+        "Total Amount": "$36 651,71"
+      },
+      "gt_fields": {
+        "Invoice Number": "75367021",
+        "Customer Name": "Lawrence, Stevens and Robinson Unit 4195 Box 3361 DPO AP 86918",
+        "Date": "11/12/2018",
+        "Total Amount": "$36651,71"
+      },
+      "n_items_pred": 10,
+      "n_items_gt": 7,
+      "total_s": 10.098
+    },
+    {
+      "set": "invoices",
+      "file": "data/processed/classification/validation/Invoice/inv_validation_13.png",
+      "predicted_category": "Invoice",
+      "category_correct": true,
+      "pred_fields": {
+        "Invoice Number": "76903393",
+        "Customer Name": "King-Wells",
+        "Date": "07/24/2012",
+        "Total Amount": "$5 230,40"
+      },
+      "gt_fields": {
+        "Invoice Number": "76903393",
+        "Customer Name": "King-Wells 014 Julia Locks Johnbury, KY 64775",
+        "Date": "07/24/2012",
+        "Total Amount": "$5230,40"
+      },
+      "n_items_pred": 13,
+      "n_items_gt": 7,
+      "total_s": 7.85
+    },
+    {
+      "set": "invoices",
+      "file": "data/processed/classification/validation/Invoice/inv_validation_20.png",
+      "predicted_category": "Invoice",
+      "category_correct": true,
+      "pred_fields": {
+        "Invoice Number": "94404257",
+        "Customer Name": "Sandoval-Phillips",
+        "Date": "07/03/2013",
+        "Total Amount": "$138,90"
+      },
+      "gt_fields": {
+        "Invoice Number": "94404257",
+        "Customer Name": "Sandoval-Phillips 23699 James Villages Suite 818 West Tamara, MS 58825",
+        "Date": "07/03/2013",
+        "Total Amount": "$ 138,90"
+      },
+      "n_items_pred": 9,
+      "n_items_gt": 7,
+      "total_s": 7.504
+    },
+    {
+      "set": "invoices",
+      "file": "data/processed/classification/validation/Invoice/inv_validation_28.png",
+      "predicted_category": "Invoice",
+      "category_correct": true,
+      "pred_fields": {
+        "Invoice Number": "97675851",
+        "Customer Name": "Smith, Reynolds and Dunn",
+        "Date": "05/25/2016",
+        "Total Amount": "$154,74"
+      },
+      "gt_fields": {
+        "Invoice Number": "97675851",
+        "Customer Name": "Smith, Reynolds and Dunn 54702 Amanda Light Apt. 767 Bryantbury, UT 94774",
+        "Date": "05/25/2016",
+        "Total Amount": "$ 154,74"
+      },
+      "n_items_pred": 8,
+      "n_items_gt": 7,
+      "total_s": 7.754
+    },
+    {
+      "set": "invoices",
+      "file": "data/processed/classification/validation/Invoice/inv_validation_46.png",
+      "predicted_category": "Invoice",
+      "category_correct": true,
+      "pred_fields": {
+        "Invoice Number": "81384146",
+        "Customer Name": "Golden PLC",
+        "Date": "01/24/2015",
+        "Total Amount": "$356,68"
+      },
+      "gt_fields": {
+        "Invoice Number": "81384146",
+        "Customer Name": "Golden PLC 51414 Jennifer Drive Suite 090 Brandystad, WI 43381",
+        "Date": "01/24/2015",
+        "Total Amount": "$ 356,68"
+      },
+      "n_items_pred": 9,
+      "n_items_gt": 6,
+      "total_s": 7.236
+    },
+    {
+      "set": "invoices",
+      "file": "data/processed/classification/validation/Invoice/inv_validation_49.png",
+      "predicted_category": "Invoice",
+      "category_correct": true,
+      "pred_fields": {
+        "Invoice Number": "40949664",
+        "Customer Name": "Taylor PLC",
+        "Date": "05/12/2020",
+        "Total Amount": "$421,25"
+      },
+      "gt_fields": {
+        "Invoice Number": "40949664",
+        "Customer Name": "Taylor PLC Unit 8528 Box 8676 DPO AE 62685",
+        "Date": "05/12/2020",
+        "Total Amount": "$ 421,25"
+      },
+      "n_items_pred": 9,
+      "n_items_gt": 7,
+      "total_s": 9.456
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_0.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "Tme",
+        "Date": "Not Found",
+        "Total Amount": "4,500"
+      },
+      "gt_fields": {
+        "Total Amount": "45,500"
+      },
+      "n_items_pred": 2,
+      "n_items_gt": 3,
+      "total_s": 2.886
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_1.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "Kopi Susu Kolonel 23.000",
+        "Date": "Not Found",
+        "Total Amount": "23.000"
+      },
+      "gt_fields": {
+        "Total Amount": "23.000"
+      },
+      "n_items_pred": 3,
+      "n_items_gt": 1,
+      "total_s": 2.618
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_2.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "1S-Ovaltine 20,000 20,000",
+        "Date": "Not Found",
+        "Total Amount": "20,000"
+      },
+      "gt_fields": {
+        "Total Amount": "20,000"
+      },
+      "n_items_pred": 2,
+      "n_items_gt": 1,
+      "total_s": 2.342
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_3.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "1X M-Caramel Black Tea @28,000 28,000",
+        "Date": "Not Found",
+        "Total Amount": "28,000"
+      },
+      "gt_fields": {
+        "Total Amount": "28,000"
+      },
+      "n_items_pred": 1,
+      "n_items_gt": 1,
+      "total_s": 2.689
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_4.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "BBQ Chicken 41,000",
+        "Date": "Not Found",
+        "Total Amount": "41,000"
+      },
+      "gt_fields": {
+        "Total Amount": "41,000"
+      },
+      "n_items_pred": 2,
+      "n_items_gt": 1,
+      "total_s": 2.501
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_5.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "LE MINERAL 8.000",
+        "Date": "Not Found",
+        "Total Amount": "8,000"
+      },
+      "gt_fields": {
+        "Total Amount": "8,000"
+      },
+      "n_items_pred": 2,
+      "n_items_gt": 1,
+      "total_s": 3.814
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_6.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "I1JIING",
+        "Date": "Not Found",
+        "Total Amount": "123,000"
+      },
+      "gt_fields": {
+        "Total Amount": "123,000"
+      },
+      "n_items_pred": 3,
+      "n_items_gt": 3,
+      "total_s": 2.647
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_7.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "Choco Devil -9,545",
+        "Date": "Not Found",
+        "Total Amount": "40,500"
+      },
+      "gt_fields": {
+        "Total Amount": "59,500"
+      },
+      "n_items_pred": 2,
+      "n_items_gt": 1,
+      "total_s": 2.605
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_8.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "Dad",
+        "Date": "Not Found",
+        "Total Amount": "11,700"
+      },
+      "gt_fields": {
+        "Total Amount": "11,700"
+      },
+      "n_items_pred": 2,
+      "n_items_gt": 2,
+      "total_s": 2.507
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_9.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "XXI",
+        "Date": "Not Found",
+        "Total Amount": "20.000"
+      },
+      "gt_fields": {
+        "Total Amount": "20,000"
+      },
+      "n_items_pred": 2,
+      "n_items_gt": 1,
+      "total_s": 2.129
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_10.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "2 Serbu 1",
+        "Date": "Not Found",
+        "Total Amount": "60.000"
+      },
+      "gt_fields": {
+        "Total Amount": "60.000"
+      },
+      "n_items_pred": 3,
+      "n_items_gt": 2,
+      "total_s": 2.19
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_11.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "Se'I Sapi Sambal Matah ( R ) 1 20.000",
+        "Date": "Not Found",
+        "Total Amount": "89.100"
+      },
+      "gt_fields": {
+        "Total Amount": "89.100"
+      },
+      "n_items_pred": 7,
+      "n_items_gt": 4,
+      "total_s": 3.55
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_12.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "ES KOPI SUSU4 72.000",
+        "Date": "Not Found",
+        "Total Amount": "72.000"
+      },
+      "gt_fields": {
+        "Total Amount": "72.000"
+      },
+      "n_items_pred": 3,
+      "n_items_gt": 1,
+      "total_s": 2.363
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_13.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "BORNGA",
+        "Date": "Not Found",
+        "Total Amount": "45,500"
+      },
+      "gt_fields": {
+        "Total Amount": "45,500"
+      },
+      "n_items_pred": 2,
+      "n_items_gt": 2,
+      "total_s": 2.919
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_14.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "Arem Arem",
+        "Date": "Not Found",
+        "Total Amount": "39.600"
+      },
+      "gt_fields": {
+        "Total Amount": "Rp 39.600"
+      },
+      "n_items_pred": 1,
+      "n_items_gt": 2,
+      "total_s": 2.287
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_15.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "Arem Arem",
+        "Date": "Not Found",
+        "Total Amount": "59.400"
+      },
+      "gt_fields": {
+        "Total Amount": "Rp 59.400"
+      },
+      "n_items_pred": 0,
+      "n_items_gt": 2,
+      "total_s": 2.511
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_16.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "TOTAL 20",
+        "Date": "Not Found",
+        "Total Amount": "20"
+      },
+      "gt_fields": {
+        "Total Amount": "20,000"
+      },
+      "n_items_pred": 1,
+      "n_items_gt": 1,
+      "total_s": 2.16
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_17.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "LEMONADE 16OZ",
+        "Date": "Not Found",
+        "Total Amount": "20,000"
+      },
+      "gt_fields": {
+        "Total Amount": "20,000"
+      },
+      "n_items_pred": 2,
+      "n_items_gt": 1,
+      "total_s": 1.8
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_18.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "beef c roll 3pcs",
+        "Date": "Not Found",
+        "Total Amount": "25,000"
+      },
+      "gt_fields": {
+        "Total Amount": "25,000"
+      },
+      "n_items_pred": 0,
+      "n_items_gt": 2,
+      "total_s": 2.222
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_19.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "GREEN TEA (CLAS 13,000",
+        "Date": "Not Found",
+        "Total Amount": "7,500"
+      },
+      "gt_fields": {
+        "Total Amount": "42,500"
+      },
+      "n_items_pred": 3,
+      "n_items_gt": 3,
+      "total_s": 2.888
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_20.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "JAMUR 10,000",
+        "Date": "Not Found",
+        "Total Amount": "16,500"
+      },
+      "gt_fields": {
+        "Total Amount": "16,500"
+      },
+      "n_items_pred": 2,
+      "n_items_gt": 2,
+      "total_s": 3.413
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_21.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "1 Mango Lemon Tea Rp29,090",
+        "Date": "Not Found",
+        "Total Amount": "224,908"
+      },
+      "gt_fields": {
+        "Total Amount": "Rp 224,908"
+      },
+      "n_items_pred": 5,
+      "n_items_gt": 4,
+      "total_s": 2.813
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_22.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "5 Free Mini Candle",
+        "Date": "Not Found",
+        "Total Amount": "308,000"
+      },
+      "gt_fields": {
+        "Total Amount": "308,000"
+      },
+      "n_items_pred": 3,
+      "n_items_gt": 1,
+      "total_s": 2.242
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_23.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "M 1 BUBBLE GUM",
+        "Date": "Not Found",
+        "Total Amount": "1.818"
+      },
+      "gt_fields": {
+        "Total Amount": "20.000"
+      },
+      "n_items_pred": 1,
+      "n_items_gt": 1,
+      "total_s": 2.495
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_24.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "1 PAIN AU CHOCOLATE 11,000",
+        "Date": "Not Found",
+        "Total Amount": "100,000"
+      },
+      "gt_fields": {
+        "Total Amount": "80,500"
+      },
+      "n_items_pred": 6,
+      "n_items_gt": 6,
+      "total_s": 5.333
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_25.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "1Prs Sop Sui Jiao 33,000",
+        "Date": "Not Found",
+        "Total Amount": "207,900"
+      },
+      "gt_fields": {
+        "Total Amount": "207,900"
+      },
+      "n_items_pred": 9,
+      "n_items_gt": 7,
+      "total_s": 3.226
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_26.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "NASI MERAH/PUTIH",
+        "Date": "Not Found",
+        "Total Amount": "35.000"
+      },
+      "gt_fields": {
+        "Total Amount": "Rp. 35.000"
+      },
+      "n_items_pred": 0,
+      "n_items_gt": 5,
+      "total_s": 4.309
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_27.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "THAI ICED TEA (L)",
+        "Date": "Not Found",
+        "Total Amount": "17,999"
+      },
+      "gt_fields": {
+        "Total Amount": "17,999"
+      },
+      "n_items_pred": 1,
+      "n_items_gt": 1,
+      "total_s": 2.278
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_28.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "ELEPHANT READ BEAN",
+        "Date": "Not Found",
+        "Total Amount": "22,000"
+      },
+      "gt_fields": {
+        "Total Amount": "22,000"
+      },
+      "n_items_pred": 0,
+      "n_items_gt": 2,
+      "total_s": 2.369
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_29.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "Sabun Beras 1",
+        "Date": "Not Found",
+        "Total Amount": "Not Found"
+      },
+      "gt_fields": {
+        "Total Amount": ""
+      },
+      "n_items_pred": 2,
+      "n_items_gt": 1,
+      "total_s": 1.986
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_30.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "1 REDBEAN BREAD 9,000",
+        "Date": "Not Found",
+        "Total Amount": "21,001"
+      },
+      "gt_fields": {
+        "Total Amount": "21,000"
+      },
+      "n_items_pred": 2,
+      "n_items_gt": 2,
+      "total_s": 1.963
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_31.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "1 PREMIUM TOAST PAN BREAD 24,000",
+        "Date": "Not Found",
+        "Total Amount": "24,000"
+      },
+      "gt_fields": {
+        "Total Amount": "24,000"
+      },
+      "n_items_pred": 1,
+      "n_items_gt": 1,
+      "total_s": 2.244
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_32.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "COMBILOICK",
+        "Date": "Not Found",
+        "Total Amount": "Not Found"
+      },
+      "gt_fields": {
+        "Total Amount": "6.000"
+      },
+      "n_items_pred": 1,
+      "n_items_gt": 1,
+      "total_s": 3.371
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_33.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "1 GRAINS PAN BREAD 20,500",
+        "Date": "Not Found",
+        "Total Amount": "57,500"
+      },
+      "gt_fields": {
+        "Total Amount": "57,500"
+      },
+      "n_items_pred": 3,
+      "n_items_gt": 2,
+      "total_s": 2.512
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_34.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "1 GRILLED BABY POTATO (R 50,500",
+        "Date": "Not Found",
+        "Total Amount": "283,338"
+      },
+      "gt_fields": {
+        "Total Amount": "283,338"
+      },
+      "n_items_pred": 8,
+      "n_items_gt": 4,
+      "total_s": 3.193
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_35.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "1 BLACK PEPPER MEATBALL 76,500",
+        "Date": "Not Found",
+        "Total Amount": "304,326"
+      },
+      "gt_fields": {
+        "Total Amount": "304,326"
+      },
+      "n_items_pred": 7,
+      "n_items_gt": 4,
+      "total_s": 3.38
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_36.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "Soft Ori 3 Top 17,272",
+        "Date": "Not Found",
+        "Total Amount": "18,999"
+      },
+      "gt_fields": {
+        "Total Amount": "18,999"
+      },
+      "n_items_pred": 2,
+      "n_items_gt": 1,
+      "total_s": 3.473
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_37.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "Ice Lemon Tea 13,636",
+        "Date": "Not Found",
+        "Total Amount": "70,000"
+      },
+      "gt_fields": {
+        "Total Amount": "70,000"
+      },
+      "n_items_pred": 2,
+      "n_items_gt": 2,
+      "total_s": 2.861
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_39.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "RINT",
+        "Date": "Not Found",
+        "Total Amount": "97,900"
+      },
+      "gt_fields": {
+        "Total Amount": "97,900"
+      },
+      "n_items_pred": 5,
+      "n_items_gt": 5,
+      "total_s": 2.986
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_40.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "Gojek Chicken 95,000",
+        "Date": "Not Found",
+        "Total Amount": "379,500"
+      },
+      "gt_fields": {
+        "Total Amount": "379,500"
+      },
+      "n_items_pred": 4,
+      "n_items_gt": 3,
+      "total_s": 3.017
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_41.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "sir",
+        "Date": "Not Found",
+        "Total Amount": "2,352,460"
+      },
+      "gt_fields": {
+        "Total Amount": "2,352,460"
+      },
+      "n_items_pred": 12,
+      "n_items_gt": 11,
+      "total_s": 5.065
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_42.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "STIX CINNAMON 19,000",
+        "Date": "Not Found",
+        "Total Amount": "53,000"
+      },
+      "gt_fields": {
+        "Total Amount": "53,000"
+      },
+      "n_items_pred": 2,
+      "n_items_gt": 3,
+      "total_s": 2.719
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_43.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "ROTI UNYIL 170 272.000",
+        "Date": "Not Found",
+        "Total Amount": "278.000"
+      },
+      "gt_fields": {
+        "Total Amount": "278.000"
+      },
+      "n_items_pred": 3,
+      "n_items_gt": 2,
+      "total_s": 2.872
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_45.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "1 AOP Seafood 85,000",
+        "Date": "Not Found",
+        "Total Amount": "287,760"
+      },
+      "gt_fields": {
+        "Total Amount": "287,760"
+      },
+      "n_items_pred": 6,
+      "n_items_gt": 4,
+      "total_s": 2.544
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_46.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "TOTAL 22,000",
+        "Date": "Not Found",
+        "Total Amount": "22,000"
+      },
+      "gt_fields": {
+        "Total Amount": "22,000"
+      },
+      "n_items_pred": 0,
+      "n_items_gt": 1,
+      "total_s": 1.66
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_47.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "Seaweed Chicken 42,000",
+        "Date": "Not Found",
+        "Total Amount": "8,000"
+      },
+      "gt_fields": {
+        "Total Amount": "42,000"
+      },
+      "n_items_pred": 2,
+      "n_items_gt": 1,
+      "total_s": 2.326
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_48.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "SB I OR 28,636",
+        "Date": "Not Found",
+        "Total Amount": "61,500"
+      },
+      "gt_fields": {
+        "Total Amount": "61,500"
+      },
+      "n_items_pred": 6,
+      "n_items_gt": 3,
+      "total_s": 2.703
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_49.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "Nasi CampurBali",
+        "Date": "Not Found",
+        "Total Amount": "Not Found"
+      },
+      "gt_fields": {
+        "Total Amount": ""
+      },
+      "n_items_pred": 1,
+      "n_items_gt": 2,
+      "total_s": 2.43
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_50.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "2 CHOCOLATE ECLAIR 26,000",
+        "Date": "Not Found",
+        "Total Amount": "26,000"
+      },
+      "gt_fields": {
+        "Total Amount": "26,000"
+      },
+      "n_items_pred": 1,
+      "n_items_gt": 1,
+      "total_s": 1.977
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_51.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "THNBUNON",
+        "Date": "Not Found",
+        "Total Amount": "57.200"
+      },
+      "gt_fields": {
+        "Total Amount": "57.200"
+      },
+      "n_items_pred": 2,
+      "n_items_gt": 2,
+      "total_s": 2.338
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_52.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "2 KOL GORENG 2 KENTHIR 2",
+        "Date": "Not Found",
+        "Total Amount": "8.000"
+      },
+      "gt_fields": {
+        "Total Amount": "56.000"
+      },
+      "n_items_pred": 3,
+      "n_items_gt": 3,
+      "total_s": 2.487
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_53.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "Large 1 11.000",
+        "Date": "Not Found",
+        "Total Amount": "31.000"
+      },
+      "gt_fields": {
+        "Total Amount": "31.000"
+      },
+      "n_items_pred": 5,
+      "n_items_gt": 2,
+      "total_s": 2.31
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_54.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "Total Item:",
+        "Date": "Not Found",
+        "Total Amount": "40.000"
+      },
+      "gt_fields": {
+        "Total Amount": "40.000"
+      },
+      "n_items_pred": 1,
+      "n_items_gt": 2,
+      "total_s": 2.292
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_55.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "Cha Keaw L.... x2 60.000",
+        "Date": "Not Found",
+        "Total Amount": "60.000"
+      },
+      "gt_fields": {
+        "Total Amount": "60.000"
+      },
+      "n_items_pred": 4,
+      "n_items_gt": 2,
+      "total_s": 2.279
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_56.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "The trae",
+        "Date": "Not Found",
+        "Total Amount": "20.000"
+      },
+      "gt_fields": {
+        "Total Amount": "20.000"
+      },
+      "n_items_pred": 0,
+      "n_items_gt": 1,
+      "total_s": 2.101
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_57.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "SEAFOOD MARINARA 85,000",
+        "Date": "Not Found",
+        "Total Amount": "288,585"
+      },
+      "gt_fields": {
+        "Total Amount": "288,585"
+      },
+      "n_items_pred": 6,
+      "n_items_gt": 3,
+      "total_s": 2.749
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_58.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "1 Viet Milk Coffee 25.000",
+        "Date": "Not Found",
+        "Total Amount": "25.000"
+      },
+      "gt_fields": {
+        "Total Amount": "25.000"
+      },
+      "n_items_pred": 1,
+      "n_items_gt": 1,
+      "total_s": 2.32
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_60.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "1 VANILLA CHOCO HEART CAKE 180,000",
+        "Date": "Not Found",
+        "Total Amount": "180,000"
+      },
+      "gt_fields": {
+        "Total Amount": "180,000"
+      },
+      "n_items_pred": 1,
+      "n_items_gt": 1,
+      "total_s": 1.98
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_61.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "Mereng",
+        "Date": "Not Found",
+        "Total Amount": "1,800"
+      },
+      "gt_fields": {
+        "Total Amount": "8,250"
+      },
+      "n_items_pred": 3,
+      "n_items_gt": 2,
+      "total_s": 2.914
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_62.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "1 French Fries 10, 909",
+        "Date": "Not Found",
+        "Total Amount": "Not Found"
+      },
+      "gt_fields": {
+        "Total Amount": "62,000"
+      },
+      "n_items_pred": 5,
+      "n_items_gt": 3,
+      "total_s": 3.208
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_63.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "ATUNG",
+        "Date": "Not Found",
+        "Total Amount": "56,800"
+      },
+      "gt_fields": {
+        "Total Amount": "56,800"
+      },
+      "n_items_pred": 4,
+      "n_items_gt": 2,
+      "total_s": 2.771
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_64.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "1 WHOLE WHEAT PAN BREAD 20,000",
+        "Date": "Not Found",
+        "Total Amount": "20,000"
+      },
+      "gt_fields": {
+        "Total Amount": "20,000"
+      },
+      "n_items_pred": 1,
+      "n_items_gt": 1,
+      "total_s": 1.814
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_65.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "UNG A FUNG",
+        "Date": "Not Found",
+        "Total Amount": "54.600"
+      },
+      "gt_fields": {
+        "Total Amount": "54.600"
+      },
+      "n_items_pred": 2,
+      "n_items_gt": 2,
+      "total_s": 2.285
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_66.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "J DAA",
+        "Date": "Not Found",
+        "Total Amount": "Not Found"
+      },
+      "gt_fields": {
+        "Total Amount": "7,000"
+      },
+      "n_items_pred": 2,
+      "n_items_gt": 1,
+      "total_s": 1.824
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_67.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "POZZANUT",
+        "Date": "Not Found",
+        "Total Amount": "76,000"
+      },
+      "gt_fields": {
+        "Total Amount": "76,000"
+      },
+      "n_items_pred": 6,
+      "n_items_gt": 1,
+      "total_s": 2.917
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_68.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "Honey Mandarin 26,000",
+        "Date": "Not Found",
+        "Total Amount": "26,000"
+      },
+      "gt_fields": {
+        "Total Amount": "26,000"
+      },
+      "n_items_pred": 1,
+      "n_items_gt": 1,
+      "total_s": 2.56
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_69.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "1 SOTO MEDAN NASI 59.500",
+        "Date": "Not Found",
+        "Total Amount": "Not Found"
+      },
+      "gt_fields": {
+        "Total Amount": "174.983"
+      },
+      "n_items_pred": 6,
+      "n_items_gt": 3,
+      "total_s": 3.103
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_70.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "1 KaraageCurryTeishoku 69,000",
+        "Date": "Not Found",
+        "Total Amount": "798"
+      },
+      "gt_fields": {
+        "Total Amount": "121,798"
+      },
+      "n_items_pred": 5,
+      "n_items_gt": 3,
+      "total_s": 3.018
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_71.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "AIAM",
+        "Date": "Not Found",
+        "Total Amount": "20.000"
+      },
+      "gt_fields": {
+        "Total Amount": "20.000"
+      },
+      "n_items_pred": 2,
+      "n_items_gt": 1,
+      "total_s": 2.84
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_72.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "STIX CINNAMON 19,000",
+        "Date": "Not Found",
+        "Total Amount": "36,000"
+      },
+      "gt_fields": {
+        "Total Amount": "36,000"
+      },
+      "n_items_pred": 3,
+      "n_items_gt": 2,
+      "total_s": 2.661
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_73.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "ICED TT .20,000",
+        "Date": "Not Found",
+        "Total Amount": "20,000"
+      },
+      "gt_fields": {
+        "Total Amount": "20,000"
+      },
+      "n_items_pred": 1,
+      "n_items_gt": 1,
+      "total_s": 1.977
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_74.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "duRADUr",
+        "Date": "Not Found",
+        "Total Amount": "20.000"
+      },
+      "gt_fields": {
+        "Total Amount": "20.000"
+      },
+      "n_items_pred": 1,
+      "n_items_gt": 1,
+      "total_s": 1.974
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_75.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "KFC Winger HC 40,000",
+        "Date": "Not Found",
+        "Total Amount": "66,500"
+      },
+      "gt_fields": {
+        "Total Amount": "66,500"
+      },
+      "n_items_pred": 8,
+      "n_items_gt": 5,
+      "total_s": 2.396
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_76.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "Ent ing2 Dua Bandeng Ori 31.000",
+        "Date": "Not Found",
+        "Total Amount": "99.000"
+      },
+      "gt_fields": {
+        "Total Amount": "99.000"
+      },
+      "n_items_pred": 3,
+      "n_items_gt": 2,
+      "total_s": 2.74
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_77.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "BAKE",
+        "Date": "Not Found",
+        "Total Amount": "58000.00"
+      },
+      "gt_fields": {
+        "Total Amount": "Rp 58000.00"
+      },
+      "n_items_pred": 0,
+      "n_items_gt": 1,
+      "total_s": 2.477
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_78.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "Kopidegit PE",
+        "Date": "Not Found",
+        "Total Amount": "177.870"
+      },
+      "gt_fields": {
+        "Total Amount": "177.870"
+      },
+      "n_items_pred": 6,
+      "n_items_gt": 4,
+      "total_s": 2.711
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_79.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "DINIBUINN",
+        "Date": "Not Found",
+        "Total Amount": "Not Found"
+      },
+      "gt_fields": {
+        "Total Amount": "72.000"
+      },
+      "n_items_pred": 7,
+      "n_items_gt": 7,
+      "total_s": 3.235
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_80.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "1 Sate Padang 25 000",
+        "Date": "Not Found",
+        "Total Amount": "25.000"
+      },
+      "gt_fields": {
+        "Total Amount": "25.000"
+      },
+      "n_items_pred": 1,
+      "n_items_gt": 1,
+      "total_s": 2.37
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_81.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "1 SURIMI 29,091",
+        "Date": "Not Found",
+        "Total Amount": "276,000"
+      },
+      "gt_fields": {
+        "Total Amount": "276,000"
+      },
+      "n_items_pred": 5,
+      "n_items_gt": 5,
+      "total_s": 2.104
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_82.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "dishouse",
+        "Date": "Not Found",
+        "Total Amount": "35.000"
+      },
+      "gt_fields": {
+        "Total Amount": "35.000"
+      },
+      "n_items_pred": 6,
+      "n_items_gt": 4,
+      "total_s": 2.862
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_83.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "1X S-Milk tea @17,000 17,000",
+        "Date": "Not Found",
+        "Total Amount": "17,000"
+      },
+      "gt_fields": {
+        "Total Amount": "17,000"
+      },
+      "n_items_pred": 1,
+      "n_items_gt": 1,
+      "total_s": 2.042
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_84.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "1 x HAZELNUT CHOCO MT ( R ) 24,000",
+        "Date": "Not Found",
+        "Total Amount": "52,000"
+      },
+      "gt_fields": {
+        "Total Amount": "52,000"
+      },
+      "n_items_pred": 4,
+      "n_items_gt": 2,
+      "total_s": 2.325
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_85.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "Peanut & Cheese 13,636",
+        "Date": "Not Found",
+        "Total Amount": "15,000"
+      },
+      "gt_fields": {
+        "Total Amount": "15,000"
+      },
+      "n_items_pred": 2,
+      "n_items_gt": 1,
+      "total_s": 2.319
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_86.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "AumtieAmne's",
+        "Date": "Not Found",
+        "Total Amount": "26,000"
+      },
+      "gt_fields": {
+        "Total Amount": "26,000"
+      },
+      "n_items_pred": 1,
+      "n_items_gt": 1,
+      "total_s": 2.186
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_87.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "1X M-Passion Fruit Mac @29,000 29,000",
+        "Date": "Not Found",
+        "Total Amount": "29,000"
+      },
+      "gt_fields": {
+        "Total Amount": "29,000"
+      },
+      "n_items_pred": 2,
+      "n_items_gt": 1,
+      "total_s": 2.73
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_88.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "POZZAWUT",
+        "Date": "Not Found",
+        "Total Amount": "170,000"
+      },
+      "gt_fields": {
+        "Total Amount": "170,000"
+      },
+      "n_items_pred": 8,
+      "n_items_gt": 1,
+      "total_s": 2.916
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_89.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "Total Iten:",
+        "Date": "Not Found",
+        "Total Amount": "29.000"
+      },
+      "gt_fields": {
+        "Total Amount": "29.000"
+      },
+      "n_items_pred": 1,
+      "n_items_gt": 2,
+      "total_s": 2.024
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_90.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "1/ CINEMAXX",
+        "Date": "Not Found",
+        "Total Amount": "70000,00"
+      },
+      "gt_fields": {
+        "Total Amount": "70000.00"
+      },
+      "n_items_pred": 2,
+      "n_items_gt": 1,
+      "total_s": 2.595
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_91.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "ADD CHICKEN BOX 909",
+        "Date": "Not Found",
+        "Total Amount": "44,000"
+      },
+      "gt_fields": {
+        "Total Amount": "44,000"
+      },
+      "n_items_pred": 2,
+      "n_items_gt": 1,
+      "total_s": 2.004
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_92.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "<FC Winger HC 20,000",
+        "Date": "Not Found",
+        "Total Amount": "23,000"
+      },
+      "gt_fields": {
+        "Total Amount": "23,000"
+      },
+      "n_items_pred": 5,
+      "n_items_gt": 2,
+      "total_s": 2.297
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_93.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "1 PAKET BER4 I BREAD N CHEESE DEL",
+        "Date": "Not Found",
+        "Total Amount": "Not Found"
+      },
+      "gt_fields": {
+        "Total Amount": "172,000"
+      },
+      "n_items_pred": 4,
+      "n_items_gt": 2,
+      "total_s": 2.846
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_94.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "gooF",
+        "Date": "Not Found",
+        "Total Amount": "80.100"
+      },
+      "gt_fields": {
+        "Total Amount": "80.100"
+      },
+      "n_items_pred": 4,
+      "n_items_gt": 1,
+      "total_s": 2.673
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_95.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "LEBASESSSRARA",
+        "Date": "Not Found",
+        "Total Amount": "30,000"
+      },
+      "gt_fields": {
+        "Total Amount": "30,000"
+      },
+      "n_items_pred": 5,
+      "n_items_gt": 2,
+      "total_s": 2.174
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_96.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "Darepes",
+        "Date": "Not Found",
+        "Total Amount": "12,750"
+      },
+      "gt_fields": {
+        "Total Amount": "12,750"
+      },
+      "n_items_pred": 3,
+      "n_items_gt": 1,
+      "total_s": 2.264
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_97.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "XXI",
+        "Date": "Not Found",
+        "Total Amount": "25.000"
+      },
+      "gt_fields": {
+        "Total Amount": "25.000"
+      },
+      "n_items_pred": 2,
+      "n_items_gt": 1,
+      "total_s": 1.995
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_98.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "Hulk Topper Package 100.000",
+        "Date": "Not Found",
+        "Total Amount": "100.000"
+      },
+      "gt_fields": {
+        "Total Amount": "100.000"
+      },
+      "n_items_pred": 2,
+      "n_items_gt": 1,
+      "total_s": 2.357
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/validation/Receipt/cord_validation-00000-of-00001-cc3c5779fe22e8ca_99.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "WanianSguid",
+        "Date": "Not Found",
+        "Total Amount": "39.000"
+      },
+      "gt_fields": {
+        "Total Amount": "Rp. 39.000"
+      },
+      "n_items_pred": 4,
+      "n_items_gt": 1,
+      "total_s": 2.398
+    }
+  ]
+}

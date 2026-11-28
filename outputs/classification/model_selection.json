@@ -1,0 +1,124 @@
+{
+  "rule": "mean over seeds of 0.5*real-val acc + 0.5*synthetic-val acc; test data not used",
+  "variants": {
+    "resnet18": {
+      "runs": [
+        {
+          "tag": "resnet18",
+          "real_val_acc": 0.9022988505747126,
+          "synthetic_val_acc": 0.4166666666666667,
+          "score": 0.6594827586206896,
+          "test_acc": 0.9513274336283186
+        },
+        {
+          "tag": "resnet18_seed1",
+          "real_val_acc": 0.9195402298850575,
+          "synthetic_val_acc": 0.4166666666666667,
+          "score": 0.6681034482758621,
+          "test_acc": 0.9292035398230089
+        },
+        {
+          "tag": "resnet18_seed2",
+          "real_val_acc": 0.9367816091954023,
+          "synthetic_val_acc": 0.4166666666666667,
+          "score": 0.6767241379310345,
+          "test_acc": 0.9424778761061947
+        },
+        {
+          "tag": "resnet18_seed3",
+          "real_val_acc": 0.9195402298850575,
+          "synthetic_val_acc": 0.5833333333333334,
+          "score": 0.7514367816091954,
+          "test_acc": 0.9247787610619469
+        }
+      ],
+      "mean_score": 0.6889367816091954,
+      "mean_real_val": 0.9195402298850575,
+      "mean_synthetic_val": 0.45833333333333337,
+      "n_seeds": 4
+    },
+    "resnet18_plus_synth": {
+      "runs": [
+        {
+          "tag": "resnet18_plus_synth",
+          "real_val_acc": 0.9195402298850575,
+          "synthetic_val_acc": 1.0,
+          "score": 0.9597701149425287,
+          "test_acc": 0.9380530973451328
+        },
+        {
+          "tag": "resnet18_plus_synth_seed1",
+          "real_val_acc": 0.9137931034482759,
+          "synthetic_val_acc": 1.0,
+          "score": 0.9568965517241379,
+          "test_acc": 0.9513274336283186
+        },
+        {
+          "tag": "resnet18_plus_synth_seed2",
+          "real_val_acc": 0.9310344827586207,
+          "synthetic_val_acc": 1.0,
+          "score": 0.9655172413793103,
+          "test_acc": 0.9469026548672567
+        },
+        {
+          "tag": "resnet18_plus_synth_seed3",
+          "real_val_acc": 0.9137931034482759,
+          "synthetic_val_acc": 1.0,
+          "score": 0.9568965517241379,
+          "test_acc": 0.9557522123893806
+        }
+      ],
+      "mean_score": 0.9597701149425286,
+      "mean_real_val": 0.9195402298850575,
+      "mean_synthetic_val": 1.0,
+      "n_seeds": 4
+    }
+  },
+  "per_source_test_accuracy": {
+    "resnet18": {
+      "Application Form / FUNSD": {
+        "n": 50,
+        "accuracy": 0.98
+      },
+      "Application Form / RVL-CDIP": {
+        "n": 25,
+        "accuracy": 0.92
+      },
+      "Invoice / RVL-CDIP": {
+        "n": 25,
+        "accuracy": 0.72
+      },
+      "Invoice / katanaml-invoices": {
+        "n": 26,
+        "accuracy": 1.0
+      },
+      "Receipt / CORD-v2": {
+        "n": 100,
+        "accuracy": 0.99
+      }
+    },
+    "resnet18_plus_synth": {
+      "Application Form / FUNSD": {
+        "n": 50,
+        "accuracy": 0.94
+      },
+      "Application Form / RVL-CDIP": {
+        "n": 25,
+        "accuracy": 0.88
+      },
+      "Invoice / RVL-CDIP": {
+        "n": 25,
+        "accuracy": 0.68
+      },
+      "Invoice / katanaml-invoices": {
+        "n": 26,
+        "accuracy": 1.0
+      },
+      "Receipt / CORD-v2": {
+        "n": 100,
+        "accuracy": 1.0
+      }
+    }
+  },
+  "deployed": "resnet18_plus_synth"
+}

@@ -1,0 +1,1953 @@
+{
+  "results": {
+    "invoices": {
+      "n_docs": 26,
+      "fields": {
+        "Invoice Number": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 26,
+          "fp": 0,
+          "fn": 0
+        },
+        "Customer Name": {
+          "precision": 0.8846,
+          "recall": 0.8846,
+          "f1": 0.8846,
+          "tp": 23,
+          "fp": 3,
+          "fn": 3
+        },
+        "Date": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 26,
+          "fp": 0,
+          "fn": 0
+        },
+        "Total Amount": {
+          "precision": 0.9615,
+          "recall": 0.9615,
+          "f1": 0.9615,
+          "tp": 25,
+          "fp": 1,
+          "fn": 1
+        },
+        "ALL (micro)": {
+          "precision": 0.9615,
+          "recall": 0.9615,
+          "f1": 0.9615,
+          "tp": 100,
+          "fp": 4,
+          "fn": 4
+        }
+      },
+      "line_items": {
+        "precision": 0.5792,
+        "recall": 1.0,
+        "f1": 0.7336,
+        "tp": 106,
+        "pred": 183,
+        "gt": 106
+      }
+    },
+    "cord": {
+      "n_docs": 50,
+      "fields": {
+        "Total Amount": {
+          "precision": 0.95,
+          "recall": 0.8085,
+          "f1": 0.8736,
+          "tp": 38,
+          "fp": 2,
+          "fn": 9
+        },
+        "ALL (micro)": {
+          "precision": 0.95,
+          "recall": 0.8085,
+          "f1": 0.8736,
+          "tp": 38,
+          "fp": 2,
+          "fn": 9
+        }
+      },
+      "line_items": {
+        "precision": 0.5747,
+        "recall": 0.7937,
+        "f1": 0.6667,
+        "tp": 100,
+        "pred": 174,
+        "gt": 126
+      }
+    },
+    "synthetic_Application Form": {
+      "n_docs": 3,
+      "fields": {
+        "Name": {
+          "precision": 0.6667,
+          "recall": 0.6667,
+          "f1": 0.6667,
+          "tp": 2,
+          "fp": 1,
+          "fn": 1
+        },
+        "Email": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        },
+        "Phone Number": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        },
+        "Address": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        },
+        "ALL (micro)": {
+          "precision": 0.9167,
+          "recall": 0.9167,
+          "f1": 0.9167,
+          "tp": 11,
+          "fp": 1,
+          "fn": 1
+        }
+      },
+      "line_items": null
+    },
+    "synthetic_Invoice": {
+      "n_docs": 3,
+      "fields": {
+        "Invoice Number": {
+          "precision": 1.0,
+          "recall": 0.6667,
+          "f1": 0.8,
+          "tp": 2,
+          "fp": 0,
+          "fn": 1
+        },
+        "Customer Name": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        },
+        "Date": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        },
+        "Total Amount": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        },
+        "ALL (micro)": {
+          "precision": 1.0,
+          "recall": 0.9167,
+          "f1": 0.9565,
+          "tp": 11,
+          "fp": 0,
+          "fn": 1
+        }
+      },
+      "line_items": {
+        "precision": 0.6364,
+        "recall": 1.0,
+        "f1": 0.7778,
+        "tp": 14,
+        "pred": 22,
+        "gt": 14
+      }
+    },
+    "synthetic_Receipt": {
+      "n_docs": 4,
+      "fields": {
+        "Shop Name": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 4,
+          "fp": 0,
+          "fn": 0
+        },
+        "Date": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 4,
+          "fp": 0,
+          "fn": 0
+        },
+        "Total Amount": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 4,
+          "fp": 0,
+          "fn": 0
+        },
+        "ALL (micro)": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 12,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "line_items": {
+        "precision": 0.6897,
+        "recall": 1.0,
+        "f1": 0.8163,
+        "tp": 20,
+        "pred": 29,
+        "gt": 20
+      }
+    },
+    "pipeline_classification_accuracy": {
+      "cord": 1.0,
+      "invoices": 1.0,
+      "synthetic_Application Form": 1.0,
+      "synthetic_Invoice": 1.0,
+      "synthetic_Receipt": 1.0
+    },
+    "edge_cases": [
+      {
+        "file": "clear_invoice.png",
+        "outcome": "processed",
+        "pages": 1,
+        "predicted_category": "Invoice",
+        "fields": {
+          "Invoice Number": "A-2041",
+          "Customer Name": "Zara Dummington",
+          "Date": "29/02/2024",
+          "Total Amount": "1,015.90"
+        },
+        "warnings": [],
+        "total_s": 6.966,
+        "true_category": "Invoice",
+        "fields_correct": "4/4"
+      },
+      {
+        "file": "corrupted.pdf",
+        "outcome": "friendly error",
+        "message": "This PDF appears to be corrupted and could not be opened."
+      },
+      {
+        "file": "empty.png",
+        "outcome": "friendly error",
+        "message": "The file is empty or missing. Please upload a valid document."
+      },
+      {
+        "file": "low_quality_scan.jpg",
+        "outcome": "processed",
+        "pages": 1,
+        "predicted_category": "Application Form",
+        "fields": {
+          "Name": "Nikhil Mockndge",
+          "Email": "nikhil.mockridge17@example.com",
+          "Phone Number": "+1555-010-9689",
+          "Address": "69 Fiction Boulevard, Oakhollow, Greenvale 34380"
+        },
+        "warnings": [],
+        "total_s": 5.417,
+        "true_category": "Application Form",
+        "fields_correct": "3/4"
+      },
+      {
+        "file": "missing_fields_form.png",
+        "outcome": "processed",
+        "pages": 1,
+        "predicted_category": "Application Form",
+        "fields": {
+          "Name": "Omar Testwood",
+          "Email": "Not Found",
+          "Phone Number": "Not Found",
+          "Address": "228 Harbor View Rd, Riverbend, Highcrest 24619"
+        },
+        "warnings": [],
+        "total_s": 6.879,
+        "true_category": "Application Form",
+        "fields_correct": "2/2"
+      },
+      {
+        "file": "multipage.pdf",
+        "outcome": "processed",
+        "pages": 3,
+        "predicted_category": "Application Form",
+        "fields": {
+          "Name": "Liam Placeton",
+          "Email": "liam.placeton6@example.com",
+          "Phone Number": "+1 555-017-4477",
+          "Address": "215 Elm Test Street, Brookton, Midland 54518"
+        },
+        "warnings": [],
+        "total_s": 17.294,
+        "true_category": "Application Form",
+        "fields_correct": "4/4"
+      },
+      {
+        "file": "rotated_receipt.png",
+        "outcome": "processed",
+        "pages": 1,
+        "predicted_category": "Receipt",
+        "fields": {
+          "Shop Name": "Sunny Side Bakery",
+          "Date": "18 Jan 2024",
+          "Total Amount": "$21.32"
+        },
+        "warnings": [],
+        "total_s": 3.029,
+        "true_category": "Receipt",
+        "fields_correct": "3/3"
+      },
+      {
+        "file": "sample.docx",
+        "outcome": "friendly error",
+        "message": "Unsupported file format '.docx'. Please upload a PDF, JPG, JPEG or PNG file."
+      },
+      {
+        "file": "sample.txt",
+        "outcome": "friendly error",
+        "message": "Unsupported file format '.txt'. Please upload a PDF, JPG, JPEG or PNG file."
+      }
+    ],
+    "split": "test",
+    "runtime_seconds_mean": {
+      "load": 0.026,
+      "preprocess": 0.757,
+      "classify": 0.054,
+      "layout": 0.326,
+      "segment": 0.057,
+      "ocr": 3.127,
+      "reading_order": 0.009,
+      "extract": 0.079,
+      "total": 4.439
+    },
+    "gpu_peak_mb_max": 972.7,
+    "device": "cuda",
+    "reading_order_method": "transformer"
+  },
+  "per_document": [
+    {
+      "set": "invoices",
+      "file": "data/processed/classification/test/Invoice/inv_test_0.png",
+      "predicted_category": "Invoice",
+      "category_correct": true,
+      "pred_fields": {
+        "Invoice Number": "97159829",
+        "Customer Name": "Castro PLC",
+        "Date": "09/18/2015",
+        "Total Amount": "$ 978,12"
+      },
+      "gt_fields": {
+        "Invoice Number": "97159829",
+        "Customer Name": "Castro PLC Unit 9678 Box 9664 DPO AP 69387",
+        "Date": "09/18/2015",
+        "Total Amount": "$ 978,12"
+      },
+      "n_items_pred": 2,
+      "n_items_gt": 1,
+      "total_s": 30.051
+    },
+    {
+      "set": "invoices",
+      "file": "data/processed/classification/test/Invoice/inv_test_1.png",
+      "predicted_category": "Invoice",
+      "category_correct": true,
+      "pred_fields": {
+        "Invoice Number": "13194726",
+        "Customer Name": "Sims PLC",
+        "Date": "05/29/2021",
+        "Total Amount": "$640,12"
+      },
+      "gt_fields": {
+        "Invoice Number": "13194726",
+        "Customer Name": "Sims PLC USS Kramer FPO AA 81651",
+        "Date": "05/29/2021",
+        "Total Amount": "$ 640,12"
+      },
+      "n_items_pred": 7,
+      "n_items_gt": 6,
+      "total_s": 6.161
+    },
+    {
+      "set": "invoices",
+      "file": "data/processed/classification/test/Invoice/inv_test_2.png",
+      "predicted_category": "Invoice",
+      "category_correct": true,
+      "pred_fields": {
+        "Invoice Number": "62517865",
+        "Customer Name": "Lee and Sons",
+        "Date": "06/02/2015",
+        "Total Amount": "$ 9,35"
+      },
+      "gt_fields": {
+        "Invoice Number": "62517865",
+        "Customer Name": "Lee and Sons 8552 Karen Islands East Roger, ID 40416",
+        "Date": "06/02/2015",
+        "Total Amount": "$9,35"
+      },
+      "n_items_pred": 3,
+      "n_items_gt": 1,
+      "total_s": 4.043
+    },
+    {
+      "set": "invoices",
+      "file": "data/processed/classification/test/Invoice/inv_test_3.png",
+      "predicted_category": "Invoice",
+      "category_correct": true,
+      "pred_fields": {
+        "Invoice Number": "56014042",
+        "Customer Name": "Mckay PLC",
+        "Date": "10/01/2014",
+        "Total Amount": "$65,45"
+      },
+      "gt_fields": {
+        "Invoice Number": "56014042",
+        "Customer Name": "Mckay PLC 5542 Danielle Drive Suite 381 West Mason, ME 76671",
+        "Date": "10/01/2014",
+        "Total Amount": "$65,45"
+      },
+      "n_items_pred": 4,
+      "n_items_gt": 2,
+      "total_s": 5.18
+    },
+    {
+      "set": "invoices",
+      "file": "data/processed/classification/test/Invoice/inv_test_4.png",
+      "predicted_category": "Invoice",
+      "category_correct": true,
+      "pred_fields": {
+        "Invoice Number": "16662010",
+        "Customer Name": "Snyder-Johnson",
+        "Date": "08/28/2016",
+        "Total Amount": "$2 259,10"
+      },
+      "gt_fields": {
+        "Invoice Number": "16662010",
+        "Customer Name": "Snyder-Johnson 05173 Heather Mill Jenniferfort, WV79662",
+        "Date": "08/28/2016",
+        "Total Amount": "$2259,10"
+      },
+      "n_items_pred": 15,
+      "n_items_gt": 7,
+      "total_s": 9.028
+    },
+    {
+      "set": "invoices",
+      "file": "data/processed/classification/test/Invoice/inv_test_5.png",
+      "predicted_category": "Invoice",
+      "category_correct": true,
+      "pred_fields": {
+        "Invoice Number": "27543706",
+        "Customer Name": "Holland PLC",
+        "Date": "07/20/2020",
+        "Total Amount": "$48 801,10"
+      },
+      "gt_fields": {
+        "Invoice Number": "27543706",
+        "Customer Name": "Holland PLC 10833 Hill Courts Suite 606 Collinsland, CA 60385",
+        "Date": "07/20/2020",
+        "Total Amount": "48 801,10"
+      },
+      "n_items_pred": 7,
+      "n_items_gt": 5,
+      "total_s": 7.709
+    },
+    {
+      "set": "invoices",
+      "file": "data/processed/classification/test/Invoice/inv_test_6.png",
+      "predicted_category": "Invoice",
+      "category_correct": true,
+      "pred_fields": {
+        "Invoice Number": "26343874",
+        "Customer Name": "Herring-Floyd",
+        "Date": "07/17/2013",
+        "Total Amount": "$ 3 490,29"
+      },
+      "gt_fields": {
+        "Invoice Number": "26343874",
+        "Customer Name": "Herring-Floyd 8113 Hansen Cliff Apt. 826 Port Alice, ID 99663",
+        "Date": "07/17/2013",
+        "Total Amount": "$3490,29"
+      },
+      "n_items_pred": 10,
+      "n_items_gt": 5,
+      "total_s": 7.804
+    },
+    {
+      "set": "invoices",
+      "file": "data/processed/classification/test/Invoice/inv_test_7.png",
+      "predicted_category": "Invoice",
+      "category_correct": true,
+      "pred_fields": {
+        "Invoice Number": "12222347",
+        "Customer Name": "Wilson PLC",
+        "Date": "03/18/2017",
+        "Total Amount": "$136,13"
+      },
+      "gt_fields": {
+        "Invoice Number": "12222347",
+        "Customer Name": "Wilson PLC 667 Wu Ports Marshallmouth, AK 03373",
+        "Date": "03/18/2017",
+        "Total Amount": "$ 136,13"
+      },
+      "n_items_pred": 3,
+      "n_items_gt": 1,
+      "total_s": 3.903
+    },
+    {
+      "set": "invoices",
+      "file": "data/processed/classification/test/Invoice/inv_test_8.png",
+      "predicted_category": "Invoice",
+      "category_correct": true,
+      "pred_fields": {
+        "Invoice Number": "25698672",
+        "Customer Name": "Manning-Ho",
+        "Date": "08/01/2015",
+        "Total Amount": "$127,00"
+      },
+      "gt_fields": {
+        "Invoice Number": "25698672",
+        "Customer Name": "Manning-Ho 92026 Michael Terrace Apt. 138 West Michael, IL 42693",
+        "Date": "08/01/2015",
+        "Total Amount": "$ 127,00"
+      },
+      "n_items_pred": 5,
+      "n_items_gt": 3,
+      "total_s": 5.513
+    },
+    {
+      "set": "invoices",
+      "file": "data/processed/classification/test/Invoice/inv_test_9.png",
+      "predicted_category": "Invoice",
+      "category_correct": true,
+      "pred_fields": {
+        "Invoice Number": "24048799",
+        "Customer Name": "Williams, Fletcher and Taylor",
+        "Date": "05/21/2014",
+        "Total Amount": "$5,45"
+      },
+      "gt_fields": {
+        "Invoice Number": "24048799",
+        "Customer Name": "Williams, Fletcher and Taylor 9371 Harvey Port Suite 901 South Tabitha, ID 50921",
+        "Date": "05/21/2014",
+        "Total Amount": "$5,45"
+      },
+      "n_items_pred": 2,
+      "n_items_gt": 1,
+      "total_s": 4.845
+    },
+    {
+      "set": "invoices",
+      "file": "data/processed/classification/test/Invoice/inv_test_10.png",
+      "predicted_category": "Invoice",
+      "category_correct": true,
+      "pred_fields": {
+        "Invoice Number": "72455228",
+        "Customer Name": "Brady LLC",
+        "Date": "05/11/2021",
+        "Total Amount": "$2 155,98"
+      },
+      "gt_fields": {
+        "Invoice Number": "72455228",
+        "Customer Name": "Brady LLC 26039 Anita Stravenue North Peter, WA 22187",
+        "Date": "05/11/2021",
+        "Total Amount": "$2155,98"
+      },
+      "n_items_pred": 14,
+      "n_items_gt": 6,
+      "total_s": 7.189
+    },
+    {
+      "set": "invoices",
+      "file": "data/processed/classification/test/Invoice/inv_test_11.png",
+      "predicted_category": "Invoice",
+      "category_correct": true,
+      "pred_fields": {
+        "Invoice Number": "58478169",
+        "Customer Name": "Wells-Avery",
+        "Date": "07/04/2016",
+        "Total Amount": "$ 12 261,98"
+      },
+      "gt_fields": {
+        "Invoice Number": "58478169",
+        "Customer Name": "Wells-Avery 7065 Alejandro Forks Lake Jeffrey, ME 59849",
+        "Date": "07/04/2016",
+        "Total Amount": "$12 261,98"
+      },
+      "n_items_pred": 4,
+      "n_items_gt": 2,
+      "total_s": 5.326
+    },
+    {
+      "set": "invoices",
+      "file": "data/processed/classification/test/Invoice/inv_test_12.png",
+      "predicted_category": "Invoice",
+      "category_correct": true,
+      "pred_fields": {
+        "Invoice Number": "90508672",
+        "Customer Name": "Shaw Group",
+        "Date": "04/16/2020",
+        "Total Amount": "$7 052,49"
+      },
+      "gt_fields": {
+        "Invoice Number": "90508672",
+        "Customer Name": "Shaw Group 58420 John Turnpike Suite 767 North Ricardo, NV 32611",
+        "Date": "04/16/2020",
+        "Total Amount": "$7052,49"
+      },
+      "n_items_pred": 7,
+      "n_items_gt": 5,
+      "total_s": 7.361
+    },
+    {
+      "set": "invoices",
+      "file": "data/processed/classification/test/Invoice/inv_test_13.png",
+      "predicted_category": "Invoice",
+      "category_correct": true,
+      "pred_fields": {
+        "Invoice Number": "96051364",
+        "Customer Name": "Williams, Fowler and Phillips",
+        "Date": "04/28/2020",
+        "Total Amount": "$ 157 929,37"
+      },
+      "gt_fields": {
+        "Invoice Number": "96051364",
+        "Customer Name": "Williams, Fowler and Phillips 115 Mccormick Knolls North Kevin, TN 27580",
+        "Date": "04/28/2020",
+        "Total Amount": "$ 1579 929,37"
+      },
+      "n_items_pred": 8,
+      "n_items_gt": 6,
+      "total_s": 8.392
+    },
+    {
+      "set": "invoices",
+      "file": "data/processed/classification/test/Invoice/inv_test_14.png",
+      "predicted_category": "Invoice",
+      "category_correct": true,
+      "pred_fields": {
+        "Invoice Number": "67856369",
+        "Customer Name": "Cochran-Alvarez",
+        "Date": "05/27/2020",
+        "Total Amount": "$4 952,82"
+      },
+      "gt_fields": {
+        "Invoice Number": "67856369",
+        "Customer Name": "Cochran-Alvarez 488 Kenneth Mission Port Caroltown, NY 43776",
+        "Date": "05/27/2020",
+        "Total Amount": "$4952,82"
+      },
+      "n_items_pred": 4,
+      "n_items_gt": 3,
+      "total_s": 5.795
+    },
+    {
+      "set": "invoices",
+      "file": "data/processed/classification/test/Invoice/inv_test_15.png",
+      "predicted_category": "Invoice",
+      "category_correct": true,
+      "pred_fields": {
+        "Invoice Number": "69934544",
+        "Customer Name": "Wolfe and Sons",
+        "Date": "04/17/2014",
+        "Total Amount": "$43,96"
+      },
+      "gt_fields": {
+        "Invoice Number": "69934544",
+        "Customer Name": "Wolfe and Sons 45940 Larson Stravenue Suite 451 Port Michelle, WI 66283",
+        "Date": "04/17/2014",
+        "Total Amount": "$ 43,96"
+      },
+      "n_items_pred": 3,
+      "n_items_gt": 1,
+      "total_s": 4.352
+    },
+    {
+      "set": "invoices",
+      "file": "data/processed/classification/test/Invoice/inv_test_16.png",
+      "predicted_category": "Invoice",
+      "category_correct": true,
+      "pred_fields": {
+        "Invoice Number": "23152691",
+        "Customer Name": "Stout-Miller",
+        "Date": "08/01/2015",
+        "Total Amount": "$4 783,70"
+      },
+      "gt_fields": {
+        "Invoice Number": "23152691",
+        "Customer Name": "Stout-Miller 80207 Samantha Streets Suite 926 Thomaschester, DE 30356",
+        "Date": "08/01/2015",
+        "Total Amount": "$4783,70"
+      },
+      "n_items_pred": 11,
+      "n_items_gt": 7,
+      "total_s": 7.845
+    },
+    {
+      "set": "invoices",
+      "file": "data/processed/classification/test/Invoice/inv_test_17.png",
+      "predicted_category": "Invoice",
+      "category_correct": true,
+      "pred_fields": {
+        "Invoice Number": "14878236",
+        "Customer Name": "Turner-Green",
+        "Date": "04/26/2015",
+        "Total Amount": "$568,49"
+      },
+      "gt_fields": {
+        "Invoice Number": "14878236",
+        "Customer Name": "Turner-Green 7245 Stephens Orchard Lake Mitchellview, MI 50388",
+        "Date": "04/26/2015",
+        "Total Amount": "$ 568,49"
+      },
+      "n_items_pred": 11,
+      "n_items_gt": 7,
+      "total_s": 8.008
+    },
+    {
+      "set": "invoices",
+      "file": "data/processed/classification/test/Invoice/inv_test_18.png",
+      "predicted_category": "Invoice",
+      "category_correct": true,
+      "pred_fields": {
+        "Invoice Number": "84777898",
+        "Customer Name": "Palmer LLC",
+        "Date": "06/02/2017",
+        "Total Amount": "$314,62"
+      },
+      "gt_fields": {
+        "Invoice Number": "84777898",
+        "Customer Name": "Palmer LLC 321 Sarah Forge North Elizabeth, KY 13557",
+        "Date": "06/02/2017",
+        "Total Amount": "$ 314,62"
+      },
+      "n_items_pred": 4,
+      "n_items_gt": 3,
+      "total_s": 5.654
+    },
+    {
+      "set": "invoices",
+      "file": "data/processed/classification/test/Invoice/inv_test_19.png",
+      "predicted_category": "Invoice",
+      "category_correct": true,
+      "pred_fields": {
+        "Invoice Number": "57338979",
+        "Customer Name": "Santana-Sherman",
+        "Date": "05/10/2021",
+        "Total Amount": "$ 15 089,59"
+      },
+      "gt_fields": {
+        "Invoice Number": "57338979",
+        "Customer Name": "Santana-Sherman 4195 Sutton Plaza Suite 750 Christopherfort, MS 70499",
+        "Date": "05/10/2021",
+        "Total Amount": "$15089,59"
+      },
+      "n_items_pred": 3,
+      "n_items_gt": 2,
+      "total_s": 5.099
+    },
+    {
+      "set": "invoices",
+      "file": "data/processed/classification/test/Invoice/inv_test_20.png",
+      "predicted_category": "Invoice",
+      "category_correct": true,
+      "pred_fields": {
+        "Invoice Number": "54394190",
+        "Customer Name": "Allen Inc",
+        "Date": "02/23/2021",
+        "Total Amount": "$ 3 695,93"
+      },
+      "gt_fields": {
+        "Invoice Number": "54394190",
+        "Customer Name": "Allen Inc USS Smith FPO AP 40020",
+        "Date": "02/23/2021",
+        "Total Amount": "$3695,93"
+      },
+      "n_items_pred": 8,
+      "n_items_gt": 4,
+      "total_s": 5.801
+    },
+    {
+      "set": "invoices",
+      "file": "data/processed/classification/test/Invoice/inv_test_21.png",
+      "predicted_category": "Invoice",
+      "category_correct": true,
+      "pred_fields": {
+        "Invoice Number": "77404624",
+        "Customer Name": "Sheppard, Guerrero and Castillo",
+        "Date": "10/20/2014",
+        "Total Amount": "$ 9 556,58"
+      },
+      "gt_fields": {
+        "Invoice Number": "77404624",
+        "Customer Name": "Sheppard, Guerrero and Castillo 8846 Bryan Turnpike Wallaceborough, WI 93615",
+        "Date": "10/20/2014",
+        "Total Amount": "$9556,58"
+      },
+      "n_items_pred": 11,
+      "n_items_gt": 6,
+      "total_s": 7.83
+    },
+    {
+      "set": "invoices",
+      "file": "data/processed/classification/test/Invoice/inv_test_22.png",
+      "predicted_category": "Invoice",
+      "category_correct": true,
+      "pred_fields": {
+        "Invoice Number": "32830026",
+        "Customer Name": "Stewart, Fields and Scott",
+        "Date": "12/20/2014",
+        "Total Amount": "$1 140,24"
+      },
+      "gt_fields": {
+        "Invoice Number": "32830026",
+        "Customer Name": "Stewart, Fields and Scott 07095 Robert Cape Marquezburgh, DC 81706",
+        "Date": "12/20/2014",
+        "Total Amount": "$1140,24"
+      },
+      "n_items_pred": 10,
+      "n_items_gt": 5,
+      "total_s": 6.9
+    },
+    {
+      "set": "invoices",
+      "file": "data/processed/classification/test/Invoice/inv_test_23.png",
+      "predicted_category": "Invoice",
+      "category_correct": true,
+      "pred_fields": {
+        "Invoice Number": "71748307",
+        "Customer Name": "Lewis Group",
+        "Date": "12/24/2011",
+        "Total Amount": "$1576,90"
+      },
+      "gt_fields": {
+        "Invoice Number": "71748307",
+        "Customer Name": "Lewis Group 537 Wilson Parkways North Mary, AL 69775",
+        "Date": "12/24/2011",
+        "Total Amount": "$1576,90"
+      },
+      "n_items_pred": 8,
+      "n_items_gt": 6,
+      "total_s": 6.809
+    },
+    {
+      "set": "invoices",
+      "file": "data/processed/classification/test/Invoice/inv_test_24.png",
+      "predicted_category": "Invoice",
+      "category_correct": true,
+      "pred_fields": {
+        "Invoice Number": "17619666",
+        "Customer Name": "English-Brown",
+        "Date": "03/09/2020",
+        "Total Amount": "$41 419,40"
+      },
+      "gt_fields": {
+        "Invoice Number": "17619666",
+        "Customer Name": "English-Brown 56684 Tracey Ranch North Gabrielle, SC 15965",
+        "Date": "03/09/2020",
+        "Total Amount": "$41419,40"
+      },
+      "n_items_pred": 8,
+      "n_items_gt": 6,
+      "total_s": 7.773
+    },
+    {
+      "set": "invoices",
+      "file": "data/processed/classification/test/Invoice/inv_test_25.png",
+      "predicted_category": "Invoice",
+      "category_correct": true,
+      "pred_fields": {
+        "Invoice Number": "12681565",
+        "Customer Name": "Thompson-Baker",
+        "Date": "09/07/2015",
+        "Total Amount": "$ 4 391,10"
+      },
+      "gt_fields": {
+        "Invoice Number": "12681565",
+        "Customer Name": "Thompson-Baker USNV Kennedy FPO AA 01185",
+        "Date": "09/07/2015",
+        "Total Amount": "$4391,10"
+      },
+      "n_items_pred": 11,
+      "n_items_gt": 5,
+      "total_s": 8.518
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/test/Receipt/cord_test-00000-of-00001-9c204eb3f4e11791_0.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "TOTAL DISC $ -60,000",
+        "Date": "Not Found",
+        "Total Amount": "60.000"
+      },
+      "gt_fields": {
+        "Total Amount": "60.000"
+      },
+      "n_items_pred": 1,
+      "n_items_gt": 1,
+      "total_s": 2.55
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/test/Receipt/cord_test-00000-of-00001-9c204eb3f4e11791_1.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "J.STB PROMO",
+        "Date": "Not Found",
+        "Total Amount": "91000"
+      },
+      "gt_fields": {
+        "Total Amount": "91000"
+      },
+      "n_items_pred": 3,
+      "n_items_gt": 3,
+      "total_s": 2.457
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/test/Receipt/cord_test-00000-of-00001-9c204eb3f4e11791_2.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "SMINE MT (L) 24,000",
+        "Date": "Not Found",
+        "Total Amount": "28,000"
+      },
+      "gt_fields": {
+        "Total Amount": "28,000"
+      },
+      "n_items_pred": 4,
+      "n_items_gt": 1,
+      "total_s": 2.819
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/test/Receipt/cord_test-00000-of-00001-9c204eb3f4e11791_3.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "D Mantc",
+        "Date": "Not Found",
+        "Total Amount": "11,000"
+      },
+      "gt_fields": {
+        "Total Amount": "11,000"
+      },
+      "n_items_pred": 1,
+      "n_items_gt": 1,
+      "total_s": 2.484
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/test/Receipt/cord_test-00000-of-00001-9c204eb3f4e11791_4.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "lotuakaima",
+        "Date": "Not Found",
+        "Total Amount": "Not Found"
+      },
+      "gt_fields": {
+        "Total Amount": "174,600"
+      },
+      "n_items_pred": 6,
+      "n_items_gt": 3,
+      "total_s": 3.961
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/test/Receipt/cord_test-00000-of-00001-9c204eb3f4e11791_5.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "TRAD KY TOAST CARTE 28.182",
+        "Date": "Not Found",
+        "Total Amount": "31.000"
+      },
+      "gt_fields": {
+        "Total Amount": "31.000"
+      },
+      "n_items_pred": 4,
+      "n_items_gt": 1,
+      "total_s": 2.476
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/test/Receipt/cord_test-00000-of-00001-9c204eb3f4e11791_6.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "1 EGG TART 13,000",
+        "Date": "Not Found",
+        "Total Amount": "46,000"
+      },
+      "gt_fields": {
+        "Total Amount": "46,000"
+      },
+      "n_items_pred": 3,
+      "n_items_gt": 3,
+      "total_s": 2.389
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/test/Receipt/cord_test-00000-of-00001-9c204eb3f4e11791_7.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "Kupon 15 100,000",
+        "Date": "Not Found",
+        "Total Amount": "111,000"
+      },
+      "gt_fields": {
+        "Total Amount": "111,000"
+      },
+      "n_items_pred": 3,
+      "n_items_gt": 1,
+      "total_s": 1.764
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/test/Receipt/cord_test-00000-of-00001-9c204eb3f4e11791_8.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "1 [REG] BLACK SAKURA 1 COOKIE DOH SAUCES 45,455 4,54",
+        "Date": "Not Found",
+        "Total Amount": "Not Found"
+      },
+      "gt_fields": {
+        "Total Amount": "50,000"
+      },
+      "n_items_pred": 1,
+      "n_items_gt": 1,
+      "total_s": 2.142
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/test/Receipt/cord_test-00000-of-00001-9c204eb3f4e11791_9.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "Discount (0 %)",
+        "Date": "Not Found",
+        "Total Amount": "Not Found"
+      },
+      "gt_fields": {
+        "Total Amount": ""
+      },
+      "n_items_pred": 4,
+      "n_items_gt": 1,
+      "total_s": 2.234
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/test/Receipt/cord_test-00000-of-00001-9c204eb3f4e11791_10.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "AuntleAnners",
+        "Date": "Not Found",
+        "Total Amount": "17,000"
+      },
+      "gt_fields": {
+        "Total Amount": "17,000"
+      },
+      "n_items_pred": 2,
+      "n_items_gt": 1,
+      "total_s": 2.536
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/test/Receipt/cord_test-00000-of-00001-9c204eb3f4e11791_11.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "1 BANABERRY FRESH CREAM CAK 230,000",
+        "Date": "Not Found",
+        "Total Amount": "230,000"
+      },
+      "gt_fields": {
+        "Total Amount": "230,000"
+      },
+      "n_items_pred": 1,
+      "n_items_gt": 1,
+      "total_s": 1.992
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/test/Receipt/cord_test-00000-of-00001-9c204eb3f4e11791_12.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "TOTAL (2 item) 120,000",
+        "Date": "Not Found",
+        "Total Amount": "0"
+      },
+      "gt_fields": {
+        "Total Amount": "120,000"
+      },
+      "n_items_pred": 1,
+      "n_items_gt": 2,
+      "total_s": 2.052
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/test/Receipt/cord_test-00000-of-00001-9c204eb3f4e11791_13.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "UNG",
+        "Date": "Not Found",
+        "Total Amount": "51,300"
+      },
+      "gt_fields": {
+        "Total Amount": "51.300"
+      },
+      "n_items_pred": 2,
+      "n_items_gt": 2,
+      "total_s": 2.703
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/test/Receipt/cord_test-00000-of-00001-9c204eb3f4e11791_14.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "1 RedVelvet Cheese Slc 30 ,000",
+        "Date": "Not Found",
+        "Total Amount": "281,435"
+      },
+      "gt_fields": {
+        "Total Amount": "281,435"
+      },
+      "n_items_pred": 6,
+      "n_items_gt": 6,
+      "total_s": 3.53
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/test/Receipt/cord_test-00000-of-00001-9c204eb3f4e11791_15.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "XXI",
+        "Date": "Not Found",
+        "Total Amount": "63.000"
+      },
+      "gt_fields": {
+        "Total Amount": "63.000"
+      },
+      "n_items_pred": 3,
+      "n_items_gt": 2,
+      "total_s": 2.224
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/test/Receipt/cord_test-00000-of-00001-9c204eb3f4e11791_16.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "1 [L G] BLACK SAKURA 59,091",
+        "Date": "Not Found",
+        "Total Amount": "70,000"
+      },
+      "gt_fields": {
+        "Total Amount": "70,000"
+      },
+      "n_items_pred": 6,
+      "n_items_gt": 2,
+      "total_s": 3.117
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/test/Receipt/cord_test-00000-of-00001-9c204eb3f4e11791_17.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "Goblin's Mace 25,000",
+        "Date": "Not Found",
+        "Total Amount": "91,000"
+      },
+      "gt_fields": {
+        "Total Amount": "Rp. 91,000"
+      },
+      "n_items_pred": 7,
+      "n_items_gt": 6,
+      "total_s": 3.284
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/test/Receipt/cord_test-00000-of-00001-9c204eb3f4e11791_18.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "Kembalian Rp.0",
+        "Date": "Not Found",
+        "Total Amount": "Not Found"
+      },
+      "gt_fields": {
+        "Total Amount": "156000"
+      },
+      "n_items_pred": 4,
+      "n_items_gt": 1,
+      "total_s": 2.084
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/test/Receipt/cord_test-00000-of-00001-9c204eb3f4e11791_19.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "ANB",
+        "Date": "Not Found",
+        "Total Amount": "176000"
+      },
+      "gt_fields": {
+        "Total Amount": "176000"
+      },
+      "n_items_pred": 3,
+      "n_items_gt": 2,
+      "total_s": 1.804
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/test/Receipt/cord_test-00000-of-00001-9c204eb3f4e11791_20.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "cashew nuts chkn 64,500",
+        "Date": "Not Found",
+        "Total Amount": "377.859"
+      },
+      "gt_fields": {
+        "Total Amount": "377,859"
+      },
+      "n_items_pred": 7,
+      "n_items_gt": 5,
+      "total_s": 2.762
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/test/Receipt/cord_test-00000-of-00001-9c204eb3f4e11791_21.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "NASI GOR SFD TLR",
+        "Date": "Not Found",
+        "Total Amount": "38.000"
+      },
+      "gt_fields": {
+        "Total Amount": "Rp 38.000"
+      },
+      "n_items_pred": 0,
+      "n_items_gt": 2,
+      "total_s": 2.76
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/test/Receipt/cord_test-00000-of-00001-9c204eb3f4e11791_22.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "Hasm_Jaurs",
+        "Date": "Not Found",
+        "Total Amount": "40,000"
+      },
+      "gt_fields": {
+        "Total Amount": "40,000"
+      },
+      "n_items_pred": 0,
+      "n_items_gt": 2,
+      "total_s": 2.31
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/test/Receipt/cord_test-00000-of-00001-9c204eb3f4e11791_23.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "6 TWIST DONUT 54,000",
+        "Date": "Not Found",
+        "Total Amount": "63,000"
+      },
+      "gt_fields": {
+        "Total Amount": "63,000"
+      },
+      "n_items_pred": 2,
+      "n_items_gt": 2,
+      "total_s": 2.187
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/test/Receipt/cord_test-00000-of-00001-9c204eb3f4e11791_24.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "Rp.56.000 x1 Rp.56.000",
+        "Date": "Not Found",
+        "Total Amount": "118.000"
+      },
+      "gt_fields": {
+        "Total Amount": "Rp.118.000"
+      },
+      "n_items_pred": 3,
+      "n_items_gt": 3,
+      "total_s": 2.175
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/test/Receipt/cord_test-00000-of-00001-9c204eb3f4e11791_25.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "1 TWIST STRAWBERRY DONUT 10,000",
+        "Date": "Not Found",
+        "Total Amount": "43,000"
+      },
+      "gt_fields": {
+        "Total Amount": "43,000"
+      },
+      "n_items_pred": 3,
+      "n_items_gt": 3,
+      "total_s": 2.6
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/test/Receipt/cord_test-00000-of-00001-9c204eb3f4e11791_26.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "hMBNA",
+        "Date": "Not Found",
+        "Total Amount": "138.000"
+      },
+      "gt_fields": {
+        "Total Amount": "Rp 138.000"
+      },
+      "n_items_pred": 1,
+      "n_items_gt": 3,
+      "total_s": 2.97
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/test/Receipt/cord_test-00000-of-00001-9c204eb3f4e11791_27.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "PKT AYAM GULAI OTAK 2.00ITEMS 56,000",
+        "Date": "Not Found",
+        "Total Amount": "Not Found"
+      },
+      "gt_fields": {
+        "Total Amount": "61,600"
+      },
+      "n_items_pred": 1,
+      "n_items_gt": 2,
+      "total_s": 2.382
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/test/Receipt/cord_test-00000-of-00001-9c204eb3f4e11791_28.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "SAMGYOPSAL 2 194,000",
+        "Date": "Not Found",
+        "Total Amount": "426,195"
+      },
+      "gt_fields": {
+        "Total Amount": "426,195"
+      },
+      "n_items_pred": 4,
+      "n_items_gt": 3,
+      "total_s": 3.619
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/test/Receipt/cord_test-00000-of-00001-9c204eb3f4e11791_29.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "COLD OCHA 1 10,909",
+        "Date": "Not Found",
+        "Total Amount": "145,900"
+      },
+      "gt_fields": {
+        "Total Amount": "145,900"
+      },
+      "n_items_pred": 9,
+      "n_items_gt": 6,
+      "total_s": 3.728
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/test/Receipt/cord_test-00000-of-00001-9c204eb3f4e11791_30.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "Kupon 3 28,636",
+        "Date": "Not Found",
+        "Total Amount": "31,500"
+      },
+      "gt_fields": {
+        "Total Amount": "31,500"
+      },
+      "n_items_pred": 2,
+      "n_items_gt": 1,
+      "total_s": 2.381
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/test/Receipt/cord_test-00000-of-00001-9c204eb3f4e11791_31.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "SALMON PESTO 85,500",
+        "Date": "Not Found",
+        "Total Amount": "113,886"
+      },
+      "gt_fields": {
+        "Total Amount": "113,886"
+      },
+      "n_items_pred": 6,
+      "n_items_gt": 2,
+      "total_s": 2.186
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/test/Receipt/cord_test-00000-of-00001-9c204eb3f4e11791_32.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "THAI ICED GREEN TEA",
+        "Date": "Not Found",
+        "Total Amount": "24.000"
+      },
+      "gt_fields": {
+        "Total Amount": "24.000"
+      },
+      "n_items_pred": 2,
+      "n_items_gt": 1,
+      "total_s": 2.628
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/test/Receipt/cord_test-00000-of-00001-9c204eb3f4e11791_33.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "GRILLED BABY POTATO (R 50,500",
+        "Date": "Not Found",
+        "Total Amount": "148,127"
+      },
+      "gt_fields": {
+        "Total Amount": "148,127"
+      },
+      "n_items_pred": 7,
+      "n_items_gt": 3,
+      "total_s": 2.589
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/test/Receipt/cord_test-00000-of-00001-9c204eb3f4e11791_34.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "Ash Chick Sambal Matah 5 75.000",
+        "Date": "Not Found",
+        "Total Amount": "93.500"
+      },
+      "gt_fields": {
+        "Total Amount": "93.500"
+      },
+      "n_items_pred": 5,
+      "n_items_gt": 2,
+      "total_s": 2.179
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/test/Receipt/cord_test-00000-of-00001-9c204eb3f4e11791_35.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "2 TWIST DONUT 18,000",
+        "Date": "Not Found",
+        "Total Amount": "5,000"
+      },
+      "gt_fields": {
+        "Total Amount": "54,000"
+      },
+      "n_items_pred": 4,
+      "n_items_gt": 4,
+      "total_s": 2.58
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/test/Receipt/cord_test-00000-of-00001-9c204eb3f4e11791_36.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "XXL Crispy Chicken 40,000",
+        "Date": "Not Found",
+        "Total Amount": "Not Found"
+      },
+      "gt_fields": {
+        "Total Amount": "40,000"
+      },
+      "n_items_pred": 4,
+      "n_items_gt": 1,
+      "total_s": 2.308
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/test/Receipt/cord_test-00000-of-00001-9c204eb3f4e11791_37.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "Popcorn Salt (S) 20.000",
+        "Date": "Not Found",
+        "Total Amount": "20.000"
+      },
+      "gt_fields": {
+        "Total Amount": ""
+      },
+      "n_items_pred": 2,
+      "n_items_gt": 1,
+      "total_s": 1.896
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/test/Receipt/cord_test-00000-of-00001-9c204eb3f4e11791_38.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "1 XLB Org Pork 10x 78,000",
+        "Date": "Not Found",
+        "Total Amount": "Not Found"
+      },
+      "gt_fields": {
+        "Total Amount": "664,329"
+      },
+      "n_items_pred": 12,
+      "n_items_gt": 9,
+      "total_s": 3.02
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/test/Receipt/cord_test-00000-of-00001-9c204eb3f4e11791_39.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "HPL754DR LUNCH BOX 3P SET W/RED BAG & SPOD N.",
+        "Date": "Not Found",
+        "Total Amount": "Not Found"
+      },
+      "gt_fields": {
+        "Total Amount": ""
+      },
+      "n_items_pred": 6,
+      "n_items_gt": 3,
+      "total_s": 3.13
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/test/Receipt/cord_test-00000-of-00001-9c204eb3f4e11791_40.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "Snack Lestari All",
+        "Date": "Not Found",
+        "Total Amount": "68,000"
+      },
+      "gt_fields": {
+        "Total Amount": "68,000"
+      },
+      "n_items_pred": 0,
+      "n_items_gt": 2,
+      "total_s": 2.808
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/test/Receipt/cord_test-00000-of-00001-9c204eb3f4e11791_41.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "Chicken Maryland",
+        "Date": "Not Found",
+        "Total Amount": "365000.00"
+      },
+      "gt_fields": {
+        "Total Amount": "365000.00"
+      },
+      "n_items_pred": 11,
+      "n_items_gt": 10,
+      "total_s": 3.803
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/test/Receipt/cord_test-00000-of-00001-9c204eb3f4e11791_42.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "Chicken HCC. 1Pcs 15.000",
+        "Date": "Not Found",
+        "Total Amount": "16,500"
+      },
+      "gt_fields": {
+        "Total Amount": "16,500"
+      },
+      "n_items_pred": 4,
+      "n_items_gt": 1,
+      "total_s": 2.359
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/test/Receipt/cord_test-00000-of-00001-9c204eb3f4e11791_43.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "Box of 6",
+        "Date": "Not Found",
+        "Total Amount": "165000.00"
+      },
+      "gt_fields": {
+        "Total Amount": "Rp 165000.00"
+      },
+      "n_items_pred": 2,
+      "n_items_gt": 1,
+      "total_s": 2.382
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/test/Receipt/cord_test-00000-of-00001-9c204eb3f4e11791_44.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "Combo1 30.000",
+        "Date": "Not Found",
+        "Total Amount": "30.000"
+      },
+      "gt_fields": {
+        "Total Amount": "30.000"
+      },
+      "n_items_pred": 2,
+      "n_items_gt": 1,
+      "total_s": 2.313
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/test/Receipt/cord_test-00000-of-00001-9c204eb3f4e11791_45.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "Lemon Tea (L). 28.000",
+        "Date": "Not Found",
+        "Total Amount": "88.000"
+      },
+      "gt_fields": {
+        "Total Amount": "88,000"
+      },
+      "n_items_pred": 3,
+      "n_items_gt": 4,
+      "total_s": 3.026
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/test/Receipt/cord_test-00000-of-00001-9c204eb3f4e11791_46.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "1X S-Bubble Milk Tea a@20,000 20,000",
+        "Date": "Not Found",
+        "Total Amount": "40,000"
+      },
+      "gt_fields": {
+        "Total Amount": "40,000"
+      },
+      "n_items_pred": 0,
+      "n_items_gt": 2,
+      "total_s": 3.347
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/test/Receipt/cord_test-00000-of-00001-9c204eb3f4e11791_47.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "COPIA 1 /GB 45,000.00",
+        "Date": "Not Found",
+        "Total Amount": "63,000.00"
+      },
+      "gt_fields": {
+        "Total Amount": "63,000.00"
+      },
+      "n_items_pred": 3,
+      "n_items_gt": 3,
+      "total_s": 2.939
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/test/Receipt/cord_test-00000-of-00001-9c204eb3f4e11791_48.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "1X S-Hazelnut KOI Cafe @25,000 25,000",
+        "Date": "Not Found",
+        "Total Amount": "25,000"
+      },
+      "gt_fields": {
+        "Total Amount": "25,000"
+      },
+      "n_items_pred": 2,
+      "n_items_gt": 1,
+      "total_s": 2.618
+    },
+    {
+      "set": "cord",
+      "file": "data/processed/classification/test/Receipt/cord_test-00000-of-00001-9c204eb3f4e11791_49.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "1 Ptgs Eggtart 12,000",
+        "Date": "Not Found",
+        "Total Amount": "Not Found"
+      },
+      "gt_fields": {
+        "Total Amount": "23,000"
+      },
+      "n_items_pred": 2,
+      "n_items_gt": 2,
+      "total_s": 2.252
+    },
+    {
+      "set": "synthetic_Application Form",
+      "file": "data/synthetic/test/form_01.png",
+      "predicted_category": "Application Form",
+      "category_correct": true,
+      "pred_fields": {
+        "Name": "Mira Testwood",
+        "Email": "mira.testwood12@example.com",
+        "Phone Number": "(555) 018-9863",
+        "Address": "7 Harbor View Rd, Lakeview, Eastmoor 95181"
+      },
+      "gt_fields": {
+        "Name": "Mira Testwood",
+        "Email": "mira.testwood12@example.com",
+        "Phone Number": "(555) 018-9863",
+        "Address": "7 Harbor View Rd, Lakeview, Eastmoor 95181"
+      },
+      "n_items_pred": 0,
+      "n_items_gt": 0,
+      "total_s": 7.693
+    },
+    {
+      "set": "synthetic_Application Form",
+      "file": "data/synthetic/test/form_02.png",
+      "predicted_category": "Application Form",
+      "category_correct": true,
+      "pred_fields": {
+        "Name": "Phone",
+        "Email": "jonas.testwood85@example.com",
+        "Phone Number": "+1 555-011-3814",
+        "Address": "222 Elm Test Street, Brookton, Midland 46434"
+      },
+      "gt_fields": {
+        "Name": "Jonas Testwood",
+        "Email": "jonas.testwood85@example.com",
+        "Phone Number": "+1 555-011-3814",
+        "Address": "222 Elm Test Street, Brookton, Midland 46434"
+      },
+      "n_items_pred": 0,
+      "n_items_gt": 0,
+      "total_s": 7.267
+    },
+    {
+      "set": "synthetic_Application Form",
+      "file": "data/synthetic/test/form_05.png",
+      "predicted_category": "Application Form",
+      "category_correct": true,
+      "pred_fields": {
+        "Name": "Zara Examplar",
+        "Email": "zara.examplar28@example.net",
+        "Phone Number": "555.013.5107",
+        "Address": "103 Fiction Boulevard, Brookton, Midland 77839"
+      },
+      "gt_fields": {
+        "Name": "Zara Examplar",
+        "Email": "zara.examplar28@example.net",
+        "Phone Number": "555.013.5107",
+        "Address": "103 Fiction Boulevard, Brookton, Midland 77839"
+      },
+      "n_items_pred": 0,
+      "n_items_gt": 0,
+      "total_s": 6.341
+    },
+    {
+      "set": "synthetic_Invoice",
+      "file": "data/synthetic/test/invoice_06.png",
+      "predicted_category": "Invoice",
+      "category_correct": true,
+      "pred_fields": {
+        "Invoice Number": "DV/2024/1420",
+        "Customer Name": "Lumen & Oak Trading",
+        "Date": "2024-11-26",
+        "Total Amount": "8,273.96"
+      },
+      "gt_fields": {
+        "Invoice Number": "DV/2024/1420",
+        "Customer Name": "Lumen & Oak Trading",
+        "Date": "2024-11-26",
+        "Total Amount": "Rs. 8,273.96"
+      },
+      "n_items_pred": 5,
+      "n_items_gt": 3,
+      "total_s": 6.819
+    },
+    {
+      "set": "synthetic_Invoice",
+      "file": "data/synthetic/test/invoice_07.png",
+      "predicted_category": "Invoice",
+      "category_correct": true,
+      "pred_fields": {
+        "Invoice Number": "A-5765",
+        "Customer Name": "Sofia Examplar",
+        "Date": "17 Jul 2025",
+        "Total Amount": "\u00a32,109.39"
+      },
+      "gt_fields": {
+        "Invoice Number": "A-5765",
+        "Customer Name": "Sofia Examplar",
+        "Date": "17 Jul 2025",
+        "Total Amount": "\u00a32,109.39"
+      },
+      "n_items_pred": 7,
+      "n_items_gt": 5,
+      "total_s": 7.585
+    },
+    {
+      "set": "synthetic_Invoice",
+      "file": "data/synthetic/test/invoice_09.png",
+      "predicted_category": "Invoice",
+      "category_correct": true,
+      "pred_fields": {
+        "Invoice Number": "Not Found",
+        "Customer Name": "Placeholder Systems Inc.",
+        "Date": "25/05/2024",
+        "Total Amount": "\u00a37,425.34"
+      },
+      "gt_fields": {
+        "Invoice Number": "00978",
+        "Customer Name": "Placeholder Systems Inc.",
+        "Date": "25/05/2024",
+        "Total Amount": "\u00a37,425.34"
+      },
+      "n_items_pred": 10,
+      "n_items_gt": 6,
+      "total_s": 7.573
+    },
+    {
+      "set": "synthetic_Receipt",
+      "file": "data/synthetic/test/receipt_02.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "QUICKSTOP SAMPLE",
+        "Date": "2025-09-13",
+        "Total Amount": "\u00a3122.78"
+      },
+      "gt_fields": {
+        "Shop Name": "QUICKSTOP SAMPLE",
+        "Date": "2025-09-13",
+        "Total Amount": "\u00a3122.78"
+      },
+      "n_items_pred": 9,
+      "n_items_gt": 7,
+      "total_s": 3.889
+    },
+    {
+      "set": "synthetic_Receipt",
+      "file": "data/synthetic/test/receipt_03.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "Metro Mock Pharmacy",
+        "Date": "10/20/25",
+        "Total Amount": "\u00a347.20"
+      },
+      "gt_fields": {
+        "Shop Name": "Metro Mock Pharmacy",
+        "Date": "10/20/25",
+        "Total Amount": "\u00a347.20"
+      },
+      "n_items_pred": 5,
+      "n_items_gt": 3,
+      "total_s": 3.208
+    },
+    {
+      "set": "synthetic_Receipt",
+      "file": "data/synthetic/test/receipt_06.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "Metro Mock Pharmacy",
+        "Date": "15/07/2024",
+        "Total Amount": "\u00a390.34"
+      },
+      "gt_fields": {
+        "Shop Name": "Metro Mock Pharmacy",
+        "Date": "15/07/2024",
+        "Total Amount": "\u00a390.34"
+      },
+      "n_items_pred": 8,
+      "n_items_gt": 6,
+      "total_s": 3.82
+    },
+    {
+      "set": "synthetic_Receipt",
+      "file": "data/synthetic/test/receipt_08.png",
+      "predicted_category": "Receipt",
+      "category_correct": true,
+      "pred_fields": {
+        "Shop Name": "Sunny Side Bakery",
+        "Date": "23 May 2025",
+        "Total Amount": "\u00a339.38"
+      },
+      "gt_fields": {
+        "Shop Name": "Sunny Side Bakery",
+        "Date": "23 May 2025",
+        "Total Amount": "\u00a339.38"
+      },
+      "n_items_pred": 7,
+      "n_items_gt": 4,
+      "total_s": 3.82
+    }
+  ]
+}

@@ -1,0 +1,2334 @@
+{
+  "split_counts": {
+    "train": {
+      "Application Form": 174,
+      "Invoice": 78,
+      "Receipt": 189
+    },
+    "validation": {
+      "Application Form": 45,
+      "Invoice": 32,
+      "Receipt": 97
+    },
+    "test": {
+      "Application Form": 75,
+      "Invoice": 51,
+      "Receipt": 100
+    }
+  },
+  "models": {
+    "simplecnn": {
+      "accuracy": 0.8893805309734514,
+      "macro_precision": 0.8824074074074074,
+      "macro_recall": 0.8913725490196077,
+      "macro_f1": 0.875026463895796,
+      "arch": "simplecnn",
+      "best_epoch": 13,
+      "best_val_acc": 0.8908045977011494,
+      "train_minutes": 2.67,
+      "gpu_peak_mb": 562.9,
+      "ms_per_image": 3.73,
+      "trainable_params_m": 0.098,
+      "hyperparams": {
+        "epochs": 20,
+        "lr": 0.001,
+        "optimizer": "AdamW wd=1e-4 cosine",
+        "batch": 32,
+        "loss": "class-weighted cross-entropy",
+        "seed": 42
+      },
+      "confusion": [
+        [
+          58,
+          17,
+          0
+        ],
+        [
+          2,
+          49,
+          0
+        ],
+        [
+          0,
+          6,
+          94
+        ]
+      ],
+      "report": {
+        "Application Form": {
+          "precision": 0.9666666666666667,
+          "recall": 0.7733333333333333,
+          "f1-score": 0.8592592592592593,
+          "support": 75.0
+        },
+        "Invoice": {
+          "precision": 0.6805555555555556,
+          "recall": 0.9607843137254902,
+          "f1-score": 0.7967479674796748,
+          "support": 51.0
+        },
+        "Receipt": {
+          "precision": 1.0,
+          "recall": 0.94,
+          "f1-score": 0.9690721649484536,
+          "support": 100.0
+        },
+        "accuracy": 0.8893805309734514,
+        "macro avg": {
+          "precision": 0.8824074074074074,
+          "recall": 0.8913725490196077,
+          "f1-score": 0.875026463895796,
+          "support": 226.0
+        },
+        "weighted avg": {
+          "precision": 0.9168510324483776,
+          "recall": 0.8893805309734514,
+          "f1-score": 0.8937425100918284,
+          "support": 226.0
+        }
+      },
+      "synthetic_ood_test": {
+        "n": 10,
+        "accuracy": 0.4,
+        "confusion": [
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            2,
+            1,
+            0
+          ],
+          [
+            0,
+            4,
+            0
+          ]
+        ]
+      },
+      "history": {
+        "train_loss": [
+          0.8008547851017543,
+          0.6630640072481973,
+          0.62576910001891,
+          0.6059704997709819,
+          0.5707356184720993,
+          0.5715022512844631,
+          0.6067038582903999,
+          0.5471405344349998,
+          0.5287551730871201,
+          0.48178423941135406,
+          0.5079911478928157,
+          0.44922987690993715,
+          0.5089812278747559,
+          0.4172689744404384,
+          0.4354100355080196,
+          0.436579983149256,
+          0.39687214366027285,
+          0.4445942831890924,
+          0.3937916564089911,
+          0.42708390738282886
+        ],
+        "train_acc": [
+          0.5941043083900227,
+          0.671201814058957,
+          0.7278911564625851,
+          0.7324263038548753,
+          0.7346938775510204,
+          0.7437641723356009,
+          0.7551020408163265,
+          0.782312925170068,
+          0.7664399092970522,
+          0.8027210884353742,
+          0.7981859410430839,
+          0.8344671201814059,
+          0.8163265306122449,
+          0.8299319727891157,
+          0.8412698412698413,
+          0.8367346938775511,
+          0.8435374149659864,
+          0.8299319727891157,
+          0.8344671201814059,
+          0.8503401360544217
+        ],
+        "val_loss": [
+          0.6033139824867249,
+          0.4767475426197052,
+          0.5169098377227783,
+          0.6888314485549927,
+          0.4659682512283325,
+          1.0551356077194214,
+          0.8280086517333984,
+          0.4491148889064789,
+          0.38719895482063293,
+          0.4309127628803253,
+          0.40435147285461426,
+          0.3847104609012604,
+          0.3944450914859772,
+          0.4104134142398834,
+          0.3851828873157501,
+          0.42194437980651855,
+          0.38533318042755127,
+          0.36662164330482483,
+          0.36806178092956543,
+          0.37295734882354736
+        ],
+        "val_acc": [
+          0.7241379310344828,
+          0.8333333333333334,
+          0.7931034482758621,
+          0.7873563218390804,
+          0.8103448275862069,
+          0.5689655172413793,
+          0.7816091954022989,
+          0.8505747126436781,
+          0.8333333333333334,
+          0.867816091954023,
+          0.867816091954023,
+          0.867816091954023,
+          0.8908045977011494,
+          0.8448275862068966,
+          0.8735632183908046,
+          0.8218390804597702,
+          0.8620689655172413,
+          0.867816091954023,
+          0.867816091954023,
+          0.867816091954023
+        ]
+      }
+    },
+    "resnet18_frozen": {
+      "accuracy": 0.8761061946902655,
+      "macro_precision": 0.8499593185863209,
+      "macro_recall": 0.8557516339869281,
+      "macro_f1": 0.851604938271605,
+      "arch": "resnet18_frozen",
+      "best_epoch": 5,
+      "best_val_acc": 0.9252873563218391,
+      "train_minutes": 1.35,
+      "gpu_peak_mb": 333.9,
+      "ms_per_image": 4.28,
+      "trainable_params_m": 0.002,
+      "hyperparams": {
+        "epochs": 10,
+        "lr": 0.001,
+        "optimizer": "AdamW wd=1e-4 cosine",
+        "batch": 32,
+        "loss": "class-weighted cross-entropy",
+        "seed": 42
+      },
+      "confusion": [
+        [
+          58,
+          16,
+          1
+        ],
+        [
+          10,
+          41,
+          0
+        ],
+        [
+          1,
+          0,
+          99
+        ]
+      ],
+      "report": {
+        "Application Form": {
+          "precision": 0.8405797101449275,
+          "recall": 0.7733333333333333,
+          "f1-score": 0.8055555555555556,
+          "support": 75.0
+        },
+        "Invoice": {
+          "precision": 0.7192982456140351,
+          "recall": 0.803921568627451,
+          "f1-score": 0.7592592592592593,
+          "support": 51.0
+        },
+        "Receipt": {
+          "precision": 0.99,
+          "recall": 0.99,
+          "f1-score": 0.99,
+          "support": 100.0
+        },
+        "accuracy": 0.8761061946902655,
+        "macro avg": {
+          "precision": 0.8499593185863209,
+          "recall": 0.8557516339869281,
+          "f1-score": 0.851604938271605,
+          "support": 226.0
+        },
+        "weighted avg": {
+          "precision": 0.8793260565804661,
+          "recall": 0.8761061946902655,
+          "f1-score": 0.8767207472959685,
+          "support": 226.0
+        }
+      },
+      "synthetic_ood_test": {
+        "n": 10,
+        "accuracy": 0.5,
+        "confusion": [
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            1,
+            2,
+            0
+          ],
+          [
+            4,
+            0,
+            0
+          ]
+        ]
+      },
+      "history": {
+        "train_loss": [
+          0.9663268625736237,
+          0.6913257603134427,
+          0.5816353942666735,
+          0.5142848576818194,
+          0.44848763942718506,
+          0.4547045167003359,
+          0.4145547130278179,
+          0.4500396485839571,
+          0.4101199678012303,
+          0.40348078310489655
+        ],
+        "train_acc": [
+          0.5510204081632653,
+          0.7505668934240363,
+          0.8049886621315193,
+          0.7664399092970522,
+          0.8820861678004536,
+          0.8594104308390023,
+          0.8480725623582767,
+          0.8503401360544217,
+          0.873015873015873,
+          0.8843537414965986
+        ],
+        "val_loss": [
+          0.8548779487609863,
+          0.7251908183097839,
+          0.47541260719299316,
+          0.3572659492492676,
+          0.3048858344554901,
+          0.2903033196926117,
+          0.28491896390914917,
+          0.2890954613685608,
+          0.2842888832092285,
+          0.2867338955402374
+        ],
+        "val_acc": [
+          0.603448275862069,
+          0.6609195402298851,
+          0.8045977011494253,
+          0.9022988505747126,
+          0.9252873563218391,
+          0.9252873563218391,
+          0.9195402298850575,
+          0.9080459770114943,
+          0.9195402298850575,
+          0.9137931034482759
+        ]
+      }
+    },
+    "resnet18": {
+      "accuracy": 0.9513274336283186,
+      "macro_precision": 0.9453900709219858,
+      "macro_recall": 0.9375816993464051,
+      "macro_f1": 0.9406554387032816,
+      "arch": "resnet18",
+      "best_epoch": 4,
+      "best_val_acc": 0.9022988505747126,
+      "train_minutes": 2.16,
+      "gpu_peak_mb": 930.3,
+      "ms_per_image": 4.9,
+      "trainable_params_m": 11.178,
+      "hyperparams": {
+        "epochs": 10,
+        "lr": 0.0001,
+        "optimizer": "AdamW wd=1e-4 cosine",
+        "batch": 32,
+        "loss": "class-weighted cross-entropy",
+        "seed": 42
+      },
+      "confusion": [
+        [
+          72,
+          3,
+          0
+        ],
+        [
+          7,
+          44,
+          0
+        ],
+        [
+          1,
+          0,
+          99
+        ]
+      ],
+      "report": {
+        "Application Form": {
+          "precision": 0.9,
+          "recall": 0.96,
+          "f1-score": 0.9290322580645162,
+          "support": 75.0
+        },
+        "Invoice": {
+          "precision": 0.9361702127659575,
+          "recall": 0.8627450980392157,
+          "f1-score": 0.8979591836734694,
+          "support": 51.0
+        },
+        "Receipt": {
+          "precision": 1.0,
+          "recall": 0.99,
+          "f1-score": 0.9949748743718593,
+          "support": 100.0
+        },
+        "accuracy": 0.9513274336283186,
+        "macro avg": {
+          "precision": 0.9453900709219858,
+          "recall": 0.9375816993464051,
+          "f1-score": 0.9406554387032816,
+          "support": 226.0
+        },
+        "weighted avg": {
+          "precision": 0.9524100922613444,
+          "recall": 0.9513274336283186,
+          "f1-score": 0.9511983414131485,
+          "support": 226.0
+        }
+      },
+      "synthetic_ood_test": {
+        "n": 10,
+        "accuracy": 0.3,
+        "confusion": [
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            3,
+            1,
+            0
+          ]
+        ]
+      },
+      "robustness_test_accuracy": {
+        "clean": 0.9513,
+        "gaussian_blur": 0.9381,
+        "gaussian_noise": 0.9558,
+        "rotation_5deg": 0.9469,
+        "jpeg_q15": 0.9558,
+        "low_contrast": 0.9336
+      },
+      "misclassified": [
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Application Form\\funsd_83594639.png",
+          "true": "Application Form",
+          "pred": "Invoice",
+          "conf": 0.5013271570205688
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Application Form\\rvl_test_26.png",
+          "true": "Application Form",
+          "pred": "Invoice",
+          "conf": 0.7924584150314331
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Application Form\\rvl_test_40.png",
+          "true": "Application Form",
+          "pred": "Invoice",
+          "conf": 0.6145532131195068
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Invoice\\rvl_test_276.png",
+          "true": "Invoice",
+          "pred": "Application Form",
+          "conf": 0.7315857410430908
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Invoice\\rvl_test_278.png",
+          "true": "Invoice",
+          "pred": "Application Form",
+          "conf": 0.8800048828125
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Invoice\\rvl_test_283.png",
+          "true": "Invoice",
+          "pred": "Application Form",
+          "conf": 0.7548308372497559
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Invoice\\rvl_test_287.png",
+          "true": "Invoice",
+          "pred": "Application Form",
+          "conf": 0.6678332686424255
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Invoice\\rvl_test_288.png",
+          "true": "Invoice",
+          "pred": "Application Form",
+          "conf": 0.9525642991065979
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Invoice\\rvl_test_291.png",
+          "true": "Invoice",
+          "pred": "Application Form",
+          "conf": 0.883005678653717
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Invoice\\rvl_test_299.png",
+          "true": "Invoice",
+          "pred": "Application Form",
+          "conf": 0.6073156595230103
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Receipt\\cord_test-00000-of-00001-9c204eb3f4e11791_63.png",
+          "true": "Receipt",
+          "pred": "Application Form",
+          "conf": 0.5646594762802124
+        }
+      ],
+      "history": {
+        "train_loss": [
+          0.5319157689809799,
+          0.23350270092487335,
+          0.17122764778988703,
+          0.12459078989923,
+          0.10490747142050948,
+          0.08985386416316032,
+          0.07023084137056555,
+          0.06730411015450954,
+          0.0478051971378071,
+          0.06693365251911539
+        ],
+        "train_acc": [
+          0.780045351473923,
+          0.927437641723356,
+          0.9410430839002267,
+          0.9569160997732427,
+          0.9591836734693877,
+          0.9727891156462585,
+          0.9795918367346939,
+          0.9863945578231292,
+          0.9931972789115646,
+          0.981859410430839
+        ],
+        "val_loss": [
+          0.29348668456077576,
+          0.24052169919013977,
+          0.30646467208862305,
+          0.23382985591888428,
+          0.32449835538864136,
+          0.3022000193595886,
+          0.30042946338653564,
+          0.34134528040885925,
+          0.33416104316711426,
+          0.3601462244987488
+        ],
+        "val_acc": [
+          0.896551724137931,
+          0.896551724137931,
+          0.8850574712643678,
+          0.9022988505747126,
+          0.8793103448275862,
+          0.8850574712643678,
+          0.8850574712643678,
+          0.8793103448275862,
+          0.8908045977011494,
+          0.8735632183908046
+        ]
+      }
+    },
+    "googlenet": {
+      "accuracy": 0.9380530973451328,
+      "macro_precision": 0.9292181069958847,
+      "macro_recall": 0.9168627450980392,
+      "macro_f1": 0.9214743589743589,
+      "arch": "googlenet",
+      "best_epoch": 8,
+      "best_val_acc": 0.9080459770114943,
+      "train_minutes": 1.37,
+      "gpu_peak_mb": 1704.6,
+      "ms_per_image": 9.5,
+      "trainable_params_m": 5.603,
+      "hyperparams": {
+        "epochs": 10,
+        "lr": 0.0001,
+        "optimizer": "AdamW wd=1e-4 cosine",
+        "batch": 32,
+        "loss": "class-weighted cross-entropy",
+        "seed": 42
+      },
+      "confusion": [
+        [
+          71,
+          4,
+          0
+        ],
+        [
+          10,
+          41,
+          0
+        ],
+        [
+          0,
+          0,
+          100
+        ]
+      ],
+      "report": {
+        "Application Form": {
+          "precision": 0.8765432098765432,
+          "recall": 0.9466666666666667,
+          "f1-score": 0.9102564102564102,
+          "support": 75.0
+        },
+        "Invoice": {
+          "precision": 0.9111111111111111,
+          "recall": 0.803921568627451,
+          "f1-score": 0.8541666666666666,
+          "support": 51.0
+        },
+        "Receipt": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 100.0
+        },
+        "accuracy": 0.9380530973451328,
+        "macro avg": {
+          "precision": 0.9292181069958847,
+          "recall": 0.9168627450980392,
+          "f1-score": 0.9214743589743589,
+          "support": 226.0
+        },
+        "weighted avg": {
+          "precision": 0.9389708292363159,
+          "recall": 0.9380530973451328,
+          "f1-score": 0.9373085432266849,
+          "support": 226.0
+        }
+      },
+      "synthetic_ood_test": {
+        "n": 10,
+        "accuracy": 0.3,
+        "confusion": [
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            4,
+            0,
+            0
+          ]
+        ]
+      },
+      "history": {
+        "train_loss": [
+          0.7869636969906944,
+          0.43624615243503023,
+          0.31804561827863964,
+          0.2480834765093667,
+          0.19584706372448377,
+          0.16870766053242342,
+          0.14432119844215258,
+          0.13730603083968163,
+          0.13208556015576636,
+          0.12425736391118594
+        ],
+        "train_acc": [
+          0.7278911564625851,
+          0.873015873015873,
+          0.9138321995464853,
+          0.9229024943310657,
+          0.9387755102040817,
+          0.9365079365079365,
+          0.9659863945578231,
+          0.963718820861678,
+          0.9659863945578231,
+          0.9705215419501134
+        ],
+        "val_loss": [
+          0.5663806796073914,
+          0.30282774567604065,
+          0.2526992857456207,
+          0.23256245255470276,
+          0.23085813224315643,
+          0.2246367335319519,
+          0.23053233325481415,
+          0.23459763824939728,
+          0.23339854180812836,
+          0.2424336075782776
+        ],
+        "val_acc": [
+          0.867816091954023,
+          0.8850574712643678,
+          0.8850574712643678,
+          0.9022988505747126,
+          0.9022988505747126,
+          0.9022988505747126,
+          0.9022988505747126,
+          0.9080459770114943,
+          0.9080459770114943,
+          0.9080459770114943
+        ]
+      }
+    },
+    "resnet18_plus_synth": {
+      "accuracy": 0.9380530973451328,
+      "macro_precision": 0.924551638837353,
+      "macro_recall": 0.9210457516339869,
+      "macro_f1": 0.9226315789473684,
+      "arch": "resnet18",
+      "tag": "resnet18_plus_synth",
+      "best_epoch": 4,
+      "best_val_acc": 0.9195402298850575,
+      "train_minutes": 1.07,
+      "gpu_peak_mb": 885.0,
+      "ms_per_image": 6.63,
+      "trainable_params_m": 11.178,
+      "hyperparams": {
+        "epochs": 10,
+        "lr": 0.0001,
+        "optimizer": "AdamW wd=1e-4 cosine",
+        "batch": 32,
+        "loss": "class-weighted cross-entropy",
+        "seed": 42
+      },
+      "confusion": [
+        [
+          69,
+          6,
+          0
+        ],
+        [
+          8,
+          43,
+          0
+        ],
+        [
+          0,
+          0,
+          100
+        ]
+      ],
+      "report": {
+        "Application Form": {
+          "precision": 0.8961038961038961,
+          "recall": 0.92,
+          "f1-score": 0.9078947368421053,
+          "support": 75.0
+        },
+        "Invoice": {
+          "precision": 0.8775510204081632,
+          "recall": 0.8431372549019608,
+          "f1-score": 0.86,
+          "support": 51.0
+        },
+        "Receipt": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 100.0
+        },
+        "accuracy": 0.9380530973451328,
+        "macro avg": {
+          "precision": 0.924551638837353,
+          "recall": 0.9210457516339869,
+          "f1-score": 0.9226315789473684,
+          "support": 226.0
+        },
+        "weighted avg": {
+          "precision": 0.9378889126044625,
+          "recall": 0.9380530973451328,
+          "f1-score": 0.9378411737307872,
+          "support": 226.0
+        }
+      },
+      "synthetic_ood_test": {
+        "n": 10,
+        "accuracy": 1.0,
+        "confusion": [
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            4
+          ]
+        ]
+      },
+      "robustness_test_accuracy": {
+        "clean": 0.9381,
+        "gaussian_blur": 0.9513,
+        "gaussian_noise": 0.9425,
+        "rotation_5deg": 0.9381,
+        "jpeg_q15": 0.9513,
+        "low_contrast": 0.9469
+      },
+      "misclassified": [
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Application Form\\funsd_82491256.png",
+          "true": "Application Form",
+          "pred": "Invoice",
+          "conf": 0.7192866206169128
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Application Form\\funsd_82504862.png",
+          "true": "Application Form",
+          "pred": "Invoice",
+          "conf": 0.8244841694831848
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Application Form\\funsd_87093315_87093318.png",
+          "true": "Application Form",
+          "pred": "Invoice",
+          "conf": 0.5178743600845337
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Application Form\\rvl_test_25.png",
+          "true": "Application Form",
+          "pred": "Invoice",
+          "conf": 0.4409100413322449
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Application Form\\rvl_test_35.png",
+          "true": "Application Form",
+          "pred": "Invoice",
+          "conf": 0.5174399614334106
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Application Form\\rvl_test_49.png",
+          "true": "Application Form",
+          "pred": "Invoice",
+          "conf": 0.5331476330757141
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Invoice\\rvl_test_278.png",
+          "true": "Invoice",
+          "pred": "Application Form",
+          "conf": 0.8860913515090942
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Invoice\\rvl_test_280.png",
+          "true": "Invoice",
+          "pred": "Application Form",
+          "conf": 0.8295921683311462
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Invoice\\rvl_test_283.png",
+          "true": "Invoice",
+          "pred": "Application Form",
+          "conf": 0.8329569101333618
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Invoice\\rvl_test_288.png",
+          "true": "Invoice",
+          "pred": "Application Form",
+          "conf": 0.9365152716636658
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Invoice\\rvl_test_291.png",
+          "true": "Invoice",
+          "pred": "Application Form",
+          "conf": 0.9393393993377686
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Invoice\\rvl_test_292.png",
+          "true": "Invoice",
+          "pred": "Application Form",
+          "conf": 0.6939941644668579
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Invoice\\rvl_test_297.png",
+          "true": "Invoice",
+          "pred": "Application Form",
+          "conf": 0.8279523849487305
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Invoice\\rvl_test_299.png",
+          "true": "Invoice",
+          "pred": "Application Form",
+          "conf": 0.7181182503700256
+        }
+      ],
+      "history": {
+        "train_loss": [
+          0.4971216417410794,
+          0.21718649851048694,
+          0.11482756321921068,
+          0.09828003616455723,
+          0.08855036492733394,
+          0.07161818231072496,
+          0.04805635808802703,
+          0.04757970601648969,
+          0.02609174495891613,
+          0.05186337446246077
+        ],
+        "train_acc": [
+          0.7837338262476895,
+          0.922365988909427,
+          0.966728280961183,
+          0.9759704251386322,
+          0.9685767097966729,
+          0.977818853974122,
+          0.9852125693160814,
+          0.9944547134935305,
+          0.9963031423290203,
+          0.9870609981515711
+        ],
+        "val_loss": [
+          0.3635343611240387,
+          0.23097428679466248,
+          0.2556893825531006,
+          0.21576885879039764,
+          0.2795681059360504,
+          0.2387317717075348,
+          0.24467654526233673,
+          0.2554040551185608,
+          0.2668939530849457,
+          0.26930099725723267
+        ],
+        "val_acc": [
+          0.8448275862068966,
+          0.9137931034482759,
+          0.896551724137931,
+          0.9195402298850575,
+          0.9022988505747126,
+          0.9080459770114943,
+          0.9080459770114943,
+          0.9137931034482759,
+          0.9080459770114943,
+          0.9022988505747126
+        ]
+      }
+    },
+    "resnet18_seed1": {
+      "accuracy": 0.9292035398230089,
+      "macro_precision": 0.9161392405063292,
+      "macro_recall": 0.9111764705882353,
+      "macro_f1": 0.913187872986868,
+      "arch": "resnet18",
+      "tag": "resnet18_seed1",
+      "best_epoch": 7,
+      "best_val_acc": 0.9195402298850575,
+      "train_minutes": 0.66,
+      "gpu_peak_mb": 883.7,
+      "ms_per_image": 1.36,
+      "trainable_params_m": 11.178,
+      "hyperparams": {
+        "epochs": 10,
+        "lr": 0.0001,
+        "optimizer": "AdamW wd=1e-4 cosine",
+        "batch": 32,
+        "loss": "class-weighted cross-entropy",
+        "seed": 42
+      },
+      "confusion": [
+        [
+          69,
+          6,
+          0
+        ],
+        [
+          9,
+          42,
+          0
+        ],
+        [
+          1,
+          0,
+          99
+        ]
+      ],
+      "report": {
+        "Application Form": {
+          "precision": 0.8734177215189873,
+          "recall": 0.92,
+          "f1-score": 0.8961038961038961,
+          "support": 75.0
+        },
+        "Invoice": {
+          "precision": 0.875,
+          "recall": 0.8235294117647058,
+          "f1-score": 0.8484848484848485,
+          "support": 51.0
+        },
+        "Receipt": {
+          "precision": 1.0,
+          "recall": 0.99,
+          "f1-score": 0.9949748743718593,
+          "support": 100.0
+        },
+        "accuracy": 0.9292035398230089,
+        "macro avg": {
+          "precision": 0.9161392405063292,
+          "recall": 0.9111764705882353,
+          "f1-score": 0.913187872986868,
+          "support": 226.0
+        },
+        "weighted avg": {
+          "precision": 0.9297846420970091,
+          "recall": 0.9292035398230089,
+          "f1-score": 0.9291062252995815,
+          "support": 226.0
+        }
+      },
+      "synthetic_ood_test": {
+        "n": 10,
+        "accuracy": 0.4,
+        "confusion": [
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            2,
+            1,
+            0
+          ],
+          [
+            4,
+            0,
+            0
+          ]
+        ]
+      },
+      "robustness_test_accuracy": {
+        "clean": 0.9292,
+        "gaussian_blur": 0.9292,
+        "gaussian_noise": 0.9292,
+        "rotation_5deg": 0.9292,
+        "jpeg_q15": 0.9292,
+        "low_contrast": 0.9248
+      },
+      "misclassified": [
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Application Form\\funsd_82491256.png",
+          "true": "Application Form",
+          "pred": "Invoice",
+          "conf": 0.7935266494750977
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Application Form\\funsd_82504862.png",
+          "true": "Application Form",
+          "pred": "Invoice",
+          "conf": 0.8434198498725891
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Application Form\\funsd_83594639.png",
+          "true": "Application Form",
+          "pred": "Invoice",
+          "conf": 0.7710748910903931
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Application Form\\rvl_test_34.png",
+          "true": "Application Form",
+          "pred": "Invoice",
+          "conf": 0.5974483489990234
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Application Form\\rvl_test_35.png",
+          "true": "Application Form",
+          "pred": "Invoice",
+          "conf": 0.7996101975440979
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Application Form\\rvl_test_49.png",
+          "true": "Application Form",
+          "pred": "Invoice",
+          "conf": 0.7775223255157471
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Invoice\\rvl_test_278.png",
+          "true": "Invoice",
+          "pred": "Application Form",
+          "conf": 0.980492353439331
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Invoice\\rvl_test_280.png",
+          "true": "Invoice",
+          "pred": "Application Form",
+          "conf": 0.5321540236473083
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Invoice\\rvl_test_283.png",
+          "true": "Invoice",
+          "pred": "Application Form",
+          "conf": 0.9076259136199951
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Invoice\\rvl_test_286.png",
+          "true": "Invoice",
+          "pred": "Application Form",
+          "conf": 0.5411737561225891
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Invoice\\rvl_test_287.png",
+          "true": "Invoice",
+          "pred": "Application Form",
+          "conf": 0.7976230382919312
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Invoice\\rvl_test_288.png",
+          "true": "Invoice",
+          "pred": "Application Form",
+          "conf": 0.9922269582748413
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Invoice\\rvl_test_291.png",
+          "true": "Invoice",
+          "pred": "Application Form",
+          "conf": 0.9605370163917542
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Invoice\\rvl_test_292.png",
+          "true": "Invoice",
+          "pred": "Application Form",
+          "conf": 0.5462747812271118
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Invoice\\rvl_test_299.png",
+          "true": "Invoice",
+          "pred": "Application Form",
+          "conf": 0.8666375875473022
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Receipt\\cord_test-00000-of-00001-9c204eb3f4e11791_63.png",
+          "true": "Receipt",
+          "pred": "Application Form",
+          "conf": 0.6709442734718323
+        }
+      ],
+      "history": {
+        "train_loss": [
+          0.49950437247753143,
+          0.25514980937753406,
+          0.17406712578875677,
+          0.13371548961315835,
+          0.10566641177449908,
+          0.07634241266974381,
+          0.07914145656728319,
+          0.05712823403467025,
+          0.05013457153524671,
+          0.0505666444410703
+        ],
+        "train_acc": [
+          0.8480725623582767,
+          0.909297052154195,
+          0.9433106575963719,
+          0.9569160997732427,
+          0.963718820861678,
+          0.9773242630385488,
+          0.9795918367346939,
+          0.981859410430839,
+          0.9863945578231292,
+          0.9931972789115646
+        ],
+        "val_loss": [
+          0.26891833543777466,
+          0.22806406021118164,
+          0.26994332671165466,
+          0.25815990567207336,
+          0.2180052548646927,
+          0.2381027489900589,
+          0.2450588047504425,
+          0.25670719146728516,
+          0.27106332778930664,
+          0.26651731133461
+        ],
+        "val_acc": [
+          0.867816091954023,
+          0.896551724137931,
+          0.8850574712643678,
+          0.9022988505747126,
+          0.9022988505747126,
+          0.9137931034482759,
+          0.9195402298850575,
+          0.9080459770114943,
+          0.9022988505747126,
+          0.896551724137931
+        ]
+      }
+    },
+    "resnet18_plus_synth_seed1": {
+      "accuracy": 0.9513274336283186,
+      "macro_precision": 0.9449275362318841,
+      "macro_recall": 0.9343790849673203,
+      "macro_f1": 0.938543398736282,
+      "arch": "resnet18",
+      "tag": "resnet18_plus_synth_seed1",
+      "best_epoch": 5,
+      "best_val_acc": 0.9137931034482759,
+      "train_minutes": 0.61,
+      "gpu_peak_mb": 885.0,
+      "ms_per_image": 1.47,
+      "trainable_params_m": 11.178,
+      "hyperparams": {
+        "epochs": 10,
+        "lr": 0.0001,
+        "optimizer": "AdamW wd=1e-4 cosine",
+        "batch": 32,
+        "loss": "class-weighted cross-entropy",
+        "seed": 1
+      },
+      "confusion": [
+        [
+          72,
+          3,
+          0
+        ],
+        [
+          8,
+          43,
+          0
+        ],
+        [
+          0,
+          0,
+          100
+        ]
+      ],
+      "report": {
+        "Application Form": {
+          "precision": 0.9,
+          "recall": 0.96,
+          "f1-score": 0.9290322580645162,
+          "support": 75.0
+        },
+        "Invoice": {
+          "precision": 0.9347826086956522,
+          "recall": 0.8431372549019608,
+          "f1-score": 0.8865979381443299,
+          "support": 51.0
+        },
+        "Receipt": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 100.0
+        },
+        "accuracy": 0.9513274336283186,
+        "macro avg": {
+          "precision": 0.9449275362318841,
+          "recall": 0.9343790849673203,
+          "f1-score": 0.938543398736282,
+          "support": 226.0
+        },
+        "weighted avg": {
+          "precision": 0.9520969603693727,
+          "recall": 0.9513274336283186,
+          "f1-score": 0.9508580274345112,
+          "support": 226.0
+        }
+      },
+      "synthetic_ood_test": {
+        "n": 10,
+        "accuracy": 1.0,
+        "confusion": [
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            4
+          ]
+        ]
+      },
+      "robustness_test_accuracy": {
+        "clean": 0.9513,
+        "gaussian_blur": 0.9425,
+        "gaussian_noise": 0.9513,
+        "rotation_5deg": 0.9381,
+        "jpeg_q15": 0.9425,
+        "low_contrast": 0.9292
+      },
+      "misclassified": [
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Application Form\\funsd_82504862.png",
+          "true": "Application Form",
+          "pred": "Invoice",
+          "conf": 0.8217665553092957
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Application Form\\funsd_86328049_8050.png",
+          "true": "Application Form",
+          "pred": "Invoice",
+          "conf": 0.5975463390350342
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Application Form\\rvl_test_49.png",
+          "true": "Application Form",
+          "pred": "Invoice",
+          "conf": 0.7577433586120605
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Invoice\\rvl_test_278.png",
+          "true": "Invoice",
+          "pred": "Application Form",
+          "conf": 0.8456963300704956
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Invoice\\rvl_test_282.png",
+          "true": "Invoice",
+          "pred": "Application Form",
+          "conf": 0.7246491312980652
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Invoice\\rvl_test_283.png",
+          "true": "Invoice",
+          "pred": "Application Form",
+          "conf": 0.7306738495826721
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Invoice\\rvl_test_288.png",
+          "true": "Invoice",
+          "pred": "Application Form",
+          "conf": 0.9945864677429199
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Invoice\\rvl_test_291.png",
+          "true": "Invoice",
+          "pred": "Application Form",
+          "conf": 0.9662773013114929
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Invoice\\rvl_test_292.png",
+          "true": "Invoice",
+          "pred": "Application Form",
+          "conf": 0.6123305559158325
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Invoice\\rvl_test_297.png",
+          "true": "Invoice",
+          "pred": "Application Form",
+          "conf": 0.7297726273536682
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Invoice\\rvl_test_299.png",
+          "true": "Invoice",
+          "pred": "Application Form",
+          "conf": 0.6407880783081055
+        }
+      ],
+      "history": {
+        "train_loss": [
+          0.4668525466147591,
+          0.16364041036542723,
+          0.12251118482912288,
+          0.08039653388892903,
+          0.08476767979343147,
+          0.059228983926860726,
+          0.0415419056902037,
+          0.06260244625017923,
+          0.03048157163293046,
+          0.044877407168421674
+        ],
+        "train_acc": [
+          0.8410351201478743,
+          0.9408502772643254,
+          0.9593345656192237,
+          0.9704251386321626,
+          0.9759704251386322,
+          0.9870609981515711,
+          0.9907578558225508,
+          0.9833641404805915,
+          0.9963031423290203,
+          0.9852125693160814
+        ],
+        "val_loss": [
+          0.31604093313217163,
+          0.2891264855861664,
+          0.23417887091636658,
+          0.20758330821990967,
+          0.2246786504983902,
+          0.251621276140213,
+          0.2533573508262634,
+          0.24182668328285217,
+          0.23599117994308472,
+          0.23338276147842407
+        ],
+        "val_acc": [
+          0.8620689655172413,
+          0.8850574712643678,
+          0.8850574712643678,
+          0.9022988505747126,
+          0.9137931034482759,
+          0.9022988505747126,
+          0.9022988505747126,
+          0.896551724137931,
+          0.896551724137931,
+          0.896551724137931
+        ]
+      }
+    },
+    "resnet18_seed2": {
+      "accuracy": 0.9424778761061947,
+      "macro_precision": 0.9300825593395253,
+      "macro_recall": 0.9307843137254901,
+      "macro_f1": 0.9304117001055139,
+      "arch": "resnet18",
+      "tag": "resnet18_seed2",
+      "best_epoch": 8,
+      "best_val_acc": 0.9367816091954023,
+      "train_minutes": 0.59,
+      "gpu_peak_mb": 883.7,
+      "ms_per_image": 2.18,
+      "trainable_params_m": 11.178,
+      "hyperparams": {
+        "epochs": 10,
+        "lr": 0.0001,
+        "optimizer": "AdamW wd=1e-4 cosine",
+        "batch": 32,
+        "loss": "class-weighted cross-entropy",
+        "seed": 42
+      },
+      "confusion": [
+        [
+          69,
+          6,
+          0
+        ],
+        [
+          6,
+          45,
+          0
+        ],
+        [
+          1,
+          0,
+          99
+        ]
+      ],
+      "report": {
+        "Application Form": {
+          "precision": 0.9078947368421053,
+          "recall": 0.92,
+          "f1-score": 0.9139072847682119,
+          "support": 75.0
+        },
+        "Invoice": {
+          "precision": 0.8823529411764706,
+          "recall": 0.8823529411764706,
+          "f1-score": 0.8823529411764706,
+          "support": 51.0
+        },
+        "Receipt": {
+          "precision": 1.0,
+          "recall": 0.99,
+          "f1-score": 0.9949748743718593,
+          "support": 100.0
+        },
+        "accuracy": 0.9424778761061947,
+        "macro avg": {
+          "precision": 0.9300825593395253,
+          "recall": 0.9307843137254901,
+          "f1-score": 0.9304117001055139,
+          "support": 226.0
+        },
+        "weighted avg": {
+          "precision": 0.9428854215183978,
+          "recall": 0.9424778761061947,
+          "f1-score": 0.9426572291805391,
+          "support": 226.0
+        }
+      },
+      "synthetic_ood_test": {
+        "n": 10,
+        "accuracy": 0.3,
+        "confusion": [
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            4,
+            0,
+            0
+          ]
+        ]
+      },
+      "robustness_test_accuracy": {
+        "clean": 0.9425,
+        "gaussian_blur": 0.9336,
+        "gaussian_noise": 0.9469,
+        "rotation_5deg": 0.9425,
+        "jpeg_q15": 0.9425,
+        "low_contrast": 0.9336
+      },
+      "misclassified": [
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Application Form\\funsd_82573104.png",
+          "true": "Application Form",
+          "pred": "Invoice",
+          "conf": 0.7103647589683533
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Application Form\\rvl_test_26.png",
+          "true": "Application Form",
+          "pred": "Invoice",
+          "conf": 0.7385239005088806
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Application Form\\rvl_test_34.png",
+          "true": "Application Form",
+          "pred": "Invoice",
+          "conf": 0.9645651578903198
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Application Form\\rvl_test_35.png",
+          "true": "Application Form",
+          "pred": "Invoice",
+          "conf": 0.8393480181694031
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Application Form\\rvl_test_40.png",
+          "true": "Application Form",
+          "pred": "Invoice",
+          "conf": 0.6396138072013855
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Application Form\\rvl_test_49.png",
+          "true": "Application Form",
+          "pred": "Invoice",
+          "conf": 0.8135362267494202
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Invoice\\rvl_test_278.png",
+          "true": "Invoice",
+          "pred": "Application Form",
+          "conf": 0.8506107330322266
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Invoice\\rvl_test_283.png",
+          "true": "Invoice",
+          "pred": "Application Form",
+          "conf": 0.5895816683769226
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Invoice\\rvl_test_287.png",
+          "true": "Invoice",
+          "pred": "Application Form",
+          "conf": 0.759245753288269
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Invoice\\rvl_test_288.png",
+          "true": "Invoice",
+          "pred": "Application Form",
+          "conf": 0.8093633055686951
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Invoice\\rvl_test_291.png",
+          "true": "Invoice",
+          "pred": "Application Form",
+          "conf": 0.7586795091629028
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Invoice\\rvl_test_299.png",
+          "true": "Invoice",
+          "pred": "Application Form",
+          "conf": 0.9136351943016052
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Receipt\\cord_test-00000-of-00001-9c204eb3f4e11791_63.png",
+          "true": "Receipt",
+          "pred": "Application Form",
+          "conf": 0.37840041518211365
+        }
+      ],
+      "history": {
+        "train_loss": [
+          0.5503266017351832,
+          0.19701435017798627,
+          0.1528380068817309,
+          0.14993799584252493,
+          0.09717901503401143,
+          0.09488060019378151,
+          0.06819692200848035,
+          0.07137408533266612,
+          0.04830739367753267,
+          0.05798017020736422
+        ],
+        "train_acc": [
+          0.7573696145124716,
+          0.9297052154195011,
+          0.9455782312925171,
+          0.9523809523809523,
+          0.963718820861678,
+          0.9659863945578231,
+          0.9841269841269841,
+          0.9795918367346939,
+          0.9863945578231292,
+          0.9863945578231292
+        ],
+        "val_loss": [
+          0.2623339593410492,
+          0.28580352663993835,
+          0.22747258841991425,
+          0.2153712958097458,
+          0.22443780303001404,
+          0.2297171950340271,
+          0.2039058357477188,
+          0.21477383375167847,
+          0.23201705515384674,
+          0.23587027192115784
+        ],
+        "val_acc": [
+          0.8735632183908046,
+          0.896551724137931,
+          0.9022988505747126,
+          0.9195402298850575,
+          0.9310344827586207,
+          0.9137931034482759,
+          0.9195402298850575,
+          0.9367816091954023,
+          0.9252873563218391,
+          0.9252873563218391
+        ]
+      }
+    },
+    "resnet18_plus_synth_seed2": {
+      "accuracy": 0.9469026548672567,
+      "macro_precision": 0.9327358087921468,
+      "macro_recall": 0.9383006535947712,
+      "macro_f1": 0.9348668906694236,
+      "arch": "resnet18",
+      "tag": "resnet18_plus_synth_seed2",
+      "best_epoch": 4,
+      "best_val_acc": 0.9310344827586207,
+      "train_minutes": 0.64,
+      "gpu_peak_mb": 885.0,
+      "ms_per_image": 1.55,
+      "trainable_params_m": 11.178,
+      "hyperparams": {
+        "epochs": 10,
+        "lr": 0.0001,
+        "optimizer": "AdamW wd=1e-4 cosine",
+        "batch": 32,
+        "loss": "class-weighted cross-entropy",
+        "seed": 2
+      },
+      "confusion": [
+        [
+          67,
+          8,
+          0
+        ],
+        [
+          4,
+          47,
+          0
+        ],
+        [
+          0,
+          0,
+          100
+        ]
+      ],
+      "report": {
+        "Application Form": {
+          "precision": 0.9436619718309859,
+          "recall": 0.8933333333333333,
+          "f1-score": 0.9178082191780822,
+          "support": 75.0
+        },
+        "Invoice": {
+          "precision": 0.8545454545454545,
+          "recall": 0.9215686274509803,
+          "f1-score": 0.8867924528301887,
+          "support": 51.0
+        },
+        "Receipt": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 100.0
+        },
+        "accuracy": 0.9469026548672567,
+        "macro avg": {
+          "precision": 0.9327358087921468,
+          "recall": 0.9383006535947712,
+          "f1-score": 0.9348668906694236,
+          "support": 226.0
+        },
+        "weighted avg": {
+          "precision": 0.948479938359036,
+          "recall": 0.9469026548672567,
+          "f1-score": 0.947177130675645,
+          "support": 226.0
+        }
+      },
+      "synthetic_ood_test": {
+        "n": 10,
+        "accuracy": 1.0,
+        "confusion": [
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            4
+          ]
+        ]
+      },
+      "robustness_test_accuracy": {
+        "clean": 0.9469,
+        "gaussian_blur": 0.9469,
+        "gaussian_noise": 0.9425,
+        "rotation_5deg": 0.9469,
+        "jpeg_q15": 0.9381,
+        "low_contrast": 0.9425
+      },
+      "misclassified": [
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Application Form\\funsd_82491256.png",
+          "true": "Application Form",
+          "pred": "Invoice",
+          "conf": 0.8692950010299683
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Application Form\\funsd_82504862.png",
+          "true": "Application Form",
+          "pred": "Invoice",
+          "conf": 0.9437494874000549
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Application Form\\rvl_test_34.png",
+          "true": "Application Form",
+          "pred": "Invoice",
+          "conf": 0.7728282809257507
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Application Form\\rvl_test_35.png",
+          "true": "Application Form",
+          "pred": "Invoice",
+          "conf": 0.735032856464386
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Application Form\\rvl_test_40.png",
+          "true": "Application Form",
+          "pred": "Invoice",
+          "conf": 0.5029743909835815
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Application Form\\rvl_test_46.png",
+          "true": "Application Form",
+          "pred": "Invoice",
+          "conf": 0.8118420243263245
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Application Form\\rvl_test_47.png",
+          "true": "Application Form",
+          "pred": "Invoice",
+          "conf": 0.5350704789161682
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Application Form\\rvl_test_49.png",
+          "true": "Application Form",
+          "pred": "Invoice",
+          "conf": 0.7106764316558838
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Invoice\\rvl_test_278.png",
+          "true": "Invoice",
+          "pred": "Application Form",
+          "conf": 0.5422811508178711
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Invoice\\rvl_test_288.png",
+          "true": "Invoice",
+          "pred": "Application Form",
+          "conf": 0.9922469854354858
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Invoice\\rvl_test_291.png",
+          "true": "Invoice",
+          "pred": "Application Form",
+          "conf": 0.7423069477081299
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Invoice\\rvl_test_299.png",
+          "true": "Invoice",
+          "pred": "Application Form",
+          "conf": 0.8849345445632935
+        }
+      ],
+      "history": {
+        "train_loss": [
+          0.4901510573485318,
+          0.17699091969167485,
+          0.16438985331093564,
+          0.1095306207151974,
+          0.08235139153240358,
+          0.05740803392494426,
+          0.04555782774353728,
+          0.036465299233575076,
+          0.040101247647886765,
+          0.035960727206924385
+        ],
+        "train_acc": [
+          0.7985212569316081,
+          0.9408502772643254,
+          0.9426987060998152,
+          0.9611829944547134,
+          0.9796672828096118,
+          0.9852125693160814,
+          0.9870609981515711,
+          0.9907578558225508,
+          0.9926062846580407,
+          0.9907578558225508
+        ],
+        "val_loss": [
+          0.3651517927646637,
+          0.2979138493537903,
+          0.19640091061592102,
+          0.17829081416130066,
+          0.18573224544525146,
+          0.2272789180278778,
+          0.19695360958576202,
+          0.19584421813488007,
+          0.201948344707489,
+          0.20246276259422302
+        ],
+        "val_acc": [
+          0.8620689655172413,
+          0.8563218390804598,
+          0.9080459770114943,
+          0.9310344827586207,
+          0.9252873563218391,
+          0.9080459770114943,
+          0.9252873563218391,
+          0.9137931034482759,
+          0.9137931034482759,
+          0.9137931034482759
+        ]
+      }
+    },
+    "resnet18_plus_synth_seed3": {
+      "accuracy": 0.9557522123893806,
+      "macro_precision": 0.9468150896722326,
+      "macro_recall": 0.9430065359477124,
+      "macro_f1": 0.9447368421052632,
+      "arch": "resnet18",
+      "tag": "resnet18_plus_synth_seed3",
+      "best_epoch": 6,
+      "best_val_acc": 0.9137931034482759,
+      "train_minutes": 0.66,
+      "gpu_peak_mb": 885.0,
+      "ms_per_image": 1.57,
+      "trainable_params_m": 11.178,
+      "hyperparams": {
+        "epochs": 10,
+        "lr": 0.0001,
+        "optimizer": "AdamW wd=1e-4 cosine",
+        "batch": 32,
+        "loss": "class-weighted cross-entropy",
+        "seed": 3
+      },
+      "confusion": [
+        [
+          71,
+          4,
+          0
+        ],
+        [
+          6,
+          45,
+          0
+        ],
+        [
+          0,
+          0,
+          100
+        ]
+      ],
+      "report": {
+        "Application Form": {
+          "precision": 0.922077922077922,
+          "recall": 0.9466666666666667,
+          "f1-score": 0.9342105263157895,
+          "support": 75.0
+        },
+        "Invoice": {
+          "precision": 0.9183673469387755,
+          "recall": 0.8823529411764706,
+          "f1-score": 0.9,
+          "support": 51.0
+        },
+        "Receipt": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 100.0
+        },
+        "accuracy": 0.9557522123893806,
+        "macro avg": {
+          "precision": 0.9468150896722326,
+          "recall": 0.9430065359477124,
+          "f1-score": 0.9447368421052632,
+          "support": 226.0
+        },
+        "weighted avg": {
+          "precision": 0.9557193754412464,
+          "recall": 0.9557522123893806,
+          "f1-score": 0.9556008383791336,
+          "support": 226.0
+        }
+      },
+      "synthetic_ood_test": {
+        "n": 10,
+        "accuracy": 1.0,
+        "confusion": [
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            4
+          ]
+        ]
+      },
+      "robustness_test_accuracy": {
+        "clean": 0.9558,
+        "gaussian_blur": 0.9469,
+        "gaussian_noise": 0.9558,
+        "rotation_5deg": 0.9381,
+        "jpeg_q15": 0.9558,
+        "low_contrast": 0.9425
+      },
+      "misclassified": [
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Application Form\\funsd_82504862.png",
+          "true": "Application Form",
+          "pred": "Invoice",
+          "conf": 0.6815944910049438
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Application Form\\rvl_test_35.png",
+          "true": "Application Form",
+          "pred": "Invoice",
+          "conf": 0.6397205591201782
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Application Form\\rvl_test_40.png",
+          "true": "Application Form",
+          "pred": "Invoice",
+          "conf": 0.6793626546859741
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Application Form\\rvl_test_49.png",
+          "true": "Application Form",
+          "pred": "Invoice",
+          "conf": 0.798413097858429
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Invoice\\rvl_test_278.png",
+          "true": "Invoice",
+          "pred": "Application Form",
+          "conf": 0.9369117021560669
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Invoice\\rvl_test_280.png",
+          "true": "Invoice",
+          "pred": "Application Form",
+          "conf": 0.5155912041664124
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Invoice\\rvl_test_283.png",
+          "true": "Invoice",
+          "pred": "Application Form",
+          "conf": 0.565755307674408
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Invoice\\rvl_test_288.png",
+          "true": "Invoice",
+          "pred": "Application Form",
+          "conf": 0.9506480693817139
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Invoice\\rvl_test_291.png",
+          "true": "Invoice",
+          "pred": "Application Form",
+          "conf": 0.7844579219818115
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Invoice\\rvl_test_299.png",
+          "true": "Invoice",
+          "pred": "Application Form",
+          "conf": 0.944787859916687
+        }
+      ],
+      "history": {
+        "train_loss": [
+          0.5167088359594345,
+          0.22073102347991047,
+          0.12036742456257343,
+          0.10902401103692896,
+          0.08544323768685846,
+          0.07182437099297256,
+          0.04689609462066608,
+          0.03386686682043707,
+          0.04200660771525958,
+          0.03681176977560801
+        ],
+        "train_acc": [
+          0.7707948243992606,
+          0.9242144177449169,
+          0.9611829944547134,
+          0.9685767097966729,
+          0.9759704251386322,
+          0.9741219963031423,
+          0.9907578558225508,
+          0.9963031423290203,
+          0.9907578558225508,
+          0.9963031423290203
+        ],
+        "val_loss": [
+          0.357931524515152,
+          0.31218498945236206,
+          0.22328785061836243,
+          0.23504768311977386,
+          0.25335997343063354,
+          0.20828485488891602,
+          0.2690269351005554,
+          0.3003603518009186,
+          0.28548571467399597,
+          0.2731216251850128
+        ],
+        "val_acc": [
+          0.867816091954023,
+          0.8793103448275862,
+          0.9022988505747126,
+          0.9080459770114943,
+          0.896551724137931,
+          0.9137931034482759,
+          0.9022988505747126,
+          0.896551724137931,
+          0.8908045977011494,
+          0.896551724137931
+        ]
+      }
+    },
+    "resnet18_seed3": {
+      "accuracy": 0.9247787610619469,
+      "macro_precision": 0.905952380952381,
+      "macro_recall": 0.9118954248366014,
+      "macro_f1": 0.9079600386722526,
+      "arch": "resnet18",
+      "tag": "resnet18_seed3",
+      "best_epoch": 3,
+      "best_val_acc": 0.9195402298850575,
+      "train_minutes": 0.55,
+      "gpu_peak_mb": 883.7,
+      "ms_per_image": 1.57,
+      "trainable_params_m": 11.178,
+      "hyperparams": {
+        "epochs": 10,
+        "lr": 0.0001,
+        "optimizer": "AdamW wd=1e-4 cosine",
+        "batch": 32,
+        "loss": "class-weighted cross-entropy",
+        "seed": 3
+      },
+      "confusion": [
+        [
+          64,
+          11,
+          0
+        ],
+        [
+          6,
+          45,
+          0
+        ],
+        [
+          0,
+          0,
+          100
+        ]
+      ],
+      "report": {
+        "Application Form": {
+          "precision": 0.9142857142857143,
+          "recall": 0.8533333333333334,
+          "f1-score": 0.8827586206896552,
+          "support": 75.0
+        },
+        "Invoice": {
+          "precision": 0.8035714285714286,
+          "recall": 0.8823529411764706,
+          "f1-score": 0.8411214953271028,
+          "support": 51.0
+        },
+        "Receipt": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 100.0
+        },
+        "accuracy": 0.9247787610619469,
+        "macro avg": {
+          "precision": 0.905952380952381,
+          "recall": 0.9118954248366014,
+          "f1-score": 0.9079600386722526,
+          "support": 226.0
+        },
+        "weighted avg": {
+          "precision": 0.9272281921618205,
+          "recall": 0.9247787610619469,
+          "f1-score": 0.9252393487318867,
+          "support": 226.0
+        }
+      },
+      "synthetic_ood_test": {
+        "n": 10,
+        "accuracy": 0.4,
+        "confusion": [
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            1
+          ]
+        ]
+      },
+      "robustness_test_accuracy": {
+        "clean": 0.9248,
+        "gaussian_blur": 0.9248,
+        "gaussian_noise": 0.9159,
+        "rotation_5deg": 0.9336,
+        "jpeg_q15": 0.9292,
+        "low_contrast": 0.9336
+      },
+      "misclassified": [
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Application Form\\funsd_82491256.png",
+          "true": "Application Form",
+          "pred": "Invoice",
+          "conf": 0.6299262046813965
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Application Form\\funsd_82504862.png",
+          "true": "Application Form",
+          "pred": "Invoice",
+          "conf": 0.677208423614502
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Application Form\\funsd_82573104.png",
+          "true": "Application Form",
+          "pred": "Invoice",
+          "conf": 0.5162925124168396
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Application Form\\funsd_83594639.png",
+          "true": "Application Form",
+          "pred": "Invoice",
+          "conf": 0.738431990146637
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Application Form\\funsd_87093315_87093318.png",
+          "true": "Application Form",
+          "pred": "Invoice",
+          "conf": 0.5387100577354431
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Application Form\\rvl_test_26.png",
+          "true": "Application Form",
+          "pred": "Invoice",
+          "conf": 0.6113554239273071
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Application Form\\rvl_test_34.png",
+          "true": "Application Form",
+          "pred": "Invoice",
+          "conf": 0.8428295850753784
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Application Form\\rvl_test_35.png",
+          "true": "Application Form",
+          "pred": "Invoice",
+          "conf": 0.6915863156318665
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Application Form\\rvl_test_40.png",
+          "true": "Application Form",
+          "pred": "Invoice",
+          "conf": 0.6303938627243042
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Application Form\\rvl_test_43.png",
+          "true": "Application Form",
+          "pred": "Invoice",
+          "conf": 0.6435789465904236
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Application Form\\rvl_test_49.png",
+          "true": "Application Form",
+          "pred": "Invoice",
+          "conf": 0.8736546039581299
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Invoice\\rvl_test_278.png",
+          "true": "Invoice",
+          "pred": "Application Form",
+          "conf": 0.6383084058761597
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Invoice\\rvl_test_280.png",
+          "true": "Invoice",
+          "pred": "Application Form",
+          "conf": 0.6527552008628845
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Invoice\\rvl_test_288.png",
+          "true": "Invoice",
+          "pred": "Application Form",
+          "conf": 0.5586504936218262
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Invoice\\rvl_test_291.png",
+          "true": "Invoice",
+          "pred": "Application Form",
+          "conf": 0.6194437146186829
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Invoice\\rvl_test_297.png",
+          "true": "Invoice",
+          "pred": "Application Form",
+          "conf": 0.5551019906997681
+        },
+        {
+          "file": "DocuVisionAI\\data\\processed\\classification\\test\\Invoice\\rvl_test_299.png",
+          "true": "Invoice",
+          "pred": "Application Form",
+          "conf": 0.6808106303215027
+        }
+      ],
+      "history": {
+        "train_loss": [
+          0.5369295882327216,
+          0.24530138288225448,
+          0.18331627547740936,
+          0.1639790287507432,
+          0.09275952354073524,
+          0.07129473824586187,
+          0.06645628663578204,
+          0.05857798709933247,
+          0.03648129092263324,
+          0.062481627733047516
+        ],
+        "train_acc": [
+          0.7437641723356009,
+          0.9342403628117913,
+          0.9365079365079365,
+          0.9433106575963719,
+          0.9727891156462585,
+          0.981859410430839,
+          0.9795918367346939,
+          0.9841269841269841,
+          0.9977324263038548,
+          0.9795918367346939
+        ],
+        "val_loss": [
+          0.26280874013900757,
+          0.23957736790180206,
+          0.2147369533777237,
+          0.2406359314918518,
+          0.23472781479358673,
+          0.24164460599422455,
+          0.25426316261291504,
+          0.24607066810131073,
+          0.2722109854221344,
+          0.2771646976470947
+        ],
+        "val_acc": [
+          0.8620689655172413,
+          0.8908045977011494,
+          0.9195402298850575,
+          0.9137931034482759,
+          0.9080459770114943,
+          0.9080459770114943,
+          0.9080459770114943,
+          0.9080459770114943,
+          0.9080459770114943,
+          0.9080459770114943
+        ]
+      }
+    }
+  }
+}

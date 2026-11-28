@@ -1,0 +1,52 @@
+DocuVisionAI\experiments\train_detector.py:138: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  scaler.step(opt); scaler.update(); sched.step()
+DocuVisionAI\venv\Lib\site-packages\torchmetrics\utilities\prints.py:43: UserWarning: Encountered more than 100 detections in a single image. This means that certain detections with the lowest scores will be ignored, that may have an undesirable impact on performance. Please consider adjusting the `max_detection_threshold` to suit your use case. To disable this warning, set attribute class `warn_on_many_detections=False`, after initializing the metric.
+  warnings.warn(*args, **kwargs)
+train 129 val 20 test 50
+ep 01 loss 2.2920 val mAP 0.2231 mAP50 0.4625
+ep 02 loss 1.0932 val mAP 0.2830 mAP50 0.5504
+ep 03 loss 0.9121 val mAP 0.3123 mAP50 0.5677
+ep 04 loss 0.8008 val mAP 0.3388 mAP50 0.6094
+ep 05 loss 0.7186 val mAP 0.3339 mAP50 0.5911
+ep 06 loss 0.6283 val mAP 0.3516 mAP50 0.6098
+ep 07 loss 0.5724 val mAP 0.3638 mAP50 0.6399
+ep 08 loss 0.5171 val mAP 0.3804 mAP50 0.6512
+ep 09 loss 0.4663 val mAP 0.3793 mAP50 0.6573
+ep 10 loss 0.4216 val mAP 0.3620 mAP50 0.6390
+ep 11 loss 0.3734 val mAP 0.3655 mAP50 0.6365
+ep 12 loss 0.3429 val mAP 0.3798 mAP50 0.6462
+ep 13 loss 0.3303 val mAP 0.3789 mAP50 0.6333
+ep 14 loss 0.3141 val mAP 0.3702 mAP50 0.6200
+ep 15 loss 0.3082 val mAP 0.3827 mAP50 0.6359
+ep 16 loss 0.3116 val mAP 0.3780 mAP50 0.6283
+{
+ "map": 0.31979069113731384,
+ "map_50": 0.5509961247444153,
+ "map_75": 0.3457614779472351,
+ "mar_100": 0.47275233268737793,
+ "per_class_ap": {
+  "header": 0.22927534580230713,
+  "question": 0.38400140404701233,
+  "answer": 0.36612001061439514,
+  "other": 0.29976600408554077
+ },
+ "latency_s_per_img": 0.14860812399943824,
+ "mean_iou_matched": 0.8099636249694029,
+ "arch": "fasterrcnn",
+ "best_epoch": 15,
+ "best_val_map": 0.38265135884284973,
+ "train_minutes": 18.28,
+ "train_gpu_peak_mb": 2679.2,
+ "params_m": 43.27,
+ "hyperparams": {
+  "epochs": 16,
+  "min_size": 704,
+  "max_size": 960,
+  "batch_size": 2,
+  "lr": 0.01,
+  "optimizer": "SGD m=0.9 wd=1e-4",
+  "schedule": "linear warmup + cosine",
+  "amp": true,
+  "seed": 42
+ }
+}

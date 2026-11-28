@@ -1,0 +1,2 @@
+train=20 test=10 edge_cases=9 -> DocuVisionAI\data\synthetic
+synthetic validation: 12 docs in DocuVisionAI\data\synthetic\validation

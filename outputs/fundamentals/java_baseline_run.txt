@@ -1,0 +1,228 @@
+> build.bat test 
+PASS matmul
+PASS transpose
+PASS inner product
+PASS broadcast add
+PASS reshape
+PASS gradient check sigmoid (rel err 1.06e-10)
+PASS gradient check tanh (rel err 1.47e-10)
+PASS XOR solved
+PASS SGD(lr=0.5) reduces loss 0.7396 -> 0.6138
+PASS Momentum(lr=0.2, mu=0.9) reduces loss 0.7396 -> 0.3082
+PASS Nesterov(lr=0.2, mu=0.9) reduces loss 0.7396 -> 0.2439
+ALL TESTS PASSED
+ 
+> build.bat 
+=== DocuVision Java baseline: from-scratch MLP ===
+
+[1] Gradient check (central differences, eps=1e-5)
+  sigmoid max relative error = 1.055e-10
+  tanh    max relative error = 1.468e-10
+
+[2] XOR, MLP 2-4-2 tanh, Momentum lr=0.5 mu=0.9, full batch, 300 epochs
+  epoch    1  loss 0.725102
+  epoch   30  loss 0.195427
+  epoch   60  loss 0.001667
+  epoch   90  loss 0.000974
+  epoch  120  loss 0.000809
+  epoch  150  loss 0.000704
+  epoch  180  loss 0.000626
+  epoch  210  loss 0.000564
+  epoch  240  loss 0.000514
+  epoch  270  loss 0.000473
+  epoch  300  loss 0.000438
+  XOR accuracy = 1.00 (params=22)
+
+[3] 3-class blobs (300 pts, 240 train / 60 test), MLP 2-16-3, mini-batch 16, 30 epochs
+ SGD(lr=0.1), sigmoid (loss per epoch):
+  epoch    1  loss 1.041877
+  epoch    2  loss 0.887505
+  epoch    3  loss 0.768954
+  epoch    4  loss 0.663435
+  epoch    5  loss 0.580360
+  epoch    6  loss 0.512776
+  epoch    7  loss 0.455446
+  epoch    8  loss 0.410273
+  epoch    9  loss 0.372466
+  epoch   10  loss 0.341523
+  epoch   11  loss 0.316763
+  epoch   12  loss 0.294703
+  epoch   13  loss 0.276173
+  epoch   14  loss 0.260462
+  epoch   15  loss 0.246984
+  epoch   16  loss 0.235355
+  epoch   17  loss 0.225589
+  epoch   18  loss 0.216032
+  epoch   19  loss 0.208489
+  epoch   20  loss 0.200666
+  epoch   21  loss 0.194088
+  epoch   22  loss 0.188072
+  epoch   23  loss 0.182912
+  epoch   24  loss 0.179487
+  epoch   25  loss 0.173352
+  epoch   26  loss 0.169238
+  epoch   27  loss 0.165674
+  epoch   28  loss 0.162242
+  epoch   29  loss 0.158795
+  epoch   30  loss 0.155667
+  -> final train loss 0.1557, train acc 0.971, test acc 0.967
+ SGD(lr=0.1), tanh (loss per epoch):
+  epoch    1  loss 0.491066
+  epoch    2  loss 0.338106
+  epoch    3  loss 0.262524
+  epoch    4  loss 0.218228
+  epoch    5  loss 0.188678
+  epoch    6  loss 0.171284
+  epoch    7  loss 0.154960
+  epoch    8  loss 0.145053
+  epoch    9  loss 0.140616
+  epoch   10  loss 0.131751
+  epoch   11  loss 0.127067
+  epoch   12  loss 0.120097
+  epoch   13  loss 0.117348
+  epoch   14  loss 0.112812
+  epoch   15  loss 0.110085
+  epoch   16  loss 0.107626
+  epoch   17  loss 0.106189
+  epoch   18  loss 0.104124
+  epoch   19  loss 0.109423
+  epoch   20  loss 0.100496
+  epoch   21  loss 0.099691
+  epoch   22  loss 0.098414
+  epoch   23  loss 0.100740
+  epoch   24  loss 0.110240
+  epoch   25  loss 0.094661
+  epoch   26  loss 0.093892
+  epoch   27  loss 0.096788
+  epoch   28  loss 0.095833
+  epoch   29  loss 0.091346
+  epoch   30  loss 0.090612
+  -> final train loss 0.0906, train acc 0.975, test acc 0.950
+ Momentum(lr=0.1, mu=0.9), sigmoid (loss per epoch):
+  epoch    1  loss 0.627083
+  epoch    2  loss 0.345450
+  epoch    3  loss 0.152264
+  epoch    4  loss 0.136148
+  epoch    5  loss 0.114506
+  epoch    6  loss 0.110557
+  epoch    7  loss 0.111006
+  epoch    8  loss 0.122997
+  epoch    9  loss 0.104043
+  epoch   10  loss 0.094051
+  epoch   11  loss 0.093162
+  epoch   12  loss 0.093346
+  epoch   13  loss 0.090868
+  epoch   14  loss 0.098082
+  epoch   15  loss 0.086503
+  epoch   16  loss 0.090202
+  epoch   17  loss 0.087811
+  epoch   18  loss 0.084318
+  epoch   19  loss 0.098163
+  epoch   20  loss 0.084403
+  epoch   21  loss 0.087652
+  epoch   22  loss 0.088384
+  epoch   23  loss 0.083750
+  epoch   24  loss 0.083559
+  epoch   25  loss 0.082365
+  epoch   26  loss 0.083665
+  epoch   27  loss 0.085261
+  epoch   28  loss 0.081807
+  epoch   29  loss 0.081128
+  epoch   30  loss 0.089517
+  -> final train loss 0.0895, train acc 0.967, test acc 0.933
+ Momentum(lr=0.1, mu=0.9), tanh (loss per epoch):
+  epoch    1  loss 0.194091
+  epoch    2  loss 0.142079
+  epoch    3  loss 0.083586
+  epoch    4  loss 0.089131
+  epoch    5  loss 0.104561
+  epoch    6  loss 0.107778
+  epoch    7  loss 0.089027
+  epoch    8  loss 0.110469
+  epoch    9  loss 0.117108
+  epoch   10  loss 0.091682
+  epoch   11  loss 0.106664
+  epoch   12  loss 0.087077
+  epoch   13  loss 0.094699
+  epoch   14  loss 0.133194
+  epoch   15  loss 0.082040
+  epoch   16  loss 0.079447
+  epoch   17  loss 0.076862
+  epoch   18  loss 0.075877
+  epoch   19  loss 0.106319
+  epoch   20  loss 0.076546
+  epoch   21  loss 0.077292
+  epoch   22  loss 0.110179
+  epoch   23  loss 0.077883
+  epoch   24  loss 0.087249
+  epoch   25  loss 0.082975
+  epoch   26  loss 0.087328
+  epoch   27  loss 0.090088
+  epoch   28  loss 0.076857
+  epoch   29  loss 0.074110
+  epoch   30  loss 0.083900
+  -> final train loss 0.0839, train acc 0.967, test acc 0.950
+ Nesterov(lr=0.1, mu=0.9), sigmoid (loss per epoch):
+  epoch    1  loss 0.570581
+  epoch    2  loss 0.264534
+  epoch    3  loss 0.155303
+  epoch    4  loss 0.130444
+  epoch    5  loss 0.115854
+  epoch    6  loss 0.112203
+  epoch    7  loss 0.106931
+  epoch    8  loss 0.112811
+  epoch    9  loss 0.095420
+  epoch   10  loss 0.094988
+  epoch   11  loss 0.092302
+  epoch   12  loss 0.092299
+  epoch   13  loss 0.090173
+  epoch   14  loss 0.098380
+  epoch   15  loss 0.086403
+  epoch   16  loss 0.087879
+  epoch   17  loss 0.085982
+  epoch   18  loss 0.084067
+  epoch   19  loss 0.095137
+  epoch   20  loss 0.084572
+  epoch   21  loss 0.087112
+  epoch   22  loss 0.089146
+  epoch   23  loss 0.082384
+  epoch   24  loss 0.085744
+  epoch   25  loss 0.082643
+  epoch   26  loss 0.082204
+  epoch   27  loss 0.084419
+  epoch   28  loss 0.080337
+  epoch   29  loss 0.080146
+  epoch   30  loss 0.085011
+  -> final train loss 0.0850, train acc 0.971, test acc 0.933
+ Nesterov(lr=0.1, mu=0.9), tanh (loss per epoch):
+  epoch    1  loss 0.170617
+  epoch    2  loss 0.118170
+  epoch    3  loss 0.088272
+  epoch    4  loss 0.090076
+  epoch    5  loss 0.098674
+  epoch    6  loss 0.100040
+  epoch    7  loss 0.085451
+  epoch    8  loss 0.097369
+  epoch    9  loss 0.106365
+  epoch   10  loss 0.080564
+  epoch   11  loss 0.078506
+  epoch   12  loss 0.083069
+  epoch   13  loss 0.083434
+  epoch   14  loss 0.095738
+  epoch   15  loss 0.087936
+  epoch   16  loss 0.081872
+  epoch   17  loss 0.078701
+  epoch   18  loss 0.075904
+  epoch   19  loss 0.106632
+  epoch   20  loss 0.076730
+  epoch   21  loss 0.076633
+  epoch   22  loss 0.089322
+  epoch   23  loss 0.075796
+  epoch   24  loss 0.090796
+  epoch   25  loss 0.078814
+  epoch   26  loss 0.075376
+  epoch   27  loss 0.080651
+  epoch   28  loss 0.080244
+  epoch   29  loss 0.073525
+  epoch   30  loss 0.084024
+  -> final train loss 0.0840, train acc 0.967, test acc 0.950
